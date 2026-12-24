@@ -2,8 +2,8 @@
 
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
-**Units:** 1–3 — repository preservation, project proof inventory, and website source/visual audit  
-**Status:** Units 1–3 complete; website source remains untouched; next is cross-platform specification  
+**Units:** 1–4 — repository preservation, project proof inventory, website audit, cross-platform specification  
+**Status:** Units 1–4 complete; website and public GitHub profile remain untouched; next is GitHub profile refresh on its own branch  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
@@ -193,9 +193,9 @@ This is a working hierarchy proposal, not an approved replacement for existing p
 - **Unit 1 — completed:** locate current repos and sources; inspect site/profile structure and reference skills; establish preserved production snapshot and isolated design branch; record this brief.
 - **Unit 2 — completed:** verify project facts from current repositories/CI and create the cross-surface proof inventory.
 - **Unit 3 — completed:** review the live branch's homepage, About, Software/QA résumé, shared layout and main responsive/style layers; record contrast, project-order, role-copy and CSS-cascade findings. This was source-based only because the site reader and clone environment could not render the site; no browser QA is claimed. Report: `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`.
-- **Unit 4 — next:** create a cross-platform visual and messaging specification, preserving the existing design identity and incorporating Unit 3 findings.
-- **Unit 5:** improve the GitHub profile README/banner in an isolated branch, keeping evidence and status accurate.
-- **Unit 6:** prepare LinkedIn headline, About, Featured, Experience emphasis, and banner artwork; deliver copy for user review, with no claim of direct LinkedIn edits.
+- **Unit 4 — completed:** create canonical message hierarchy, career direction, project order/status rules, website refinement rules, GitHub README consolidation plan, LinkedIn copy/Featured/Skills/banner direction, and cross-platform acceptance checks. Report: `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`.
+- **Unit 5 — next:** improve the GitHub profile README/banner in a separate branch in `marcelosofficial-ctrl/marcelosofficial-ctrl`; keep evidence/status accurate; do not write to its `main` branch.
+- **Unit 6:** prepare final LinkedIn headline/About/Featured/Experience suggestions and create the cover-image asset for owner review; do not claim direct LinkedIn edits.
 - **Unit 7:** implement only high-value, evidence-backed website refinements on the design branch.
 - **Unit 8:** run build/content/artifact checks plus responsive/browser QA; review exact diff and recruiter journey.
 - **Unit 9:** present before/after and ask for the user's approval before any production merge/deployment.
@@ -208,7 +208,15 @@ Stop earlier if the work is already strong; do not invent extra units to fill th
 
 The browser page reader could not access the GitHub Pages URL, and local cloning failed because DNS could not resolve GitHub. The audit therefore makes no claim of rendered screenshot, breakpoint, build, or browser-interaction verification. No website source, assets, or dependencies were changed.
 
-## 11. Next action
+## 11. Unit 4 completion — cross-platform specification
 
-**Unit 4 — cross-platform visual and messaging specification.** Read the Unit 2 proof inventory and Unit 3 audit. Define the exact shared role line, project hierarchy/maturity labels, visual token adjustments for readable microcopy, website/GitHub/LinkedIn surface roles, and acceptance checks. Keep the existing MARCELO/LAB identity; do not make production edits or merge/deploy.
+**Unit 4 is complete.** Read `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`. The specification establishes the shared positioning sentence and target-role line, the canonical project order (CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev), exact release/maturity distinctions, a targeted readable metadata color token, website changes to consider, GitHub README consolidation, and LinkedIn headline/About/Featured/Skills/banner guidance. It also protects against inventing employment history, metrics, release assets or language proficiency.
+
+The live GitHub profile README and existing banner SVG were inspected. The README repeats key proof in three sections and shows EasyFlix twice; Unit 5 should consolidate the content rather than add more. The banner includes an unexplained `SIGNAL / 147` display, which should be removed or explicitly justified as decorative, not treated as measured telemetry. LinkedIn's official Help Center recommends 1584 × 396 pixels and JPG/PNG for a personal cover image, under 8 MB; the cover is behind the profile photo and can crop differently by display. Official source: https://www.linkedin.com/help/linkedin/answer/a568217.
+
+No website source, public GitHub README, LinkedIn profile, user account, release, or production branch was changed in Unit 4.
+
+## 12. Next action
+
+**Unit 5 — GitHub profile README/banner refresh.** Fetch the profile repo live `main`, create a separate named branch from that exact HEAD, consolidate duplicate README sections into one project hierarchy, remove the ambiguous `SIGNAL / 147` readout, preserve truthful test/status links, and validate README links/assets. Do not update profile `main` directly. Keep the portfolio design branch and profile-repository branch separate. Before writing, re-read the Unit 4 spec and verify every linked project and CI result against the current public repositories.
 
