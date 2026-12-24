@@ -118,21 +118,20 @@ Project-status vocabulary must remain exact: released/shipped, field tested, pub
 
 Never add the historical personal email or a `mailto:` route to generated public pages. Until a separate employer-facing public email is supplied, preserve LinkedIn and `/contact/` as public contact routes. Do not expose private research or personal support-campaign details as portfolio content.
 
-## 6. Reference skills reviewed
+## 6. Required upstream design skills
 
-All three repositories are public and currently active as of this audit:
+The owner explicitly requires actual use of these two repositories, not just references or name-dropping:
 
-- [Emil Kowalski — skills](https://github.com/emilkowalski/skills) — MIT. The `emil-design-eng` guidance is most useful for interaction craft: decide whether something should animate, define its purpose, use responsive easing, keep ordinary UI motion short, make hover/press/focus states feel deliberate, and remove motion that adds friction.
-- [Impeccable](https://github.com/pbakaus/impeccable) — Apache-2.0. Its existing-site workflow is especially relevant: document the real design system, critique and audit existing UI, then use targeted commands for typography, layout, copy, restraint, polish, responsive adaptation and hardening. Prefer targeted critique/audit to a broad re-theme.
-- [Taste Skill](https://github.com/Leonxlnx/taste-skill) — MIT; README identifies version 2.6. It contributes brief-specific art direction, reference research, stronger layout and image choices, plain-language copy, responsive browser review, and a final interaction check. It explicitly says to respect the existing identity, stack, language, assets, and behavior.
+- [Emil Kowalski — skills](https://github.com/emilkowalski/skills) — MIT. Pinned main commit: `82d613b20ae1ef6e8c1951232d8f8edabf784f95`. We reviewed and vendored the design-engineering, animation improvement/opportunity/review, mobile-native, worst-case UI and learn-taste instructions. Key rules: decide whether motion is useful based on frequency and purpose; use appropriate easing and duration; keep frequent keyboard actions immediate; prefer interruptible UI transitions; check reduced motion; and record only owner-confirmed taste rules.
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) — MIT. Pinned main commit: `bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb`; published 2.6.0 tag commit: `7de35f0ae302b709f3d3e402d637288bd0298632`. We reviewed the main design skill and Taste Copywriting. Key guidance: respect the existing brief, identity, stack, language, accessibility and behavior; critique the biggest issue first; make the offer/role/proof/next action clear quickly; use brief-led art direction and existing assets; recompose for phones; use plain copy; and run responsive browser checks and a real interaction when the environment permits.
 
-Use the skills as complementary lenses, not as three competing style systems:
+The full relevant upstream instruction files and original MIT license files are copied verbatim under `docs/design/reference-skills/upstream/`. The index is `docs/design/CONTINUITY/REFERENCE_SKILLS.md`, and the project-specific adapters are in `.agents/skills/portfolio-design/SKILL.md` and `.agents/skills/portfolio-copy/SKILL.md`. Root instructions `AGENTS.md`, `CLAUDE.md` and `GEMINI.md` direct future agents to these files.
 
-1. Impeccable: critique the current surface and identify the highest-value issues.
-2. Taste: test whether a proposed direction is distinctive, coherent, and not generic; compare suitable references without copying them.
-3. Emil: tune the actual interaction/motion details and remove unnecessary animation.
+Taste's full kit includes an optional Claude Stop hook; it has not been enabled. Its CLI telemetry behavior is documented in the continuity notes. The selected approach is to keep pinned source instructions and project adapters in Git, then run the local browser checker on a trusted working copy. No production framework or animation dependency is needed.
 
-Do not add a runtime UI framework or animation dependency just to follow the skills. The portfolio currently uses Astro, TypeScript, and CSS; its production workflow uses Node 22. A future skill installation should be scoped to the isolated working branch and reviewed before it adds scripts, hooks, fonts, or dependencies.
+An earlier audit also reviewed [Impeccable](https://github.com/pbakaus/impeccable) as an optional critique reference. It is not a required dependency or a replacement for the two owner-selected skill repositories.
+
+No runtime UI framework, animation package, icon package or external font was added. The portfolio remains Astro, TypeScript and CSS; production CI uses Node 22.
 
 ## 7. Unit 2 completion — verified project proof and cross-surface inventory
 
@@ -192,14 +191,14 @@ This is a working hierarchy proposal, not an approved replacement for existing p
 
 - **Unit 1 — completed:** locate current repos and sources; inspect site/profile structure and reference skills; establish preserved production snapshot and isolated design branch; record this brief.
 - **Unit 2 — completed:** verify project facts from current repositories/CI and create the cross-surface proof inventory.
-- **Unit 3 — completed:** review the live branch's homepage, About, Software/QA résumé, shared layout and main responsive/style layers; record contrast, project-order, role-copy and CSS-cascade findings. This was source-based only because the site reader and clone environment could not render the site; no browser QA is claimed. Report: `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`.
-- **Unit 4 — completed:** create canonical message hierarchy, career direction, project order/status rules, website refinement rules, GitHub README consolidation plan, LinkedIn copy/Featured/Skills/banner direction, and cross-platform acceptance checks. Report: `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`.
-- **Unit 5 — next:** improve the GitHub profile README/banner in a separate branch in `marcelosofficial-ctrl/marcelosofficial-ctrl`; keep evidence/status accurate; do not write to its `main` branch.
-- **Unit 6:** prepare final LinkedIn headline/About/Featured/Experience suggestions and create the cover-image asset for owner review; do not claim direct LinkedIn edits.
-- **Unit 7:** implement only high-value, evidence-backed website refinements on the design branch.
-- **Unit 8:** run build/content/artifact checks plus responsive/browser QA; review exact diff and recruiter journey.
-- **Unit 9:** present before/after and ask for the user's approval before any production merge/deployment.
-
+- **Unit 3 — completed:** review the live branch's homepage, About, Software/QA résumé, shared layout and responsive/style layers; record contrast, project-order, role-copy and CSS-cascade findings. Source-based only; no browser QA is claimed.
+- **Unit 4 — completed:** create canonical message hierarchy, career direction, project order/status rules, website refinement rules, GitHub README consolidation plan, LinkedIn copy/Featured/Skills/banner direction, and acceptance checks.
+- **Unit 5 — completed:** pin and vendor the required Emil and Taste upstream instructions with original MIT license files; create project-local skill adapters and AI continuity files; verify source backup and published Pages build; document mirror clone and restore.
+- **Unit 6 — next:** improve the GitHub profile README/banner in a separate branch in `marcelosofficial-ctrl/marcelosofficial-ctrl`; keep facts and statuses accurate; do not write to its `main` branch.
+- **Unit 7:** prepare final LinkedIn headline/About/Featured/Experience suggestions and a cover asset for owner review; do not claim direct LinkedIn edits.
+- **Unit 8:** implement high-value, evidence-backed website refinements on the isolated design branch, using Taste and Emil workflows.
+- **Unit 9:** run build/content/artifact checks plus responsive/browser QA; review exact diff and recruiter journey.
+- **Unit 10:** present before/after and ask for owner approval before any production merge/deployment.
 Stop earlier if the work is already strong; do not invent extra units to fill the maximum. One defined unit per assistant exchange. Save a resumable checkpoint after meaningful work.
 
 ## 10. Unit 3 completion — source-based website audit
@@ -216,7 +215,14 @@ The live GitHub profile README and existing banner SVG were inspected. The READM
 
 No website source, public GitHub README, LinkedIn profile, user account, release, or production branch was changed in Unit 4.
 
-## 12. Next action
+## 12. Unit 5 completion — upstream skills, backup and AI continuity
 
-**Unit 5 — GitHub profile README/banner refresh.** Fetch the profile repo live `main`, create a separate named branch from that exact HEAD, consolidate duplicate README sections into one project hierarchy, remove the ambiguous `SIGNAL / 147` readout, preserve truthful test/status links, and validate README links/assets. Do not update profile `main` directly. Keep the portfolio design branch and profile-repository branch separate. Before writing, re-read the Unit 4 spec and verify every linked project and CI result against the current public repositories.
+**Unit 5 is complete.** The required Emil and Taste repositories are pinned to exact GitHub commits. Selected upstream instructions and both original MIT license files are copied verbatim under `docs/design/reference-skills/upstream/`. Project adapters are available in `.agents/skills/`; root entry points for general agents, Claude and Gemini are in `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Durable handoff/state files are in `docs/design/CONTINUITY/`.
 
+The source preservation branch and production `main` match at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. The source tree has 89 files and no LFS config, submodules or symlinks. Successful Pages run 51658442472 produced artifact SHA-256 `6d614efd3c9d1b16441c52cb1105caf50551f65f975521cd45aa15d5336d9949`; its downloaded ZIP passed integrity verification and extracted 75 published files. Backup detail is in `docs/design/CONTINUITY/BACKUP_AND_RESTORE.md` and `PROJECT_BACKUP_MANIFEST.md`.
+
+No website source code, production branch, GitHub profile, LinkedIn account or runtime website dependency changed in Unit 5. Node 22 and Chromium exist in the container, but GitHub DNS prevented a local clone and headless Chromium screenshots timed out. Taste's local browser review remains unrun; browser QA is still required.
+
+## 13. Next action
+
+**Unit 6 — GitHub profile README/banner refresh.** Re-fetch live profile `main`, create a separate branch from that exact SHA, consolidate repeated project sections into one selected-work section, remove the ambiguous `SIGNAL / 147` readout, preserve truthful statuses and source/CI links, and validate all assets. Do not update profile `main`. Re-read the Unit 4 specification and Unit 2 proof inventory before changing the README.
