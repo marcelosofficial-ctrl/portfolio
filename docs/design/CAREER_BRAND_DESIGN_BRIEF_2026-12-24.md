@@ -2,8 +2,8 @@
 
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
-**Units:** 1–4 — repository preservation, project proof inventory, website audit, cross-platform specification  
-**Status:** Units 1–4 complete; website and public GitHub profile remain untouched; next is GitHub profile refresh on its own branch  
+**Units:** 1–5 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation  
+**Status:** Units 1–5 complete; website and public GitHub profile remain untouched; next is GitHub profile refresh on its own branch  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
