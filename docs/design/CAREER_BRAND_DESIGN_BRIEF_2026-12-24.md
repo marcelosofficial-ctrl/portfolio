@@ -2,8 +2,8 @@
 
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
-**Unit:** 2 — current project proof and cross-surface consistency audit  
-**Status:** Unit 2 complete; website remains untouched; next is visual audit  
+**Units:** 1–3 — repository preservation, project proof inventory, and website source/visual audit  
+**Status:** Units 1–3 complete; website source remains untouched; next is cross-platform specification  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
@@ -192,8 +192,8 @@ This is a working hierarchy proposal, not an approved replacement for existing p
 
 - **Unit 1 — completed:** locate current repos and sources; inspect site/profile structure and reference skills; establish preserved production snapshot and isolated design branch; record this brief.
 - **Unit 2 — completed:** verify project facts from current repositories/CI and create the cross-surface proof inventory.
-- **Unit 3 — next:** critique current website desktop/mobile flows and identify only high-value issues; use rendered screenshots where a reliable browser environment is available.
-- **Unit 4:** create a cross-platform visual and messaging specification, preserving the existing design identity.
+- **Unit 3 — completed:** review the live branch's homepage, About, Software/QA résumé, shared layout and main responsive/style layers; record contrast, project-order, role-copy and CSS-cascade findings. This was source-based only because the site reader and clone environment could not render the site; no browser QA is claimed. Report: `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`.
+- **Unit 4 — next:** create a cross-platform visual and messaging specification, preserving the existing design identity and incorporating Unit 3 findings.
 - **Unit 5:** improve the GitHub profile README/banner in an isolated branch, keeping evidence and status accurate.
 - **Unit 6:** prepare LinkedIn headline, About, Featured, Experience emphasis, and banner artwork; deliver copy for user review, with no claim of direct LinkedIn edits.
 - **Unit 7:** implement only high-value, evidence-backed website refinements on the design branch.
@@ -202,7 +202,13 @@ This is a working hierarchy proposal, not an approved replacement for existing p
 
 Stop earlier if the work is already strong; do not invent extra units to fill the maximum. One defined unit per assistant exchange. Save a resumable checkpoint after meaningful work.
 
-## 10. Next action
+## 10. Unit 3 completion — source-based website audit
 
-**Unit 3 — visual audit of the existing website.** Inspect current home, About, Software/QA résumé and Contact flows at phone (360–430px), tablet, 1440px desktop and wide desktop sizes where a reliable browser/screenshot environment is available. Record what actually looks wrong or creates recruiter friction. Do not redesign the site by default. If reliable screenshots cannot be produced in this environment, record that limitation and continue with source-based critique without claiming browser QA.
+**Unit 3 is complete.** The audit report is `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`. It confirms that the site should be refined rather than redesigned. Its highest-value findings are: subdued small metadata colors that miss the normal-text contrast target in sampled pairs; inconsistent project priority order across homepage/About/résumé; inconsistent exact role wording; and a CSS cascade with many deliberate late overrides that should be edited carefully. It also records the existing strengths in the identity, recruiter path, mobile navigation, carousel accessibility, reduced-motion support and metadata.
+
+The browser page reader could not access the GitHub Pages URL, and local cloning failed because DNS could not resolve GitHub. The audit therefore makes no claim of rendered screenshot, breakpoint, build, or browser-interaction verification. No website source, assets, or dependencies were changed.
+
+## 11. Next action
+
+**Unit 4 — cross-platform visual and messaging specification.** Read the Unit 2 proof inventory and Unit 3 audit. Define the exact shared role line, project hierarchy/maturity labels, visual token adjustments for readable microcopy, website/GitHub/LinkedIn surface roles, and acceptance checks. Keep the existing MARCELO/LAB identity; do not make production edits or merge/deploy.
 
