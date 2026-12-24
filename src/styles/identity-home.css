@@ -1,5 +1,5 @@
 /* Marcelo-first homepage identity layer. Keep this scoped to the homepage hero. */
-.identity-hero { min-height:calc(100vh - 76px); padding:70px 0 54px; display:grid; align-content:center; }
+.identity-hero { min-height:calc(100vh - 76px); min-height:calc(100svh - 76px); padding:70px 0 54px; display:grid; align-content:center; }
 .identity-grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(380px,.85fr); gap:clamp(44px,5vw,82px); align-items:center; }
 .identity-main { min-width:0; }
 .identity-kicker { display:flex; align-items:center; flex-wrap:wrap; gap:10px 14px; color:#c7cdca; font-size:.64rem; letter-spacing:.11em; }
@@ -65,7 +65,7 @@
   .identity-statement { max-width:1040px; }
 }
 @media (min-width:2400px) {
-  .identity-hero { min-height:calc(88vh - 76px); }
+  .identity-hero { min-height:calc(88vh - 76px); min-height:calc(88svh - 76px); }
   .identity-name { font-size:clamp(5.6rem,4.45vw,7.4rem); }
   .identity-rail { max-width:620px; justify-self:end; width:100%; }
 }
