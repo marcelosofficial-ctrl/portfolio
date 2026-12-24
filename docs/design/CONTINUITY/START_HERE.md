@@ -16,18 +16,19 @@ Expected production baseline: 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95. If live 
 
 ## 2. Read these files in order
 1. AGENTS.md
-2. docs/design/CONTINUITY/CURRENT_STATE.md
-3. docs/design/CONTINUITY/DECISIONS.md
-4. docs/design/CONTINUITY/UNIT_LOG.md
-5. docs/design/CAREER_BRAND_DESIGN_BRIEF_2026-12-24.md
-6. docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md
-7. docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md
-8. docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md
-9. docs/design/CONTINUITY/BACKUP_AND_RESTORE.md
-10. docs/design/CONTINUITY/PROJECT_BACKUP_MANIFEST.md
-11. docs/design/CONTINUITY/REFERENCE_SKILLS.md
-12. docs/design/CONTINUITY/SKILL_USAGE_CHECKLIST.md
-13. The relevant local skill under .agents/skills/.
+2. .github/copilot-instructions.md (when using GitHub Copilot)
+3. docs/design/CONTINUITY/CURRENT_STATE.md
+4. docs/design/CONTINUITY/DECISIONS.md
+5. docs/design/CONTINUITY/UNIT_LOG.md
+6. docs/design/CAREER_BRAND_DESIGN_BRIEF_2026-12-24.md
+7. docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md
+8. docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md
+9. docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md
+10. docs/design/CONTINUITY/BACKUP_AND_RESTORE.md
+11. docs/design/CONTINUITY/PROJECT_BACKUP_MANIFEST.md
+12. docs/design/CONTINUITY/REFERENCE_SKILLS.md
+13. docs/design/CONTINUITY/SKILL_USAGE_CHECKLIST.md
+14. The relevant local skill under .agents/skills/.
 
 ## 3. Project objective
 Improve the existing MARCELO/LAB personal engineering portfolio and connected GitHub/LinkedIn presentation so hiring managers can quickly understand the work and trust the evidence. This is a refinement project, not a rebuild. The owner explicitly wants the existing polished website preserved and improved in place on an isolated branch.
