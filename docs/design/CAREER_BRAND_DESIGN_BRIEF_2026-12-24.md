@@ -2,8 +2,10 @@
 
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
-**Unit:** 1 — baseline, preservation, reference-skill review, and design brief  
-**Status:** baseline protected; no production changes made
+**Unit:** 2 — current project proof and cross-surface consistency audit  
+**Status:** Unit 2 complete; website remains untouched; next is visual audit  
+**Working repository:** `marcelosofficial-ctrl/portfolio`  
+**Working branch:** `design/career-brand-refresh-2026-12-24`
 
 ## 1. Objective
 
@@ -34,7 +36,7 @@ Branches created from that exact commit:
 - `preservation/production-2026-12-24` — frozen reference/snapshot; do not edit.
 - `design/career-brand-refresh-2026-12-24` — isolated working branch for this project.
 
-All three refs were verified at the same baseline SHA after branch creation. **No change was made to `main`, and neither branch has changed site source files yet.** All design work must remain isolated until reviewed. Do not merge, deploy, or alter production without the user's explicit approval. A branch snapshot preserves the entire tracked repository tree at that commit; it does not include uncommitted files outside GitHub.
+All three refs were verified at the same baseline SHA after branch creation. The design branch now contains only design documentation additions; the production snapshot and `main` remain at the original source baseline. **No website source, GitHub profile, LinkedIn, or production website content has been changed.** Do not merge, deploy, or alter production without the user's explicit approval.
 
 The private `marcelosofficial-ctrl/portfolio-development` repository is a historical/continuity archive. Do not make it public, rewrite its history, or use its `main` branch for new checkpoints. Its instructions direct post-migration checkpoints to `continuity/public-era`.
 
@@ -110,11 +112,9 @@ The live LinkedIn page itself has not yet been reliably inspected or modified. T
 
 ## 5. Evidence and accuracy rules
 
-The most recent public portfolio README and live site source are newer than the private archive's September 2026 checkpoint. Use the current public repositories, current release pages, verified CI runs, and current portfolio `main` as the factual baseline. The private archive remains valuable for design principles, workflow and privacy rules, but its older project metrics/status descriptions must not be copied without re-verification.
+The most recent public project READMEs and portfolio source are the factual baseline. The private archive remains valuable for design principles, workflow and privacy rules, but older project metrics/status descriptions must not be copied without re-verification.
 
-Example of a stale-data trap: the September archive references CrashScope's earlier 185-test / 0.2657% validation state. Current public portfolio content describes CrashScope 1.2.0 as released, 1.3 as in development, and 266/266 automated .NET tests, with the newer 0.2365% measurement in the software résumé. Re-verify the current project README/release and page-specific scope before changing any displayed number.
-
-Project-status vocabulary must remain exact: released/shipped, field tested, beta-ready, and active development are not interchangeable. Never invent metrics, dates, validation, employers, credentials, or capabilities. Clearly scope hardware-specific results. Do not offer a public download/repository link for a project unless that exact public artifact/repository exists.
+Project-status vocabulary must remain exact: released/shipped, field tested, public source release, and active development are not interchangeable. Never invent metrics, dates, validation, employers, credentials, or capabilities. Clearly scope hardware-specific results. Do not offer a public download/repository link for a project unless that exact public artifact/repository exists.
 
 Never add the historical personal email or a `mailto:` route to generated public pages. Until a separate employer-facing public email is supplied, preserve LinkedIn and `/contact/` as public contact routes. Do not expose private research or personal support-campaign details as portfolio content.
 
@@ -122,44 +122,87 @@ Never add the historical personal email or a `mailto:` route to generated public
 
 All three repositories are public and currently active as of this audit:
 
-- [Emil Kowalski — skills](https://github.com/emilkowalski/skills) — MIT. The `emil-design-eng` guidance is most useful for interaction craft: decide whether something should animate, define its purpose, use responsive easing, keep ordinary UI motion short, make hover/press/focus states feel deliberate, and remove motion that adds friction. The repository also provides focused review, accessibility, responsive, and motion skills.
-- [Impeccable](https://github.com/pbakaus/impeccable) — Apache-2.0. Its existing-site workflow is especially relevant: initialize project context, document the real design system, critique and audit existing UI, then use targeted commands for typography (`typeset`), layout rhythm (`layout`), copy (`clarify`), restraint (`quieter` / `distill`), polish, responsive adaptation, and hardening. Prefer targeted critique/audit to a broad re-theme. It includes deterministic anti-slop checks and can scan source or a rendered local site.
-- [Taste Skill](https://github.com/Leonxlnx/taste-skill) — MIT; README identifies version 2.6. It contributes brief-specific art direction, reference research, stronger layout and image choices, plain-language copy, responsive browser review, and a final interaction check. Its guidance explicitly says to respect the existing identity, stack, language, assets, and behavior. Its local tools require Node 22+ and Chrome/Edge/Chromium.
+- [Emil Kowalski — skills](https://github.com/emilkowalski/skills) — MIT. The `emil-design-eng` guidance is most useful for interaction craft: decide whether something should animate, define its purpose, use responsive easing, keep ordinary UI motion short, make hover/press/focus states feel deliberate, and remove motion that adds friction.
+- [Impeccable](https://github.com/pbakaus/impeccable) — Apache-2.0. Its existing-site workflow is especially relevant: document the real design system, critique and audit existing UI, then use targeted commands for typography, layout, copy, restraint, polish, responsive adaptation and hardening. Prefer targeted critique/audit to a broad re-theme.
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) — MIT; README identifies version 2.6. It contributes brief-specific art direction, reference research, stronger layout and image choices, plain-language copy, responsive browser review, and a final interaction check. It explicitly says to respect the existing identity, stack, language, assets, and behavior.
 
 Use the skills as complementary lenses, not as three competing style systems:
 
 1. Impeccable: critique the current surface and identify the highest-value issues.
-2. Taste: test whether a proposed direction is distinctive, coherent, and not generic; compare a few suitable references without copying them.
+2. Taste: test whether a proposed direction is distinctive, coherent, and not generic; compare suitable references without copying them.
 3. Emil: tune the actual interaction/motion details and remove unnecessary animation.
 
 Do not add a runtime UI framework or animation dependency just to follow the skills. The portfolio currently uses Astro, TypeScript, and CSS; its production workflow uses Node 22. A future skill installation should be scoped to the isolated working branch and reviewed before it adds scripts, hooks, fonts, or dependencies.
 
-## 7. Prioritized design hypotheses (not yet approved implementation)
+## 7. Unit 2 completion — verified project proof and cross-surface inventory
 
-1. **One coherent hiring message.** Make the same role family and strengths legible within seconds on all three surfaces: software engineering, QA/automation, and technical systems. Keep the human origin story as support, not as a detour from the work.
-2. **Proof before decoration.** Make current released products, real usage/validation, links, and case studies easy to scan. Distinguish current development from shipped work.
-3. **A clear first action.** Ensure recruiters can move from headline to selected evidence and Software/QA résumé without hunting.
-4. **Visual continuity.** Use the existing MARCELO/LAB palette and signal language across website, GitHub assets, and a new LinkedIn banner. Build a banner composition that remains readable when cropped on different screens.
-5. **Less repetition.** Review whether the same claims, labels, status lines, and technology badges repeat too often between profile sections and the website. Keep useful detail but improve information scent.
-6. **Responsive craft.** Review 360–430px mobile, tablet, 1440px desktop, and 4K layouts; check line wrapping, image crops, carousel focus, navigation, contrast, and motion interruption.
-7. **Truth and privacy audit.** Reconcile dates, release tags, test counts, performance measurements, role targets, language statements, and contact routes before changing public copy.
+**Unit 2 is complete.** Detailed report:
 
-These are hypotheses to test against the actual current pages and projects, not permission to rewrite all surfaces at once.
+`docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md`
 
-## 8. Planned bounded units (maximum 15 total)
+Source revisions were recorded for the portfolio, GitHub profile and eight public project repositories. Main findings:
+
+- **CrashScope:** public Windows x64 1.2.0 release; 1.3 remains private/in development. 266/266 tests and portable smoke check passed in the cited 17 December public manual CI. NVIDIA and newer Intel GPU telemetry remain unvalidated on real hardware.
+- **EasyFlix:** public Windows 1.4.0 release, MIT; 219/219 tests in public Windows CI, validated installer and portable artifacts.
+- **VektorDeck:** 1.0.0 public source release, MIT; no packaged installer. Its cited public CI passed 63 tests, Ruff and frontend build.
+- **Retro Game Vision:** field-tested production/private system; public repository is a portfolio-safe implementation with a synthetic demo. Production photo, marketplace and scoring data are not public.
+- **RevDev:** active development and acceptance pending; no public release. No public source repository was discoverable, so only the public case study should be linked.
+- **ConfigTrace:** public 1.0.1 release; 17 tests passed.
+- **ExactArtifact:** public 1.0.0 release; 22 tests passed.
+- **GapTrace:** public 1.0.0 release; package tests and `go vet` passed; current README does not give an aggregate test count.
+- **MinimalClock:** public 1.0.0 release; cited public Windows check is a structure check, not a numbered unit-test suite.
+
+The report also records important CrashScope metric scopes: the 0.2327% integrated 1.0 gate and 0.2365% 1.1 ConfigTrace-off measurement are separate contexts and must not be presented as the same test. It distinguishes Retro's private production counts from the public synthetic demo.
+
+### Cross-surface conclusions
+
+The existing visual identity is already coherent across portfolio and GitHub. The main improvement is information hierarchy, not a new visual theme.
+
+1. The GitHub README repeats project proofs across “SEE IT RUNNING”, “SYSTEM STATUS” and “FEATURED BUILDS”. Consolidating duplicate CrashScope/EasyFlix counts and CI links should shorten the profile and increase the prominence of real proof.
+2. A practical hiring hierarchy is CrashScope, EasyFlix, VektorDeck, Retro Game Vision, then RevDev; focused tools can be a compact section. Do not force every carousel to use identical editorial ordering.
+3. The website/résumé use “Software Engineering · QA · Technical Systems”; GitHub says “software engineering, QA / automation or technical support roles.” Recommended primary line: **Software Engineering · QA / Automation · Technical Systems.** Keep Technical Support as a secondary career path with its own résumé.
+4. Preserve maturity labels: released product, public source release, field-tested/private production, and active development.
+5. LinkedIn should be refreshed as a coordinated surface, but was not accessed or edited in Unit 2.
+6. Do not touch production website code until current visual/mobile audit shows a real issue.
+
+## 8. Working message hierarchy
+
+Primary positioning (existing site line retained):
+
+> I turn real-world friction into software that earns trust.
+
+Primary hiring direction:
+
+> Software Engineering · QA / Automation · Technical Systems
+
+Supporting explanation:
+
+> I build practical software around real problems—then validate it with tests, diagnostics and evidence from real use.
+
+Proof hierarchy:
+1. Released Windows products: CrashScope 1.2.0 and EasyFlix 1.4.0.
+2. Local AI systems: VektorDeck 1.0.0 public source release.
+3. Field-tested evidence/data system: Retro Game Vision.
+4. Active development: RevDev.
+5. Focused shipped tools: ConfigTrace, ExactArtifact, GapTrace and MinimalClock.
+
+This is a working hierarchy proposal, not an approved replacement for existing public copy.
+
+## 9. Planned bounded units (maximum 15 total)
 
 - **Unit 1 — completed:** locate current repos and sources; inspect site/profile structure and reference skills; establish preserved production snapshot and isolated design branch; record this brief.
-- **Unit 2:** build a verified project-proof inventory from current project repositories/releases/CI; map stale or inconsistent claims across website, GitHub, and résumé.
-- **Unit 3:** critique current website desktop/mobile flows and identify only high-value issues; use real rendered screenshots when a browser environment is available.
+- **Unit 2 — completed:** verify project facts from current repositories/CI and create the cross-surface proof inventory.
+- **Unit 3 — next:** critique current website desktop/mobile flows and identify only high-value issues; use rendered screenshots where a reliable browser environment is available.
 - **Unit 4:** create a cross-platform visual and messaging specification, preserving the existing design identity.
 - **Unit 5:** improve the GitHub profile README/banner in an isolated branch, keeping evidence and status accurate.
 - **Unit 6:** prepare LinkedIn headline, About, Featured, Experience emphasis, and banner artwork; deliver copy for user review, with no claim of direct LinkedIn edits.
-- **Unit 7:** implement only approved, high-value website refinements on the design branch.
+- **Unit 7:** implement only high-value, evidence-backed website refinements on the design branch.
 - **Unit 8:** run build/content/artifact checks plus responsive/browser QA; review exact diff and recruiter journey.
 - **Unit 9:** present before/after and ask for the user's approval before any production merge/deployment.
 
 Stop earlier if the work is already strong; do not invent extra units to fill the maximum. One defined unit per assistant exchange. Save a resumable checkpoint after meaningful work.
 
-## 9. Immediate next action
+## 10. Next action
 
-Unit 2 should verify the current public project source of truth for CrashScope, EasyFlix, VektorDeck, Retro Game Vision, RevDev, MinimalClock, ExactArtifact, GapTrace, and ConfigTrace. Then compare those facts with the website homepage, About, Software/QA résumé, and GitHub profile to create a factual consistency matrix. No visual changes should be made before this evidence audit is complete.
+**Unit 3 — visual audit of the existing website.** Inspect current home, About, Software/QA résumé and Contact flows at phone (360–430px), tablet, 1440px desktop and wide desktop sizes where a reliable browser/screenshot environment is available. Record what actually looks wrong or creates recruiter friction. Do not redesign the site by default. If reliable screenshots cannot be produced in this environment, record that limitation and continue with source-based critique without claiming browser QA.
+
