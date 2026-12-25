@@ -2525,3 +2525,53 @@ main:has(.identity-hero) .project-carousel-slide p{
     line-height: 1.35 !important;
   }
 }
+
+
+/* Unit 9: widen the evidence row without sacrificing copy or product imagery.
+   The facts belong to the whole carousel panel, not just the screenshot column. */
+@media (min-width:1101px) and (max-width:1599px) {
+  main:has(.identity-hero) .project-carousel-slide {
+    padding-bottom: 116px;
+  }
+  main:has(.identity-hero) .project-carousel-slide .carousel-slide-copy .project-top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+  }
+  main:has(.identity-hero) .project-carousel-slide .carousel-slide-copy .project-state {
+    max-width: 100%;
+    white-space: normal;
+    text-align: left;
+  }
+  main:has(.identity-hero) .project-carousel-slide .carousel-visual-column {
+    position: static;
+    align-self: center;
+    height: auto;
+    padding: 0;
+  }
+  main:has(.identity-hero) .project-carousel-slide .carousel-facts {
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    bottom: 22px;
+    width: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+  main:has(.identity-hero) .project-carousel-slide .carousel-facts > div {
+    min-width: 0;
+    padding: 13px 14px 11px;
+  }
+  main:has(.identity-hero) .project-carousel-slide .carousel-facts b {
+    display: block;
+    font-size: 1.1rem;
+    line-height: 1.05;
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+  main:has(.identity-hero) .project-carousel-slide .carousel-facts span {
+    font-size: .48rem;
+    line-height: 1.35;
+  }
+}
