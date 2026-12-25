@@ -25,7 +25,7 @@
 .resume-section article+article { border-top:1px solid var(--line-soft); }
 .resume-section article>div { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px 24px; }
 .resume-section article strong { font-size:1rem; }
-.resume-section article span { color:#7e878b; font-size:.76rem; }
+.resume-section article span { color:#9aa3a0; font-size:.76rem; }
 .resume-section ul { margin:8px 0 0; padding-left:18px; color:#aab1b4; line-height:1.6; font-size:.9rem; }
 .resume-last { border-bottom:0; }
 .resume-availability { margin-top:30px; padding:18px; border:1px solid rgba(214,255,87,.2); color:#b9c0bc; text-align:center; font-size:.68rem; letter-spacing:.06em; }

@@ -8,7 +8,7 @@
 .about-card { border:1px solid var(--line); background:linear-gradient(155deg,#111517,#0d1012); box-shadow:var(--shadow-soft); }
 .about-card>div { display:grid; grid-template-columns:115px 1fr; gap:18px; padding:18px 20px; border-bottom:1px solid var(--line-soft); align-items:start; }
 .about-card>div:last-child { border-bottom:0; }
-.about-card span { color:#687176; font-size:.59rem; letter-spacing:.1em; }
+.about-card span { color:#9aa3a0; font-size:.59rem; letter-spacing:.1em; }
 .about-card strong { color:#d9dddb; font-size:.79rem; line-height:1.5; font-weight:500; }
 .about-story-grid,.achievement-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
 .about-story-grid article,.achievement-grid article { border:1px solid var(--line); background:linear-gradient(145deg,#111517,#0d1012); padding:28px; }

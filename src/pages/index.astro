@@ -8,6 +8,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <div class="identity-main">
         <div class="identity-kicker mono"><span class="identity-dot"></span><span>MARCELO ELLWANGER</span><span class="identity-kicker-muted">SOFTWARE · SYSTEMS · AI</span></div>
         <h1 class="identity-name">Software &amp;<br />systems developer.</h1>
+        <p class="identity-target-roles">Software Engineering · QA / Automation · Technical Systems</p>
         <div class="identity-statement">
           <p class="identity-role">I turn real-world friction into software that earns trust.</p>
           <p class="hero-copy">A hands-on builder working across local AI, Windows diagnostics, automation, computer vision and data. My projects begin with something I genuinely want to understand, fix or make easier.</p>
@@ -76,7 +77,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <div class="section-head"><p class="eyebrow">Selected work</p><div><h2>Built from real use cases.</h2><p class="section-intro">Shipped systems, active engineering work and smaller focused tools are separated clearly so the state of each project is obvious.</p></div></div>
 
     <div class="project-tier project-tier-primary">
-      <div class="project-tier-head"><div><p class="eyebrow">Core products</p><h3>Three systems worth opening first.</h3></div><p>CrashScope, EasyFlix and RevDev are the strongest expression of the portfolio's current engineering work, so they get the clearest visual treatment and the most direct path into their case studies.</p></div>
+      <div class="project-tier-head"><div><p class="eyebrow">Core products</p><h3>Three systems worth opening first.</h3></div><p>CrashScope and EasyFlix are released Windows products; VektorDeck is a public-source local-AI release. Their release and validation evidence makes them the clearest first examples.</p></div>
 
       <div class="active-project-grid">
         <a class="project compact-project priority-project crashscope-project" href="/projects/crashscope/">
@@ -114,20 +115,14 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <span class="text-link">Open EasyFlix case study ↗</span>
         </a>
 
-        <a class="project compact-project priority-project revdev-project" href="/projects/revdev/">
-          <div class="project-top"><span class="eyebrow">03 · Developer infrastructure</span><span class="project-state active">ACTIVE DEVELOPMENT</span></div>
-          <h3>RevDev</h3>
-          <p>A native Windows control surface for durable multi-project AI-assisted development via Dev Relay, with guarded execution, deterministic project state, a five-tool hub, failure learning and local-first validation.</p>
-          <span class="status-note">Built to keep long-running AI-assisted engineering work visible and resumable across projects, chats and model boundaries without handing execution authority to the UI.</span>
-          <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/revdev-dashboard.webp'} alt="RevDev dashboard showing multi-project status" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>REVDEV / DASHBOARD</b></figcaption></figure>
-          <div class="card-art art-revdev" aria-hidden="true"><span class="art-label mono">DEV RELAY</span><span class="art-label art-label-r mono">5 PROVIDERS</span><svg viewBox="0 0 360 132" preserveAspectRatio="xMidYMid meet"><path class="flow" d="M180 66 L42 34" style="--d:0.0s"/><path class="flow" d="M180 66 L96 102" style="--d:0.35s"/><path class="flow" d="M180 66 L180 22" style="--d:0.7s"/><path class="flow" d="M180 66 L264 102" style="--d:1.0499999999999998s"/><path class="flow" d="M180 66 L318 34" style="--d:1.4s"/><circle cx="180" cy="66" r="22" class="ring"/><circle cx="180" cy="66" r="14" class="hub"/><circle cx="42" cy="34" r="5.5" class="node"/><circle cx="42" cy="34" r="11" class="halo" style="--d:0.0s"/><circle cx="96" cy="102" r="5.5" class="node"/><circle cx="96" cy="102" r="11" class="halo" style="--d:0.4s"/><circle cx="180" cy="22" r="5.5" class="node"/><circle cx="180" cy="22" r="11" class="halo" style="--d:0.8s"/><circle cx="264" cy="102" r="5.5" class="node"/><circle cx="264" cy="102" r="11" class="halo" style="--d:1.2000000000000002s"/><circle cx="318" cy="34" r="5.5" class="node"/><circle cx="318" cy="34" r="11" class="halo" style="--d:1.6s"/></svg></div><div class="active-build-visual">
-            <div><span>STACK</span><b>.NET 8 · WPF</b></div>
-            <div><span>TOOLS</span><b>5 PROVIDERS</b></div>
-            <div><span>CONTINUITY</span><b>GIT · RESULTS · GOALS</b></div>
-            <div><span>SAFETY</span><b class="good">LOCAL-FIRST · HOSTED_DENY</b></div>
-          </div>
-          <span class="status-note">Active development is focused on restart-safe state, grouped multi-step progress and liveness, and final release-lifecycle hardening before any public release.</span>
-          <span class="text-link">Open active case study ↗</span>
+        <a class="project compact-project priority-project vektordeck-project" href="/projects/vektordeck/">
+          <div class="project-top"><span class="eyebrow">03 · Local AI workstation</span><span class="project-state">1.0.0 PUBLIC SOURCE</span></div>
+          <h3>VektorDeck</h3>
+          <p>A local-first workstation manager for GGUF model discovery, runtime safety, hardware telemetry and explainable launch recommendations.</p>
+          <span class="status-note">Public source release under MIT. No packaged installer is available.</span>
+          <figure class="priority-screenshot vektordeck-product-shot"><img src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck dashboard showing machine state and runtime deck" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>VEKTORDECK / DASHBOARD</b></figcaption></figure>
+          <div class="active-build-visual"><div><span>PUBLIC CI</span><b>63 TESTS PASSED</b></div><div><span>SOURCE RELEASE</span><b>1.0.0 · MIT</b></div><div><span>INSTALLER</span><b>NOT PACKAGED</b></div></div>
+          <span class="text-link">Open VektorDeck 1.0 case study ↗</span>
         </a>
       </div>
     </div>
@@ -135,7 +130,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
 
     <div class="project-tier">
-      <div class="project-tier-head"><div><p class="eyebrow">Flagship systems</p><h3>Built, validated and field-tested.</h3></div><p>The deepest case studies: products with substantial architecture, validation and real-world use behind them.</p></div>
+      <div class="project-tier-head"><div><p class="eyebrow">Flagship systems</p><h3>Field-tested and in development.</h3></div><p>Retro Game Vision is field-tested; RevDev is in active development and has no public release. The different maturity states are intentional.</p></div>
 
       <div class="featured-project">
         <a class="project project-featured" href="/projects/reseller-ai/">
@@ -158,20 +153,20 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       </div>
 
       <div class="project-grid secondary-grid">
-        <a class="project compact-project project-showcase" href="/projects/vektordeck/">
-          <div class="project-showcase-copy">
-            <div class="project-top"><span class="eyebrow">05 · Flagship system</span><span class="project-state">1.0.0</span></div>
-            <h3>VektorDeck</h3>
-            <p>A local-first AI workstation manager for GGUF model intelligence, safe runtime ownership, hardware telemetry, evidence-aware benchmarking and explainable launch recommendations.</p>
-            <span class="status-note">Built because my own local-AI setup had become too dependent on exact flags, scattered model files and terminal archaeology.</span>
-            <div class="forge-visual mono" aria-hidden="true">
-              <div><span>QWEN 27B · IQ3_XS</span><b>11.15 GB</b></div><div class="meter"><i style="width:82%"></i></div>
-              <div><span>SMART LAUNCH</span><b>8K · EXPERIMENTAL</b></div><div class="meter"><i style="width:64%"></i></div>
-              <div><span>RELEASE READINESS</span><b>0 BLOCKERS</b></div>
-            </div><div class="card-art art-vektordeck" aria-hidden="true"><span class="art-label mono">VRAM MAP</span><span class="art-label art-label-r mono">16 GB</span><div class="cells"><i class="m" style="--o:0.65;--d:0ms"></i><i class="m" style="--o:0.59;--d:45ms"></i><i class="m" style="--o:0.52;--d:90ms"></i><i class="m" style="--o:0.67;--d:135ms"></i><i class="m" style="--o:0.73;--d:180ms"></i><i class="m" style="--o:0.80;--d:225ms"></i><i class="m" style="--o:0.94;--d:270ms"></i><i class="m" style="--o:0.79;--d:315ms"></i><i class="m" style="--o:0.64;--d:360ms"></i><i class="m" style="--o:0.57;--d:405ms"></i><i class="m" style="--o:0.49;--d:450ms"></i><i class="m" style="--o:0.53;--d:495ms"></i><i class="m" style="--o:0.78;--d:540ms"></i><i class="m" style="--o:0.46;--d:585ms"></i><i class="m" style="--o:0.87;--d:630ms"></i><i class="m" style="--o:0.54;--d:675ms"></i><i class="m" style="--o:0.59;--d:720ms"></i><i class="m" style="--o:0.52;--d:765ms"></i><i class="m" style="--o:0.72;--d:810ms"></i><i class="m" style="--o:0.75;--d:855ms"></i><i class="m" style="--o:0.61;--d:900ms"></i><i class="m" style="--o:0.51;--d:945ms"></i><i class="m" style="--o:0.88;--d:990ms"></i><i class="m" style="--o:0.93;--d:1035ms"></i><i class="m" style="--o:0.78;--d:0ms"></i><i class="m" style="--o:0.82;--d:45ms"></i><i class="m" style="--o:0.68;--d:90ms"></i><i class="m" style="--o:0.89;--d:135ms"></i><i class="m" style="--o:0.93;--d:180ms"></i><i class="m" style="--o:0.79;--d:225ms"></i><i class="m" style="--o:0.73;--d:270ms"></i><i class="m" style="--o:0.65;--d:315ms"></i><i class="m" style="--o:0.65;--d:360ms"></i><i class="m" style="--o:0.69;--d:405ms"></i><i class="m" style="--o:0.65;--d:450ms"></i><i class="m" style="--o:0.55;--d:495ms"></i><i class="m" style="--o:0.94;--d:540ms"></i><i class="m" style="--o:0.67;--d:585ms"></i><i class="m" style="--o:0.50;--d:630ms"></i><i class="m" style="--o:0.75;--d:675ms"></i><i class="m" style="--o:0.50;--d:720ms"></i><i class="m" style="--o:0.73;--d:765ms"></i><i class="m" style="--o:0.72;--d:810ms"></i><i class="m" style="--o:0.92;--d:855ms"></i><i class="m" style="--o:0.76;--d:900ms"></i><i class="m" style="--o:0.49;--d:945ms"></i><i class="m" style="--o:0.55;--d:990ms"></i><i class="m" style="--o:0.64;--d:1035ms"></i><i class="m" style="--o:0.77;--d:0ms"></i><i class="m" style="--o:0.93;--d:45ms"></i><i class="m" style="--o:0.75;--d:90ms"></i><i class="m" style="--o:0.69;--d:135ms"></i><i class="m" style="--o:0.51;--d:180ms"></i><i class="m" style="--o:0.69;--d:225ms"></i><i class="m" style="--o:0.94;--d:270ms"></i><i class="m" style="--o:0.69;--d:315ms"></i><i class="m" style="--o:0.61;--d:360ms"></i><i class="m" style="--o:0.52;--d:405ms"></i><i class="m" style="--o:0.82;--d:450ms"></i><i class="m" style="--o:0.82;--d:495ms"></i><i class="m" style="--o:0.69;--d:540ms"></i><i class="m" style="--o:0.80;--d:585ms"></i><i class="m" style="--o:0.71;--d:630ms"></i><i class="m" style="--o:0.55;--d:675ms"></i><i class="m" style="--o:0.93;--d:720ms"></i><i class="m" style="--o:0.63;--d:765ms"></i><i class="k" style="--o:0.81;--d:810ms"></i><i class="k" style="--o:0.91;--d:855ms"></i><i class="k" style="--o:0.84;--d:900ms"></i><i class="k" style="--o:0.63;--d:945ms"></i><i class="k" style="--o:0.79;--d:990ms"></i><i class="k" style="--o:0.54;--d:1035ms"></i><i class="k" style="--o:0.88;--d:0ms"></i><i class="k" style="--o:0.73;--d:45ms"></i><i class="k" style="--o:0.91;--d:90ms"></i><i class="k" style="--o:0.66;--d:135ms"></i><i class="f" style="--o:1.00;--d:180ms"></i><i class="f" style="--o:1.00;--d:225ms"></i><i class="f" style="--o:1.00;--d:270ms"></i><i class="f" style="--o:1.00;--d:315ms"></i><i class="f" style="--o:1.00;--d:360ms"></i><i class="f" style="--o:1.00;--d:405ms"></i><i class="f" style="--o:1.00;--d:450ms"></i><i class="f" style="--o:1.00;--d:495ms"></i><i class="f" style="--o:1.00;--d:540ms"></i><i class="f" style="--o:1.00;--d:585ms"></i><i class="f" style="--o:1.00;--d:630ms"></i><i class="f" style="--o:1.00;--d:675ms"></i><i class="f" style="--o:1.00;--d:720ms"></i><i class="f" style="--o:1.00;--d:765ms"></i><i class="f" style="--o:1.00;--d:810ms"></i><i class="f" style="--o:1.00;--d:855ms"></i><i class="f" style="--o:1.00;--d:900ms"></i><i class="f" style="--o:1.00;--d:945ms"></i><i class="f" style="--o:1.00;--d:990ms"></i><i class="f" style="--o:1.00;--d:1035ms"></i></div><div class="legend mono"><span><i class="m"></i>MODEL 11.15 GB</span><span><i class="k"></i>KV CACHE</span><span><i class="f"></i>FREE</span></div></div>
-            <span class="text-link">Open 1.0 case study ↗</span>
+        <a class="project compact-project revdev-project" href="/projects/revdev/">
+          <div class="project-top"><span class="eyebrow">05 · Developer infrastructure</span><span class="project-state active">ACTIVE DEVELOPMENT</span></div>
+          <h3>RevDev</h3>
+          <p>A native Windows control surface for durable multi-project AI-assisted development via Dev Relay, with guarded execution, deterministic project state, a five-tool hub, failure learning and local-first validation.</p>
+          <span class="status-note">Built to keep long-running AI-assisted engineering work visible and resumable across projects, chats and model boundaries without handing execution authority to the UI.</span>
+          <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/revdev-dashboard.webp'} alt="RevDev dashboard showing multi-project status" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>REVDEV / DASHBOARD</b></figcaption></figure>
+          <div class="card-art art-revdev" aria-hidden="true"><span class="art-label mono">DEV RELAY</span><span class="art-label art-label-r mono">5 PROVIDERS</span><svg viewBox="0 0 360 132" preserveAspectRatio="xMidYMid meet"><path class="flow" d="M180 66 L42 34" style="--d:0.0s"/><path class="flow" d="M180 66 L96 102" style="--d:0.35s"/><path class="flow" d="M180 66 L180 22" style="--d:0.7s"/><path class="flow" d="M180 66 L264 102" style="--d:1.0499999999999998s"/><path class="flow" d="M180 66 L318 34" style="--d:1.4s"/><circle cx="180" cy="66" r="22" class="ring"/><circle cx="180" cy="66" r="14" class="hub"/><circle cx="42" cy="34" r="5.5" class="node"/><circle cx="42" cy="34" r="11" class="halo" style="--d:0.0s"/><circle cx="96" cy="102" r="5.5" class="node"/><circle cx="96" cy="102" r="11" class="halo" style="--d:0.4s"/><circle cx="180" cy="22" r="5.5" class="node"/><circle cx="180" cy="22" r="11" class="halo" style="--d:0.8s"/><circle cx="264" cy="102" r="5.5" class="node"/><circle cx="264" cy="102" r="11" class="halo" style="--d:1.2000000000000002s"/><circle cx="318" cy="34" r="5.5" class="node"/><circle cx="318" cy="34" r="11" class="halo" style="--d:1.6s"/></svg></div><div class="active-build-visual">
+            <div><span>STACK</span><b>.NET 8 · WPF</b></div>
+            <div><span>TOOLS</span><b>5 PROVIDERS</b></div>
+            <div><span>CONTINUITY</span><b>GIT · RESULTS · GOALS</b></div>
+            <div><span>SAFETY</span><b class="good">LOCAL-FIRST · HOSTED_DENY</b></div>
           </div>
-          <figure class="project-snapshot vektordeck-card-evidence"><img class="shot-fit" src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck 1.0 dashboard showing machine state and runtime deck" width="2560" height="1440" loading="lazy" decoding="async" /></figure>
+          <span class="status-note">Active development is focused on restart-safe state, grouped multi-step progress and liveness, and final release-lifecycle hardening before any public release.</span>
+          <span class="text-link">Open active case study ↗</span>
         </a>
       </div>
     </div>
