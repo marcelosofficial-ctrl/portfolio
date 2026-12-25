@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action: wait for the owner.** Do not merge PR #39 or deploy. Do not upload another PDF. The menu now opens the Software/QA résumé; the balanced profile remains at `/resume/`. If the owner wants another change, edit only `design/career-brand-refresh-2026-12-24`. If they explicitly approve the website, merge PR #39 only. Profile PR #2 and LinkedIn stay separate decisions.
+**Next action: wait for the owner.** Do not merge PR #39 or deploy. Do not upload another PDF. Do not edit LinkedIn. The menu and every case study now point hiring readers to the Software/QA résumé. The LinkedIn cover PNG is in the repository. If the owner wants another change, edit only `design/career-brand-refresh-2026-12-24`. If they explicitly approve the website, merge PR #39 only. Profile PR #2 and LinkedIn stay separate decisions.
 
 ## Unit 8 result
 

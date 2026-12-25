@@ -59,6 +59,7 @@ const brandImageURL = new URL(`${basePrefix}/brand/social.png`, origin);
 const personURL = new URL(`${basePrefix}/about/`, origin);
 const englishHomeURL = new URL(`${basePrefix || ''}/`, origin);
 const japaneseHomeURL = new URL(`${basePrefix || ''}/ja/`, origin);
+const isCaseStudy = localPath.startsWith('/projects/') || localPath.startsWith('/ja/projects/');
 const isLocalizedHome = localPath === '/' || localPath === '/ja';
 
 const languagePairs = new Map<string, string>([
@@ -641,6 +642,16 @@ const websiteSchema = {
     </div>
     <div class="mobile-nav-backdrop" aria-hidden="true"></div>
     <main id="main-content"><slot /></main>
+    {isCaseStudy && (
+      <aside class="case-hiring wrap" aria-label={isJapanese ? '採用資料' : 'Hiring materials'}>
+        <p>
+          {isJapanese
+            ? '採用をご検討の方は、この実績の短い版をこちらから。'
+            : 'Hiring for software, QA, or technical systems? The short version of this work is here.'}
+          <a href={isJapanese ? '/ja/resume/software/' : '/resume/software/'}>{isJapanese ? 'ソフトウェア / QA ↗' : 'Software / QA résumé ↗'}</a>
+        </p>
+      </aside>
+    )}
     <footer class="footer wrap">
       <div>
         <strong>Marcelo Ellwanger</strong>

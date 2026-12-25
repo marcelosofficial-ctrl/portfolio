@@ -17,5 +17,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 11 | Build + rendered-browser QA after visual polish | CHECKS DONE WITH UNIT 10 | Overflow, carousel, mobile Escape, reduced-motion and verifier passed on the polished build. Physical device, screen reader and native 200% zoom were not run |
 | 12 | Before/after review and owner approval for production | REVIEW SAVED — waiting for the owner | UNIT_12_OWNER_REVIEW_2026-12-25.md. CI 51707838604 passed on the docs head. Do not merge or deploy without an explicit yes |
 | 13 | Make the default résumé path match the job target | COMPLETE on the design branch — not merged | Menu Résumé opens Software/QA in English and Japanese. Balanced-profile order is CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. CI run 51708228039 passed on d6b917e |
+| 14 | Case-study hiring line and saved LinkedIn cover | COMPLETE on the design branch — not merged | English and Japanese case studies link to the Software/QA résumé. LinkedIn PNG is in the repo. Local verifier passed. No LinkedIn account edit |
 
-Unit 13 was added because the menu still opened the balanced résumé, which leads with support. Do not add more units unless a real gap remains. LinkedIn, the GitHub profile, and production stay untouched until the owner names that surface.
+Unit 14 added a résumé line to case studies and stored the LinkedIn cover PNG in Git. Do not add more units unless a real gap remains. LinkedIn, the GitHub profile, and production stay untouched until the owner names that surface.

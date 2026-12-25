@@ -106,7 +106,7 @@ Confirm before adding or promoting:
 
 ## 7. Cover image
 
-- Upload PNG: `linkedin-cover-1584x396.png` (1584 × 396 px).
+- Upload PNG, now saved in the repository: `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.png` (1584 × 396 px, 264,186 bytes). Rasterized from the SVG in the design environment. Arial and Georgia were not installed, so the renderer used Liberation Sans and DejaVu Serif. The SVG remains the editable source.
 - Editable vector source: `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`.
 - PNG size: 91,606 bytes.
 - Palette: graphite `#0b0d0e`, warm off-white `#f2efe9`, restrained acid-lime `#d6ff57`.

@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Units 1–13 are saved on the design branch. The live site is unchanged. The résumé-route change is commit `d6b917eb58d62cbd45ac1d85cdd859992befdc64` and passed CI run `51708228039`. The menu’s Résumé link opens the Software/QA résumé in English and Japanese. The balanced résumé’s projects follow CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn. Re-fetch the branch before new work, because a later docs commit may sit on top of `d6b917e`.
+**Current status:** Units 1–14 are saved on the design branch. The live site is unchanged. Case studies now end with one line that links to the Software/QA résumé, in English and Japanese. The LinkedIn cover PNG is in the repository at `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.png`. Local build and verifier passed after the case-study line. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn. Re-fetch the design branch before new work.
 
 ## Repositories and branches
 
@@ -16,7 +16,7 @@
 
 Unit 6 report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`. Final profile integrity workflow `51695308957` passed.
 
-Unit 7 kit: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. Unit report: `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`. Cover SVG source: `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`. Upload PNG: 1584 × 396 px, generated as a downloadable artifact in the originating chat.
+Unit 7 kit: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. Unit report: `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`. Cover SVG: `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`. Upload PNG, saved in the repo: `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.png`.
 
 ## Completed units
 
