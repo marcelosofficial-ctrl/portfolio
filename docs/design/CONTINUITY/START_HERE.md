@@ -6,9 +6,9 @@ The GitHub repository is the persistent source of truth. Do not depend on an old
 
 Repository: https://github.com/marcelosofficial-ctrl/portfolio
 
-- Production: `main` at `a1ffe989cfa3b5cbabc39d850222cf0789cd1268` (live polish)
+- Production: `main` at `10c255fde8a5bc3822cfbe4aa352de76dcb28545` (live polish)
 - Frozen source snapshot: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`
-- Design notes branch: `design/career-brand-refresh-2026-12-24` (apple-stunning.css imported + Unit 29 source review, awaiting owner visual preview / merge decision)
+- Design notes branch: `design/career-brand-refresh-2026-12-24` (apple-stunning.css imported + Unit 29 source review, merged to main as 10c255f; deploy 51852505764 succeeded)
 
 GitHub profile: https://github.com/marcelosofficial-ctrl/marcelosofficial-ctrl  
 Production `main` at `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
@@ -17,7 +17,7 @@ Production `main` at `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
 
 Website polish is LIVE. Contrast fixes, slashed zeros, hanging English quotes, restored focus rings, status chips, hiring lines and synced 2-page résumé PDF are all deployed.
 
-Apple-stunning optical and material refinements (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking) are prepared on the design branch with the stylesheet loaded last. Source review (Unit 29) passed. Not yet live.
+Apple-stunning optical and material refinements (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking) are prepared on the design branch with the stylesheet loaded last. Units 26–30 are live, including 60fps compositor motion and the scroll progress line.
 
 LinkedIn was never edited by this project. Materials are ready in the LinkedIn kit for the owner to apply.
 
