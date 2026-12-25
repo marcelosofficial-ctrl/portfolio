@@ -115,6 +115,17 @@ main .project-snapshot {
   border-color: var(--glass-border);
 }
 
+/* Mobile nav panel: selective glass for the functional overlay */
+.mobile-nav {
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  background: rgba(11, 13, 14, .78);
+  border-top: 1px solid var(--glass-border);
+}
+@supports not ((backdrop-filter: blur(1px))) {
+  .mobile-nav { background: rgba(11, 13, 14, .96); }
+}
+
 /* Focus rings stay, just a bit softer */
 :where(a, button, [role="button"]):focus-visible {
   outline: 1.5px solid var(--accent);
@@ -124,5 +135,12 @@ main .project-snapshot {
 /* Reduced motion: no transforms, no extra filters */
 @media (prefers-reduced-motion: reduce) {
   .button, main .project { transition: none; }
-  .site-header { backdrop-filter: none; }
+  .site-header,
+  .mobile-nav,
+  .language-toggle {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .site-header { background: rgba(11, 13, 14, .92); }
+  .mobile-nav { background: rgba(11, 13, 14, .96); }
 }
