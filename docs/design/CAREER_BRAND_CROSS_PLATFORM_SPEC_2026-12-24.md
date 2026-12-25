@@ -143,84 +143,45 @@ Do not add profile-view counters, fake contribution totals, invented badges or d
 
 The prior SVG included **“SIGNAL / 147”**, which had no defined source or meaning and could be mistaken for measured telemetry. Unit 6 removed the readout entirely and retained the MARCELO/LAB identity, signal artwork and career wording.
 
-## 6. LinkedIn specification — human, searchable, evidence-backed
+## 6. LinkedIn specification — Unit 7 package prepared
 
 **Profile URL:** https://www.linkedin.com/in/marcelo-ellwanger-10657a435/  
-The authenticated profile has not been inspected or edited. The copy below is a proposal, not a claim that LinkedIn has been updated.
+The public lookup did not return this profile and the authenticated account was not accessed. Similar-name results were excluded. Unit 7's ready-to-review content is in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`; the implementation report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`.
 
-### Headline draft
+### Headline
 
-> Software Engineering | QA Automation | Technical Systems | C#/.NET · Python
+> Software Engineering | QA & Test Automation | Technical Systems | Python · C#/.NET
 
-This aligns with the common role direction while adding the two best-supported technical keywords. Keep it readable; don't stuff it with every framework.
+### About
 
-### About draft
+The Unit 7 package contains the full two-paragraph About draft. It preserves the existing positioning line and describes the documented non-linear work background and released projects without implying a conventional software-employer history.
 
-> I turn real-world friction into software that earns trust.
->
-> I build practical software around real problems: Windows diagnostics, QA and automation, local AI tools, computer vision, and evidence-driven data systems. My approach is shaped by hands-on electrical troubleshooting, operations, and international customer-facing work. I value reproducible validation, clear failure modes, maintainability, and software that behaves reliably outside a demo.
->
-> Recent work includes CrashScope (Windows crash diagnostics; public 1.2.0 release, 1.3 in development; 266/266 automated .NET tests), EasyFlix (local-first Windows media library; public 1.4.0 release; 219 automated tests), and VektorDeck (local-first AI workstation manager; public source release 1.0.0). I also build field-tested data and decision systems and smaller reliability-focused tools.
->
-> I'm interested in software engineering, QA / automation, and technical systems roles where practical debugging, reproducible validation, and clear evidence matter. Based in Japan and open to remote / global collaboration.
->
-> Portfolio: https://marcelosofficial-ctrl.github.io/portfolio/  
-> GitHub: https://github.com/marcelosofficial-ctrl
+### Featured order
 
-The copy deliberately does not give language proficiency levels, claim a formal software-employer history, invent years in software, or describe RevDev as a released product.
+1. Portfolio homepage.
+2. Software / QA résumé page.
+3. CrashScope case study.
+4. EasyFlix case study.
+5. VektorDeck case study.
+6. Retro Game Vision case study when relevant to computer-vision/data roles.
 
-### Featured section order
+RevDev is not a lead Featured item; if used under Projects it must remain labelled active development, acceptance pending and not released.
 
-1. Portfolio homepage — the starting point and complete case-study index.
-2. CrashScope case study — strongest Windows diagnostics proof.
-3. EasyFlix case study — strongest released-product / testing / packaging proof.
-4. VektorDeck case study — local-AI differentiator.
-5. Software / QA résumé PDF or résumé page — direct hiring document.
-6. Retro Game Vision case study may replace or follow the résumé when the role emphasizes data, computer vision or provenance.
+### Skills
 
-RevDev can be added as an in-development case study when useful for a role, but should never be shown as a public release.
+Suggested pinned top three: Software Development, Software Testing, Test Automation. Supporting skills are limited to documented technology and demonstrated work. Do not fabricate endorsements, assessments or proficiency levels.
 
-### Experience and credentials guardrail
+### Experience fact-check
 
-Do not create an employment entry such as “Senior Software Engineer”, “QA Engineer”, or “Founder” without the owner confirming the exact title, dates, and employment/independent status.
+Current sources describe electrical trade experience (4,000+ hours), coffee operations at Alma, selected hospitality/customer-service roles, and English teaching at Smile International School. Exact job titles, employers, dates, employment types and some education/credential details are incomplete. Unit 7 provides per-role confirmation checklists and cautious draft descriptions. Do not add a software-employer job, Founder or Consultant role without owner confirmation.
 
-The current public source describes electrical trade experience, coffee operations at Alma, and selected customer-service/teaching work, but it does not provide enough complete employer/date/title information to author or reorder a fully verified LinkedIn employment history. Unit 7 should prepare a fact-check list rather than fabricate missing details.
+### Cover image
 
-Use the Projects / Featured areas for personal software projects. Do not present a personal project as a job at an employer.
-
-### Skills shortlist
-
-Keep a focused, truthful list that reflects code and proof:
-- C# / .NET
-- Python
-- Software Testing
-- Test Automation / QA Automation
-- Debugging
-- Windows Development
-- SQLite / SQL
-- Git and GitHub Actions
-- React / TypeScript
-- FastAPI
-- Computer Vision
-- Local AI Tooling
-
-Pin/select the skills most relevant to the target job; do not claim an endorsement, assessment, certificate, or proficiency level that does not exist.
-
-### LinkedIn cover banner
-
-LinkedIn's official Help Center recommends a personal profile background image of **1584 × 396 px**, JPG or PNG, under 8 MB. The cover sits behind the profile photo; LinkedIn also notes that display can vary by browser window and screen resolution. Official reference: [Add or change the cover image on your profile](https://www.linkedin.com/help/linkedin/answer/a568217) and [Photo won't upload to your profile](https://www.linkedin.com/help/linkedin/answer/a549049).
-
-Design direction:
-- Keep MARCELO/LAB graphite, off-white and acid-lime signal language.
-- Include the name/brand, primary career direction, and the positioning line at most.
-- Keep the left/lower-left area visually quiet because the profile photo overlaps the cover.
-- Keep essential text away from all edges and centered safely toward the middle/right.
-- Avoid metrics, fake terminal readouts, extra stack badges, dense text, and an imitation company banner.
-- Export PNG or JPG at the current official recommended dimensions; verify the actual upload preview on desktop and mobile before the owner saves it.
+Unit 7 prepared an upload-ready PNG at **1584 × 396 px** and an editable SVG at `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`. The artwork follows the established graphite/off-white/lime language and leaves the lower-left quiet for the overlapping profile portrait. LinkedIn's Help Center specifies the 1584 × 396 recommendation and PNG/JPEG support. The actual crop must still be checked in LinkedIn on desktop and mobile.
 
 ### Owner review boundary
 
-Unit 7 can prepare copy and an image file for the owner to upload. Do not claim the live LinkedIn headline, About, Featured list, Experience, Skills or cover image was updated. The user must review and apply the changes in their own account.
+No LinkedIn headline, About, Featured, Experience, Skills, profile photo or cover image was changed in the account. The owner must verify missing Experience facts before applying the package.
 
 ## 7. Cross-platform quality gates
 
