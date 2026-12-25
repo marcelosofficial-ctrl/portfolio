@@ -28,6 +28,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 22 | Put the keyboard focus ring back on the carousel | LIVE | The pause control and the focused-tool cards had outline:none on focus. The lime ring is restored. Main 141f2fe. Deploy 51714277433 succeeded |
 | 23 | Use a slashed zero on code-like numbers | LIVE | Version chips, proof values, decision codes and case-study readouts now request a slashed zero. Main de23050. Deploy 51714895100 succeeded |
 | 24 | Make architecture captions readable | LIVE | Case-study diagram captions move from about 4.27:1 to 5.99:1. Node titles stay brighter. Main af1f733. Deploy 51716854114 succeeded |
-| 25 | Make rule-table keys readable | READY TO PUBLISH with this commit | Keys such as CONTROL SURFACE move from 3.36:1 to 6.30:1. The sentence in each row stays brighter. No sideways scroll at 1280 or 390 |
+| 25 | Make rule-table keys readable | LIVE | Keys such as CONTROL SURFACE move from 3.36:1 to 6.30:1. The sentence in each row stays brighter. Main a1ffe98. Deploy 51719587650 succeeded |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
