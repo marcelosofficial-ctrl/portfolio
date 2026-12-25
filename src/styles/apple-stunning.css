@@ -146,6 +146,19 @@ main .project-snapshot {
   .scroll-progress { display: none; }
 }
 
+/* Reduced transparency: solid surfaces so glass never relies on blur alone */
+@media (prefers-reduced-transparency: reduce) {
+  .site-header,
+  .mobile-nav,
+  .language-toggle {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .site-header { background: rgba(11, 13, 14, .94); }
+  .mobile-nav { background: rgba(11, 13, 14, .97); }
+  .language-toggle { background: rgba(11, 15, 16, .92); }
+}
+
 /* 60fps motion: compositor properties only. Overrides earlier blur-on-entrance keyframes. */
 @media (prefers-reduced-motion: no-preference) {
   @keyframes apple-rise {
