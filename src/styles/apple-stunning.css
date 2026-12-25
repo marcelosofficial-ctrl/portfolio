@@ -368,3 +368,8 @@ main .project-snapshot {
     transition: transform .45s var(--stunning-out);
   }
 }
+
+/* Desktop header: press and focus */
+.site-header nav a:active { transform: scale(.98); }
+.site-header nav a:focus-visible { outline: 1px solid #d6ff57; outline-offset: 6px; }
+
