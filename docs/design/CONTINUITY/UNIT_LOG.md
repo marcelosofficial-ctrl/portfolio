@@ -25,6 +25,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 19 | Make the language switch and proof labels readable | LIVE | Inactive ENG/日本語 label moves to 5.18:1. Case-study keys, portrait name, and integrity readouts move to #8b9498. Decorative indexes stay ghosted. Main 15389d3. Deploy 51711504242 succeeded |
 | 20 | Make section kickers and proof captions readable | LIVE | Gray section labels and homepage proof captions move to 6.30:1 and weight 500. Hero eyebrows stay lime. Decorative art labels stay ghosted. Main ed3b6ed. Deploy 51713111967 succeeded |
 | 21 | Make project-card proof keys readable | LIVE | Card labels such as Stack and Automated tests, plus Retro decision lines, move from about 4.27:1 to 6.30:1. Illustration labels stay ghosted. Main d4067e8. Deploy 51713629648 succeeded |
-| 22 | Put the keyboard focus ring back on the carousel | READY TO PUBLISH with this commit | The pause control and the focused-tool cards had outline:none on focus. The lime ring is restored. Verified on the active card and the pause button |
+| 22 | Put the keyboard focus ring back on the carousel | LIVE | The pause control and the focused-tool cards had outline:none on focus. The lime ring is restored. Main 141f2fe. Deploy 51714277433 succeeded |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
