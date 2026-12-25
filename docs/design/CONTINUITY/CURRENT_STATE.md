@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-24  
-**Current status:** Units 1–7 are COMPLETE. Unit 6's GitHub profile proposal remains in draft PR #2 (unmerged). Unit 7's LinkedIn copy/skills/Featured/Experience-check package and cover PNG are ready for owner review; LinkedIn itself was not accessed or changed. Next: Unit 8 — focused website refinements.
+**Current status:** Units 1–8 are COMPLETE as scoped proposals/refinements. Unit 8 source changes are committed on the isolated website design branch at `290db991c3c96a0f59017fa2d29a76c9eafe2906`; no production merge or deployment. Unit 6 GitHub profile proposal remains in draft PR #2 (unmerged). Unit 7 LinkedIn materials remain ready for owner review; LinkedIn itself was not accessed or changed. Next: Unit 9 — build, artifact, content and responsive-browser QA.
 
 ## Repositories and branches
 
@@ -31,6 +31,20 @@ Unit 7 kit: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. Unit report: 
 ## Next
 
 **Unit 8 — focused website refinements** on the current live HEAD of `design/career-brand-refresh-2026-12-24`. Re-fetch the branch, read the Unit 3 audit, proof inventory, cross-platform spec, Taste+Emil checklist and current website source. Identify the smallest high-value fixes, preserve existing Astro design and working interactions, and save a separate review-ready checkpoint. No rebuild, production merge, Pages deployment or profile PR merge without owner approval.
+
+## Unit 8 — website refinements (source changes saved; QA pending)
+
+- Report: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`
+- Design branch commit: `290db991c3c96a0f59017fa2d29a76c9eafe2906`
+- Parent: `14bf3223f12dfa42c0df0122ac18f2305ab60689`
+- Exactly 10 modified source paths: English/Japanese home, About and Software/QA résumé pages, plus their existing style files.
+- Recruiter-facing detailed project order is CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel retains its existing editorial sequence and controls.
+- Canonical role line is present on both homepages and both Software/QA résumé pages. English About target-role copy was aligned; Japanese About already expressed the same target categories in Japanese.
+- Selected information-bearing metadata colors were raised to `#9aa3a0` (and status metadata to `#a0aaa6`) in existing CSS owners. This is a targeted source change, not a full contrast audit.
+- Source-level checks and GitHub compare passed. The branch is one commit ahead of its previous checkpoint and zero commits behind.
+- Not yet run: Astro build, artifact checks, link/case-study route checks, rendered viewport screenshots, 200% zoom, interaction/keyboard/focus checks, reduced-motion checks, or browser QA. Do not describe Unit 8 as visually/browser-tested.
+- The static downloadable PDF at `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` was not changed. Unit 9 must compare it with the updated HTML résumé and decide whether an update is justified before the final review.
+- A draft website PR/CI run is the next safe mechanism for build verification; do not merge or deploy.
 
 ## LinkedIn safety and accuracy
 

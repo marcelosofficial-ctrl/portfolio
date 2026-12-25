@@ -3,7 +3,7 @@
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
 **Units:** 1–7 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation, GitHub profile refresh proposal, LinkedIn preparation package  
-**Status:** Units 1–7 complete; website production and GitHub profile main remain untouched; profile proposal remains in draft PR #2; LinkedIn materials are ready for owner review; next is Unit 8 website refinements  
+**Status:** Units 1–8 complete as scoped; website source refinements are saved on the design branch; website production and GitHub profile main remain untouched; profile proposal remains in draft PR #2; LinkedIn materials are ready for owner review; next is Unit 9 QA  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
@@ -236,3 +236,12 @@ No rendered browser desktop/mobile preview was completed, and no public profile 
 ## 14. Next action
 
 **Unit 7 — LinkedIn package for owner review.** Prepare a final headline, About, Featured order, Skills recommendations, Experience fact-check list, and a 1584 × 396 cover asset. Do not access or edit LinkedIn. Do not invent job titles/dates, employment status, language levels or credentials.
+
+
+## 14. Unit 8 implementation record — 24 December 2026
+
+Unit 8 implemented the highest-value Unit 3/4 refinements on `design/career-brand-refresh-2026-12-24` only. Commit: `290db991c3c96a0f59017fa2d29a76c9eafe2906` (parent `14bf3223f12dfa42c0df0122ac18f2305ab60689`). The 10 changed files are the English/Japanese homepage, About and Software/QA résumé source pages and their existing identity/mobile/About/résumé CSS files.
+
+The detailed selected-work cards, About achievements and HTML résumés now follow CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel deliberately retains its existing editorial sequence and five controls. The canonical role wording was added below the English and Japanese home hero titles and aligned on both résumé pages; the English About target-role copy was aligned, while Japanese About already expressed the same categories naturally. Selected information-bearing metadata colors were raised in their existing CSS ownership layers.
+
+The implementation is source-checked and GitHub-compare-checked, but not yet built or visually tested. No screenshot, responsive-browser, keyboard, focus, reduced-motion, touch, 200% zoom, or horizontal-overflow check has passed in Unit 8. The separate downloadable PDF `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` was not changed; Unit 9 must compare it with the HTML résumé. Production `main` and preservation remain unchanged. Full details: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`.

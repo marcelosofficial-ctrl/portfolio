@@ -44,13 +44,15 @@ Exactly one bounded unit per assistant exchange; absolute limit 15. Save evidenc
 
 ## 4. Current progress and next action
 
-Units 1–7 are complete.
+Units 1–8 are complete as scoped; Unit 8 source changes are saved and Unit 9 QA is next.
 
 - Unit 6 GitHub profile proposal is in draft PR #2. It is not merged or published; keep it awaiting owner review.
 - Unit 7 LinkedIn copy, skills, Featured order, Experience fact-check and cover asset are prepared for owner review in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. The report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG source is `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`; an upload-ready 1584 × 396 PNG was produced in the originating chat. No LinkedIn account was accessed or edited.
 - Exact Experience dates/titles/employers and some credential/language facts remain for owner confirmation.
 
-Next: **Unit 8 — evidence-led refinements to the existing website** on the current live HEAD of `design/career-brand-refresh-2026-12-24`. Read the Unit 3 audit, proof inventory, cross-platform spec, current website source and Taste/Emil workflow. Do not rebuild or deploy production.
+Unit 8 report: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`. Source commit: `290db991c3c96a0f59017fa2d29a76c9eafe2906` (10 source/style paths). The detailed recruiter-facing project cards, About achievements and English/Japanese Software/QA HTML résumés now use CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel retains its existing editorial sequence and controls. Selected metadata labels have stronger contrast; the canonical role line is visible on both homepages and both Software/QA résumé pages. No production files changed.
+
+Next: **Unit 9 — build and responsive/browser QA** on the design branch. Run `npm run build:verify` through safe PR CI or a trusted checkout; check routes/assets and inspect `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` because Unit 8 changed the HTML résumé only. Then follow the Taste/Emil viewport, keyboard/focus, reduced-motion, touch, zoom and overflow checklist. Do not merge or deploy.
 
 ## 5. Safety
 
@@ -74,5 +76,6 @@ A unit requires a useful deliverable, evidence, a GitHub commit, changed-path ve
 - Website audit: `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`
 - Unit 6 report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`
 - Unit 7 LinkedIn kit/report: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`, `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`
+- Unit 8 website refinements: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`
 - AI continuity: `docs/design/CONTINUITY/`
 - Pinned upstream skills and licenses: `docs/design/reference-skills/upstream/`

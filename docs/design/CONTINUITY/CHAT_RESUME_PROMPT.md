@@ -14,7 +14,7 @@ Fetch these before working:
 
 ## Current state
 
-Units 1–7 are complete. Unit 6 profile proposal is open in draft PR #2 and remains unmerged. Unit 7 LinkedIn materials are prepared for owner review; no LinkedIn account was accessed or changed.
+Units 1–8 are complete as scoped. Unit 6 profile proposal is open in draft PR #2 and remains unmerged. Unit 7 LinkedIn materials are prepared for owner review; no LinkedIn account was accessed or changed.
 
 Read:
 - `docs/design/CONTINUITY/CURRENT_STATE.md`
@@ -30,7 +30,11 @@ Read:
 
 ## Next unit
 
-**Unit 8 — targeted, evidence-backed refinements to the existing website**, on the current live HEAD of `design/career-brand-refresh-2026-12-24`. Do not rebuild. Use the Unit 3 audit and current source to make the smallest high-value improvements. Apply pinned Taste and Emil workflows. Do not claim browser QA unless a real browser test ran.
+**Unit 9 — build, content, artifact and responsive-browser QA**, on the latest live HEAD of `design/career-brand-refresh-2026-12-24`. Unit 8 source commit is `290db991c3c96a0f59017fa2d29a76c9eafe2906` and its report is `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`. Re-fetch live refs first. Run `npm run build:verify` safely via draft PR CI or a trusted checkout; check project routes/assets; compare the HTML Software/QA résumé against `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf`; then complete Taste/Emil viewport, keyboard/focus, reduced-motion, touch, zoom and overflow review. Be exact about what did and did not run. Do not merge or deploy.
+
+## Unit 8 result
+
+The detailed recruiter-facing cards, About achievements and both English/Japanese Software/QA HTML résumé lists now use CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel remains in its earlier editorial sequence. The role line and selected metadata contrast were improved. Exactly ten source/style files changed in one commit. The downloadable PDF remains unchanged and must be inspected in Unit 9.
 
 ## Safety
 
