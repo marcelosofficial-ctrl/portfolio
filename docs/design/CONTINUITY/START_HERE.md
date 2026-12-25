@@ -44,7 +44,7 @@ Exactly one bounded unit per assistant exchange; absolute limit 15. Save evidenc
 
 ## 4. Current progress and next action
 
-Units 1–15 are recorded. The design branch is ahead of the live site. Hiring readers are pointed at the Software/QA résumé from the menu, About, Contact, case studies, and the support résumé. Read `docs/design/CONTINUITY/CURRENT_STATE.md`. Do not merge PR #39, profile PR #2, or deploy unless the owner explicitly approves that exact surface. Re-fetch the design branch before editing.
+The website refresh is merged. `main` is `c14cde0a3250b7760044f5a2d3ecceac25e0d0b4` from pull request #39. The GitHub profile refresh is merged. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc` from pull request #2. The old website source is still on `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Read `docs/design/CONTINUITY/CURRENT_STATE.md` and re-fetch before editing. Do not invent employment dates or titles.
 
 - Unit 6 GitHub profile proposal is in draft PR #2. It is not merged or published; keep it awaiting owner review.
 - Unit 7 LinkedIn copy, skills, Featured order, Experience fact-check and cover asset are prepared for owner review in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. The report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG source is `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`; an upload-ready 1584 × 396 PNG was produced in the originating chat. No LinkedIn account was accessed or edited.

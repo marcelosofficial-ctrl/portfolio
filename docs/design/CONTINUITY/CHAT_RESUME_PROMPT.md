@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action: wait for the owner.** Do not merge PR #39 or deploy. Do not edit LinkedIn or invent employment dates and titles. The website proposal now uses one job line on the menu, About, Contact, case studies, and the support résumé. If the owner wants another change, edit only `design/career-brand-refresh-2026-12-24`. If they explicitly approve the website, merge PR #39 only. Profile PR #2 and LinkedIn stay separate decisions.
+**Next action:** Confirm GitHub Pages deploy run `51710065034` succeeded for website `main` `c14cde0a3250b7760044f5a2d3ecceac25e0d0b4`. Profile `main` is already `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. Do not edit LinkedIn. Do not invent dates or titles. The old site source is `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Further website edits should be new commits, not a rebuild.
 
 ## Unit 8 result
 

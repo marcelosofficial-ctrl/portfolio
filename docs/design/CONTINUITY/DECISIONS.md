@@ -9,7 +9,7 @@ This file records decisions already expressed or approved by the owner. Do not s
 4. Use Emil Kowalski skills and Taste Skill as actual design-engineering inputs. Pinned source instructions are stored under docs/design/reference-skills/upstream/.
 5. Save work, evidence, decisions, paths and next steps in GitHub so a new chat or another AI can continue without conversation history.
 6. Exactly one bounded unit per assistant exchange; maximum 15 units for career brand.
-7. Do not merge or deploy production without owner approval.
+7. The owner approved publishing the prepared website and GitHub profile on 2026-12-25. That approval does not cover invented LinkedIn dates, titles, or credentials.
 
 ## Working decisions
 - Primary positioning: "I turn real-world friction into software that earns trust."
@@ -17,12 +17,12 @@ This file records decisions already expressed or approved by the owner. Do not s
 - Default project priority: CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev.
 - Keep maturity distinctions exact: released, public source release, field-tested/private production and in-development are different.
 - Public contact remains LinkedIn and the portfolio contact route; do not add historical personal email.
-- LinkedIn copy and cover image are prepared for owner review. Do not claim the live account was edited.
-- GitHub profile changes belong on a separate branch. Do not edit its main branch directly.
+- LinkedIn copy and cover image are prepared. The account itself was not edited.
+- GitHub profile pull request #2 was merged on 2026-12-25. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
 
 ## Not yet approved
-- Any public website/profile copy or design change, production change, merge or deploy.
-- Any permanent global taste rule beyond owner-confirmed decisions. Emil's learn-taste process says propose rules first and persist only approved rules.
+- Inventing LinkedIn employment dates, official titles, employer names, credentials, or language levels.
+- Any further visual redesign beyond the merged refresh.
 
 ## Conflicts / precedence
 If a chat, stale handoff or agent suggests another plan, prefer this file and live design branch. If two owner decisions conflict, ask the most useful clarification before a consequential change.
