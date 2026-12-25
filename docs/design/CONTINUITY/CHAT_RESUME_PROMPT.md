@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action:** Publish the section-kicker contrast if it is not already on `main`. The previous live site is `15389d3` with deploy `51711504242`. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
+**Next action:** Publish the project-card proof-key contrast if it is not already on `main`. The previous live site is `ed3b6ed` with deploy `51713111967`. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Unit 8 result
 
