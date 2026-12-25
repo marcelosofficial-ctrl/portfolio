@@ -44,7 +44,7 @@ Exactly one bounded unit per assistant exchange; absolute limit 15. Save evidenc
 
 ## 4. Current progress and next action
 
-Units 1–10 are complete on `design/career-brand-refresh-2026-12-24`. The résumé PDF is synced. The live site is unchanged. Read `docs/design/UNIT_10_VISUAL_POLISH_2026-12-25.md` and `docs/design/CONTINUITY/CURRENT_STATE.md`, re-fetch the branch, and do not merge PR #39 unless the owner explicitly approves production. Unit 12 is that approval gate.
+Units 1–12 are recorded. Design head `17d0817b2a3fff30d791da898ad07f5c6be3b3ae` passed CI run `51707538019`. Read `docs/design/UNIT_12_OWNER_REVIEW_2026-12-25.md` next. Do not merge PR #39, profile PR #2, or deploy unless the owner explicitly approves that exact surface.
 
 - Unit 6 GitHub profile proposal is in draft PR #2. It is not merged or published; keep it awaiting owner review.
 - Unit 7 LinkedIn copy, skills, Featured order, Experience fact-check and cover asset are prepared for owner review in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. The report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG source is `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`; an upload-ready 1584 × 396 PNG was produced in the originating chat. No LinkedIn account was accessed or edited.

@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Units 1–10 are complete on the design branch. The résumé PDF in `public/resume/` now matches the HTML résumé (2 A4 pages, SHA-256 `5cf5b071c89dd73b46afb580eb6732b242fcc5ede3299fdc448de9e6780b711e`). Unit 10 added `src/styles/career-polish.css` and small English/Japanese homepage edits. Overflow, carousel, mobile Escape, reduced-motion and `npm run verify` passed on that build. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Next is Unit 12: owner review and an explicit yes before any merge or deploy. Do not start a new website.
+**Current status:** Units 1–12 review package are saved. Design head `17d0817b2a3fff30d791da898ad07f5c6be3b3ae` passed CI run `51707538019`. The résumé PDF in the design branch matches the HTML résumé. Draft PR #39 is still open and unmerged. Its GitHub description may still mention an old PDF blocker; trust this file and `docs/design/UNIT_12_OWNER_REVIEW_2026-12-25.md` instead. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Next action is the owner's explicit yes or a requested change. Do not merge, deploy, or edit LinkedIn.
 
 ## Repositories and branches
 
@@ -54,8 +54,8 @@ Unit 7 kit: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. Unit report: 
 - Passing GitHub Actions CI: run `51704065887` (281 assertions; 694 local references; build, portfolio verifier and artifact verifier passed).
 - Chromium tested English homepage at 320/390/768/1024/1440/1920; Japanese homepage/About/English and Japanese Software/QA résumé at 390; English résumé at 1440. No document-level horizontal overflow or broken image elements were reported.
 - Focused-tools carousel: 2×2 at 390, 1440 and 1920; single column at 320. Other four slides were checked at desktop. Next/pause, mobile nav + Escape focus restoration and reduced-motion checks passed. 200%-equivalent CSS zoom test passed (not native browser zoom).
-- Replacement PDF generated and verified locally: `Marcelo_Ellwanger_Software_QA_Resume_Updated.pdf`, 2 A4 pages, 160,073 bytes; SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`.
-- IMPORTANT: repository PDF at `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` remains stale and is not yet replaced. Keep PR #39 draft and unmerged; Unit 10/owner approval is blocked until the public PDF is replaced and CI verifies its artifact.
+- Historical note, superseded: an earlier local PDF (160,073 bytes, SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`) never reached GitHub because the chat upload timed out.
+- Resolved in Unit 10: `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` on the design branch is the 2-page file, 73,360 bytes, SHA-256 `5cf5b071c89dd73b46afb580eb6732b242fcc5ede3299fdc448de9e6780b711e`. CI run `51707538019` passed on that commit. Do not ask the owner to upload another PDF.
 - Full QA results and limitations are recorded in the Unit 9 report. No physical-device or screen-reader test was completed.
 
 ## LinkedIn safety and accuracy

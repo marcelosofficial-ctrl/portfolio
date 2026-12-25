@@ -34,7 +34,7 @@ Read:
 
 ## Unit 8 result
 
-The detailed recruiter-facing cards, About achievements and both English/Japanese Software/QA HTML résumé lists now use CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel remains in its earlier editorial sequence. The role line and selected metadata contrast were improved. The page/style implementation touched ten files, and `scripts/verify-dist.mjs` was updated to expect the canonical EN/JA résumé role line. The first CI attempt exposed those two stale expectations; the corrected run 51699244133 passed all build/content/artifact checks. The downloadable PDF remains unchanged and must be inspected in Unit 9.
+The detailed recruiter-facing cards, About achievements and both English/Japanese Software/QA HTML résumé lists now use CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel remains in its earlier editorial sequence. The role line and selected metadata contrast were improved. The page/style implementation touched ten files, and `scripts/verify-dist.mjs` was updated to expect the canonical EN/JA résumé role line. The first CI attempt exposed those two stale expectations; the corrected run 51699244133 passed all build/content/artifact checks. The downloadable PDF was replaced later, in Unit 10.
 
 ## Unit 8 verification
 
@@ -48,11 +48,11 @@ The detailed recruiter-facing cards, About achievements and both English/Japanes
 - Draft PR #39: https://github.com/marcelosofficial-ctrl/portfolio/pull/39 (open, draft, unmerged).
 - Passing Unit 9 CI: https://github.com/marcelosofficial-ctrl/portfolio/actions/runs/51704065887.
 - Responsive Chromium tests and key interaction checks passed; full results are in `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`.
-- Public PDF is still stale; no merge/deploy until its source file is synchronized and rechecked.
+- Public PDF was replaced on the design branch in Unit 10 and checked by CI run 51707538019. Do not upload another copy.
 
 ## Unit 9 handoff file
 
-Prepared file name matches the repository path: `Marcelo_Ellwanger_Software_QA_Resume.pdf`. Download from the originating chat; verified 2-page A4, 160,073 bytes, SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`.
+Superseded. The design branch already contains the résumé PDF. Current file: 2 A4 pages, 73,360 bytes, SHA-256 `5cf5b071c89dd73b46afb580eb6732b242fcc5ede3299fdc448de9e6780b711e`. Review instructions: `docs/design/UNIT_12_OWNER_REVIEW_2026-12-25.md`.
 
 ## Safety
 
