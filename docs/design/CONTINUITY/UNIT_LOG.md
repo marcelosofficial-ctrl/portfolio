@@ -37,5 +37,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 31 | Reduced-transparency solid fallback for glass surfaces | LIVE — main 2ffc3ed | UNIT_31_REDUCED_TRANSPARENCY_2026-12-25.md |
 | 32 | Skip-to-content link (keyboard focus reveal) | LIVE — main 533a8ec | UNIT_32_SKIP_LINK_2026-12-25.md |
 | 33 | Smooth in-page scroll, display legibility, header settle | LIVE — main 6843aae | UNIT_33_SMOOTH_SCROLL_LEGIBILITY_2026-12-25.md |
+| 34 | Style real mobile menu button and expand language hit area | LIVE — main 9255960 | UNIT_34_MOBILE_MENU_BUTTON_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
