@@ -2575,3 +2575,47 @@ main:has(.identity-hero) .project-carousel-slide p{
     line-height: 1.35;
   }
 }
+
+
+/* Unit 9: give the long Retro title and the four-project slide enough editorial
+   space at medium desktop widths. The large-desktop four-card row is retained. */
+@media (min-width:1101px) and (max-width:1599px) {
+  main:has(.identity-hero) .retro-carousel-slide .carousel-slide-copy h2 {
+    font-size: clamp(1.85rem, 2.15vw, 2.15rem);
+    line-height: .98;
+    letter-spacing: -.045em;
+  }
+  main:has(.identity-hero) .carousel-small-projects-slide {
+    gap: 16px !important;
+    padding: 28px !important;
+  }
+  main:has(.identity-hero) .carousel-small-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  main:has(.identity-hero) .carousel-small-card {
+    padding: 13px 15px;
+  }
+  main:has(.identity-hero) .carousel-small-card .eyebrow {
+    min-height: 1.35em;
+    font-size: .48rem;
+  }
+  main:has(.identity-hero) .carousel-small-card h3 {
+    margin: 7px 0 5px;
+    font-size: 1.18rem;
+    line-height: 1.05;
+    letter-spacing: -.035em;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+  }
+  main:has(.identity-hero) .carousel-small-card p {
+    font-size: .78rem;
+    line-height: 1.38;
+  }
+  main:has(.identity-hero) .carousel-small-meta {
+    padding-top: 8px;
+    font-size: .48rem;
+  }
+}
