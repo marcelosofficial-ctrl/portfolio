@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action:** Publish the readable-link polish if it is not already on `main`. The previous live site is `18e8c29` with deploy `51710466702`. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
+**Next action:** Publish the language-switch and proof-label contrast if it is not already on `main`. The previous live site is `1c6b590` with deploy `51710966290`. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Unit 8 result
 

@@ -44,7 +44,7 @@ Exactly one bounded unit per assistant exchange; absolute limit 15. Save evidenc
 
 ## 4. Current progress and next action
 
-The website refresh is live. `main` is `18e8c29c66fae5137a18892d05ca11e9b76afb30`. Deploy run `51710466702` succeeded. The GitHub profile refresh is merged. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The old website source is still on `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Read `docs/design/CONTINUITY/CURRENT_STATE.md` and re-fetch before editing. Do not invent employment dates or titles. Do not start a new website.
+The website refresh is live. `main` is `1c6b590b182e7f26a2fbbbb05e5509bce0badabd`. Deploy run `51710966290` succeeded. The GitHub profile refresh is merged. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The old website source is still on `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Read `docs/design/CONTINUITY/CURRENT_STATE.md` and re-fetch before editing. Do not invent employment dates or titles. Do not start a new website.
 
 - Unit 6 GitHub profile proposal is in draft PR #2. It is not merged or published; keep it awaiting owner review.
 - Unit 7 LinkedIn copy, skills, Featured order, Experience fact-check and cover asset are prepared for owner review in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. The report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG source is `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`; an upload-ready 1584 × 396 PNG was produced in the originating chat. No LinkedIn account was accessed or edited.
