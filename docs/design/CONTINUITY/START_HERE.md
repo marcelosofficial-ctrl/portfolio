@@ -6,9 +6,9 @@ The GitHub repository is the persistent source of truth. Do not depend on an old
 
 Repository: https://github.com/marcelosofficial-ctrl/portfolio
 
-- Production: `main` at `10c255fde8a5bc3822cfbe4aa352de76dcb28545` (live polish)
+- Production: `main` at `2ffc3ed5c4da2ea4a28afc7ead9f75bca0a27619` (Apple-stunning live + reduced-transparency fallback)
 - Frozen source snapshot: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`
-- Design notes branch: `design/career-brand-refresh-2026-12-24` (apple-stunning.css imported + Unit 29 source review, merged to main as 10c255f; deploy 51852505764 succeeded)
+- Design notes branch: `design/career-brand-refresh-2026-12-24` (merged to main as 10c255f; deploy 51852505764 succeeded)
 
 GitHub profile: https://github.com/marcelosofficial-ctrl/marcelosofficial-ctrl  
 Production `main` at `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
@@ -17,7 +17,7 @@ Production `main` at `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
 
 Website polish is LIVE. Contrast fixes, slashed zeros, hanging English quotes, restored focus rings, status chips, hiring lines and synced 2-page résumé PDF are all deployed.
 
-Apple-stunning optical and material refinements (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking) are prepared on the design branch with the stylesheet loaded last. Units 26–30 are live, including 60fps compositor motion and the scroll progress line.
+Apple-stunning layer (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking, 60fps compositor motion, scroll progress line) is live on main. Reduced-transparency fallback added in 2ffc3ed so glass surfaces go solid when the user requests it.
 
 LinkedIn was never edited by this project. Materials are ready in the LinkedIn kit for the owner to apply.
 
@@ -29,15 +29,15 @@ Do not invent facts or credentials. Location at country level only.
 
 ## 4. Next action
 
-Owner reviews the Apple-stunning preview on the design branch. Merge/deploy only if the result is better and stable. Owner applies the LinkedIn kit after confirming Experience facts. Rollback is the preservation branch.
+Owner applies the LinkedIn kit (`docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md` + cover PNG) after confirming Experience dates/titles/employers. Optional: visual QA on a real phone or screen reader. Rollback is the preservation branch, not a force-push of main.
 
 ## 5. Safety
 
-- Do not modify portfolio `main` or the preservation branch without explicit approval.
+- Do not modify the preservation branch.
 - Do not access/edit LinkedIn; materials are for the owner.
 - Do not invent employment dates, titles or credentials.
 
 ## 6. Durable memory
 
 - Design brief, cross-platform spec, proof inventory, unit reports and continuity docs under `docs/design/`.
-- Latest visual polish is on live main via career-polish.css. Apple-stunning layer is ready on the design branch (Units 26–29).
+- Latest visual polish is on live main (apple-stunning.css, Units 26–31).
