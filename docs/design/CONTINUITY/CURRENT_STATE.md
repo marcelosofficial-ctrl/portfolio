@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Units 1–12 review package are saved. Design head `17d0817b2a3fff30d791da898ad07f5c6be3b3ae` passed CI run `51707538019`. The résumé PDF in the design branch matches the HTML résumé. Draft PR #39 is still open and unmerged. Its GitHub description may still mention an old PDF blocker; trust this file and `docs/design/UNIT_12_OWNER_REVIEW_2026-12-25.md` instead. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Next action is the owner's explicit yes or a requested change. Do not merge, deploy, or edit LinkedIn.
+**Current status:** Units 1–13 are saved on the design branch. The live site is unchanged. CI run `51707838604` passed on docs head `efe5c3c`. After that, the menu’s Résumé link was pointed at the Software/QA résumé in English and Japanese, and the balanced résumé’s projects were reordered to CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. Local `npm run build` and `npm run verify` passed on that change. GitHub Actions for the new commit must be re-checked after push. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn.
 
 ## Repositories and branches
 

@@ -15,6 +15,7 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 9 | Rendered browser QA, résumé PDF and content review | QA COMPLETE; PDF now replaced in Unit 10 | CI run 51704065887 passed; viewport/interaction checks passed; see Unit 9 report |
 | 10 | Dedicated visual polish pass on the existing MARCELO/LAB website | COMPLETE — design branch only, not merged | career-polish.css; EN/JA proof order and status chips; synced 2-page résumé PDF; report UNIT_10_VISUAL_POLISH_2026-12-25.md |
 | 11 | Build + rendered-browser QA after visual polish | CHECKS DONE WITH UNIT 10 | Overflow, carousel, mobile Escape, reduced-motion and verifier passed on the polished build. Physical device, screen reader and native 200% zoom were not run |
-| 12 | Before/after review and owner approval for production | REVIEW SAVED — waiting for the owner | UNIT_12_OWNER_REVIEW_2026-12-25.md. CI 51707538019 passed. Do not merge or deploy without an explicit yes |
+| 12 | Before/after review and owner approval for production | REVIEW SAVED — waiting for the owner | UNIT_12_OWNER_REVIEW_2026-12-25.md. CI 51707838604 passed on the docs head. Do not merge or deploy without an explicit yes |
+| 13 | Make the default résumé path match the job target | COMPLETE on the design branch — not merged | Menu Résumé now opens the Software/QA page in English and Japanese. Balanced-profile projects follow CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. Local build and verifier passed |
 
-Stop earlier if the work is already strong. Do not add units to reach 15. The plan now ends at Unit 12 unless a new, clearly useful requirement appears. LinkedIn account and production branches remain untouched.
+Unit 13 was added because the menu still opened the balanced résumé, which leads with support. Do not add more units unless a real gap remains. LinkedIn, the GitHub profile, and production stay untouched until the owner names that surface.

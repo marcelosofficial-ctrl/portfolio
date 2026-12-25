@@ -99,3 +99,21 @@ main:has(.identity-hero) .hero-actions .button {
     transition: none;
   }
 }
+
+/* The menu's Résumé link now opens the Software / QA page.
+   The balanced profile still explains that, in the same type already used for résumé titles. */
+.resume-route-note {
+  max-width: 42rem;
+  margin: 12px 0 0;
+  color: #c5cac8;
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.resume-route-note a {
+  color: #edf6d4;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+@media print {
+  .resume-route-note { display: none !important; }
+}

@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action: Unit 12, owner review only.** Do not upload another PDF. Do not merge PR #39 or deploy. Show the owner what changed, the rollback path, and wait for an explicit yes before production. If they want more visual polish, edit only `design/career-brand-refresh-2026-12-24` and keep the existing Astro site.
+**Next action: wait for the owner.** Do not merge PR #39 or deploy. Do not upload another PDF. The menu now opens the Software/QA résumé; the balanced profile remains at `/resume/`. If the owner wants another change, edit only `design/career-brand-refresh-2026-12-24`. If they explicitly approve the website, merge PR #39 only. Profile PR #2 and LinkedIn stay separate decisions.
 
 ## Unit 8 result
 

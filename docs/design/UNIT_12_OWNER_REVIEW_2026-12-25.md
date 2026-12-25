@@ -28,6 +28,7 @@ Website draft, if you say yes later:
 - Proof numbers lead with CrashScope 266/266 and EasyFlix 219.
 - Released work uses a solid lime chip. Work still in progress stays an outline. The words still say the status.
 - The downloadable Software/QA PDF matches the on-page résumé. Two A4 pages. SHA-256 `5cf5b071c89dd73b46afb580eb6732b242fcc5ede3299fdc448de9e6780b711e`.
+- The menu’s Résumé link opens the Software/QA page in English and Japanese. The balanced profile and the support profile are still available. On the balanced profile, projects now follow CrashScope, EasyFlix, VektorDeck, Retro Game Vision, RevDev, and a sentence points engineering readers to the Software/QA page.
 
 Separate drafts, still waiting, not part of this yes:
 
