@@ -64,3 +64,8 @@ Prepared file name matches the repository path: `Marcelo_Ellwanger_Software_QA_R
 - Prefer built-in tools. Claude's free-plan daily quota is small; reserve it for truly necessary work.
 - Exactly one bounded unit per exchange; maximum 15 total. Checkpoint GitHub and update continuity at unit boundaries.
 - Explain in plain language and report unrun checks honestly.
+
+
+## Owner's design preference
+
+The owner explicitly prefers upgrading and beautifying the existing website rather than starting from scratch. Preserve the Astro architecture, MARCELO/LAB identity, content, case studies, bilingual structure and working interactions. After the repository PDF is synchronized, Unit 10 should be a genuine visual refinement pass (typography, hierarchy, spacing/rhythm, card and image composition, page consistency, purposeful motion), not a copy-only pass. Unit 11 tests the result. Unit 12 obtains explicit owner approval before production changes.

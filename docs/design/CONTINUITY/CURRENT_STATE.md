@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-24  
-**Current status:** Units 1–8 are complete as scoped. Unit 9 responsive/browser QA passed on the current design branch head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed`; GitHub Actions run `51704065887` passed. Draft website PR #39 remains open, draft, mergeable and unmerged. The replacement two-page résumé PDF is generated and verified locally, but the repository file `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still the old version. Repository owner must upload `Marcelo_Ellwanger_Software_QA_Resume.pdf` to `public/resume/` on the design branch (Add file → Upload files), then the assistant can verify and rerun CI. Unit 10/approval is blocked until the source PDF matches. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Unit 6 GitHub profile PR #2 remains unmerged; Unit 7 LinkedIn materials remain for owner review; LinkedIn itself is untouched. Next: finish the PDF source-file replacement, then Unit 10 before/after review and owner approval.
+**Current status:** Units 1–8 are complete as scoped. Unit 9 responsive/browser QA passed on the current design branch head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed`; GitHub Actions run `51704065887` passed. Draft website PR #39 remains open, draft, mergeable and unmerged. The replacement two-page résumé PDF is generated and verified locally, but the repository file `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still the old version. Repository owner must upload `Marcelo_Ellwanger_Software_QA_Resume.pdf` to `public/resume/` on the design branch (Add file → Upload files), then the assistant can verify and rerun CI. Unit 10/approval is blocked until the source PDF matches. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Unit 6 GitHub profile PR #2 remains unmerged; Unit 7 LinkedIn materials remain for owner review; LinkedIn itself is untouched. Next: finish the PDF source-file replacement. Then Unit 10 is a dedicated visual polish pass on the existing MARCELO/LAB site (no rebuild); Unit 11 re-tests the refined site; Unit 12 is the before/after review and explicit owner-approval gate.
 
 ## Repositories and branches
 
@@ -77,3 +77,8 @@ The supplied profile URL could not be retrieved in public lookup. Similar-name s
 - Direct headless Chromium screenshot attempts timed out; no site browser QA has passed.
 - Taste local browser review and the real-device checks remain required before visual QA is complete.
 - Claude's free-plan daily allowance is small; prefer built-in tools and GitHub integration. Do not claim a separate agent swarm was launched when it was not.
+
+
+## Design direction reaffirmed by the owner
+
+Do not start from scratch. The owner wants the current site made more beautiful and better designed while preserving its existing Astro architecture, MARCELO/LAB identity, bilingual structure, case studies and working interactions. After the PDF sync, Unit 10 should be a genuine visual refinement pass: refine hierarchy, typography, spacing/rhythm, image and card composition, page-to-page consistency and purposeful motion only where the existing source and visual QA show a meaningful improvement. No generic redesign/template replacement. Unit 11 is the QA pass; Unit 12 is owner review/approval. Keep main and preservation untouched.

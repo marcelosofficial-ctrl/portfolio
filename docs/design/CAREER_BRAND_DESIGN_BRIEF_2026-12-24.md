@@ -3,7 +3,7 @@
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
 **Units:** 1–7 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation, GitHub profile refresh proposal, LinkedIn preparation package  
-**Status:** Units 1–8 complete as scoped; website source refinements are saved on the design branch; website production and GitHub profile main remain untouched; profile proposal remains in draft PR #2; LinkedIn materials are ready for owner review; Unit 9 rendered browser QA passed; the public PDF source replacement is pending, then Unit 10 owner review  
+**Status:** Units 1–8 complete as scoped; website source refinements are saved on the design branch; website production and GitHub profile main remain untouched; profile proposal remains in draft PR #2; LinkedIn materials are ready for owner review; Unit 9 responsive browser QA passed; the public PDF source replacement is pending; next are Unit 10 visual polish on the existing site, Unit 11 QA and Unit 12 owner review  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
@@ -257,3 +257,8 @@ The first Unit 8 draft PR check (`51699111515`) revealed two stale expected rés
 The Unit 9 report is `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`. On design-branch head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed`, GitHub Actions run `51704065887` passed build, portfolio verification, artifact verification, 281 assertions and 694 local href/src references. Chromium rendered the current build at 320, 390, 768, 1024, 1440 and 1920px; EN/JA résumé and About pages were checked at narrow widths. No document-level horizontal overflow or broken images were reported. The focused-tools carousel now uses 2×2 at 390/1440/1920 and one column at 320. Next/pause, mobile-nav Escape focus return, reduced-motion and 200%-equivalent CSS zoom checks passed. No physical-device or screen-reader audit was performed.
 
 A replacement two-page A4 PDF was generated from the HTML résumé and verified. SHA-256: `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`. However, `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still the stale file and has not yet been replaced in the repo. Do not merge PR #39 or proceed to owner approval until that static download is synchronized and CI verifies it. Production/preservation remain unchanged.
+
+
+## 16. Owner design direction and remaining units — 25 December 2026
+
+The owner reaffirmed that the website must be improved in place, not rebuilt. Preserve the existing Astro site, MARCELO/LAB identity, real case studies, bilingual structure and working interactions. The desired result is a more beautiful, better-designed version of the same site—not a new template. After the static résumé PDF is synchronized, Unit 10 is a dedicated visual polish pass (stronger hierarchy, typography, spacing/rhythm, card/image composition, consistency and purposeful motion where justified). Unit 11 re-runs build and rendered-browser QA for those refinements. Unit 12 is the before/after review and explicit owner approval gate. Production remains untouched until approval.

@@ -109,6 +109,11 @@ No new UI framework, runtime JavaScript interaction or animation dependency was 
 1. Repository owner uploads `Marcelo_Ellwanger_Software_QA_Resume.pdf` to `public/resume/` on the design branch using GitHub Add file → Upload files. Commit to `design/career-brand-refresh-2026-12-24`, not main.
 2. Re-fetch the GitHub blob, verify the PDF SHA/size match the prepared file, then re-run GitHub CI and verify the updated PDF in the built artifact.
 3. Keep PR #39 draft/unmerged until the PDF is synchronized.
-4. Then Unit 10 can compare the preserved production website with the working design preview and prepare an owner-review checklist. Explicit owner approval is required before any merge or deployment.
+4. Then Unit 10 is a dedicated visual polish pass on the existing MARCELO/LAB site—stronger hierarchy, typography, spacing/rhythm, card/image composition and purposeful motion, with no rebuild. Unit 11 re-runs build and browser QA. Unit 12 compares the preserved production site with the updated preview and obtains explicit owner approval before any merge or deployment.
 
 Do not change production `main` or the preservation branch. No LinkedIn account or GitHub profile production change occurred.
+
+
+## Owner direction for the next phase
+
+The owner explicitly prefers upgrading and beautifying the current website rather than starting from scratch. Treat the existing site as the foundation. Preserve its identity, Astro structure, real projects, bilingual content and working interactions. Unit 10 is meant to be a real visual-design improvement pass, not merely another copy tweak. Unit 11 validates it; Unit 12 is the owner-controlled production decision.

@@ -1,7 +1,7 @@
 # Career Brand — Cross-Platform Design & Messaging Specification
 **Date:** 2026-12-24  
 **Unit:** 4 — cross-platform specification  
-**Status:** Unit 4 blueprint COMPLETE; Unit 6 GitHub profile proposal saved in draft PR #2; Unit 7 LinkedIn package prepared; Unit 8 website source refinement and automated CI passed; Unit 9 responsive Chromium QA passed (repository PDF replacement still pending); all production/account surfaces unchanged  
+**Status:** Unit 4 blueprint COMPLETE; Unit 6 GitHub profile proposal saved in draft PR #2; Unit 7 LinkedIn package prepared; Unit 8 website source refinement and automated CI passed; Unit 9 responsive Chromium QA passed (repository PDF replacement still pending); next: Unit 10 visual polish of existing site, Unit 11 QA, Unit 12 owner approval; all production/account surfaces unchanged  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`  
 **Source checks:** portfolio production main `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`; portfolio design branch at Unit 3 checkpoint `88146ea7b93858ea7a9f946ea2da8ff9d6be5792`; GitHub profile repo main `c9ecfddc6065f47c07f4eb0284861491f92bcbb9`.
@@ -246,3 +246,8 @@ The initial draft PR check surfaced two outdated test expectations for the old r
 Rendered Chromium QA on the design-branch build passed at 320/390/768/1024/1440/1920px for the English homepage, plus narrow Japanese homepage/About/EN+JA Software/QA résumé routes. No document-level horizontal overflow or broken image elements were reported. The focused-tools slide now uses 2×2 cards at 390/1440/1920 and one column at 320. Next/pause, mobile-nav Escape focus return, reduced motion and a 200%-equivalent CSS zoom test passed. Latest CI run `51704065887` passed. Full details: `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`.
 
 The new two-page résumé PDF has been generated and verified, but it is not yet the repository's public static PDF. Keep PR #39 draft/unmerged until `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is replaced and CI passes. Unit 10 owner review remains blocked until then.
+
+
+## 10. Next design phase — upgrade, do not rebuild
+
+The owner reaffirmed the preference for making the current website more beautiful and better designed rather than starting from scratch. Unit 10 should materially refine the existing site while preserving Astro, MARCELO/LAB identity, its content, bilingual structure, real case studies and working features. Primary lenses: clearer typographic hierarchy, more intentional spacing/rhythm, improved card and image composition, page-to-page consistency, and purposeful motion only where it improves comprehension or feedback. Avoid template replacement and generic AI styling. Unit 11 performs build and rendered-browser QA of the refinements; Unit 12 presents before/after and obtains explicit owner approval before any merge/deployment. First unblock the PDF sync noted in Unit 9.

@@ -52,7 +52,7 @@ Units 1–9 responsive/browser QA are complete as scoped; latest tested head `74
 
 Unit 8 report: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`. Page/style source commit: `290db991c3c96a0f59017fa2d29a76c9eafe2906`; verifier correction/final implementation head: `a33ec88204fcdd52f4012f5c86983a9055b4bede`. The initial page/style change touched 10 files and the follow-up aligned two stale verifier expectations in `scripts/verify-dist.mjs`. The detailed recruiter-facing project cards, About achievements and English/Japanese Software/QA HTML résumés now use CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel retains its existing editorial sequence and controls. Selected metadata labels have stronger contrast; the canonical role line is visible on both homepages and both Software/QA résumé pages. No production files changed.
 
-Next: upload the prepared file `[Marcelo_Ellwanger_Software_QA_Resume.pdf]` (download from this chat; 160,073 bytes; SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`) to `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` on branch `design/career-brand-refresh-2026-12-24`. On GitHub, navigate to `public/resume/` with that branch selected, choose **Add file → Upload files**, and commit the file to the current branch with message `fix: replace stale downloadable software résumé PDF`. If GitHub rejects the duplicate path, remove the existing PDF on this working branch and upload the replacement in the next commit. Then I will verify the GitHub blob and CI artifact/hash. Unit 9 Chromium QA is already passed; see `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md` and run `51704065887`. Keep PR #39 draft and unmerged. Then Unit 10 is the before/after review and explicit owner-approval gate.
+Next: upload the prepared file `Marcelo_Ellwanger_Software_QA_Resume.pdf` (download from this chat; 160,073 bytes; SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`) to `public/resume/` on branch `design/career-brand-refresh-2026-12-24` using **Add file → Upload files** and commit to the current branch. If GitHub rejects the existing path, remove the old PDF on this working branch and upload the replacement in the next commit. Then I will verify the GitHub blob and CI artifact/hash. Unit 9 Chromium QA passed; report: `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`; run `51704065887`. Keep PR #39 draft/unmerged. After the PDF sync, Unit 10 is a dedicated visual polish pass on the existing website—not a rebuild. Unit 11 re-tests those changes. Unit 12 is before/after review and explicit owner approval.
 
 ## 5. Safety
 
@@ -80,3 +80,8 @@ A unit requires a useful deliverable, evidence, a GitHub commit, changed-path ve
 - Unit 9 responsive QA: `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`
 - AI continuity: `docs/design/CONTINUITY/`
 - Pinned upstream skills and licenses: `docs/design/reference-skills/upstream/`
+
+
+### Owner design direction (reaffirmed)
+
+The user prefers upgrading and beautifying the existing website, not starting from scratch. Unit 10 must make a meaningful design-quality improvement while preserving the current Astro site, MARCELO/LAB identity, content, bilingual pages, case studies and working behavior. Focus on typography, hierarchy, spacing/rhythm, image/card composition and purposeful motion. No template replacement or generic AI aesthetic.
