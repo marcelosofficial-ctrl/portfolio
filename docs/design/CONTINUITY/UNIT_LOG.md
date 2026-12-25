@@ -29,5 +29,9 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 23 | Use a slashed zero on code-like numbers | LIVE | Version chips, proof values, decision codes and case-study readouts now request a slashed zero. Main de23050. Deploy 51714895100 succeeded |
 | 24 | Make architecture captions readable | LIVE | Case-study diagram captions move from about 4.27:1 to 5.99:1. Node titles stay brighter. Main af1f733. Deploy 51716854114 succeeded |
 | 25 | Make rule-table keys readable | LIVE | Keys such as CONTROL SURFACE move from 3.36:1 to 6.30:1. The sentence in each row stays brighter. Main a1ffe98. Deploy 51719587650 succeeded |
+| 26 | Apple-stunning optical and material pass | PREPARED on design branch | apple-stunning.css + import in BaseLayout.astro |
+| 27 | Apple-stunning refinement (stronger glass, tactile press) | PREPARED on design branch | UNIT_27_APPLE_STUNNING_REFINE_2026-12-25.md |
+| 28 | Mobile nav glass + full brief restore | PREPARED on design branch | UNIT_28_APPLE_STUNNING_MOBILE_GLASS_2026-12-25.md |
+| 29 | Source review of Apple-stunning layer and continuity checkpoint | COMPLETE on design branch | UNIT_29_SOURCE_REVIEW_AND_READINESS_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
