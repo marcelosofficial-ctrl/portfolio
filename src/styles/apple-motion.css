@@ -766,3 +766,22 @@ main .revdev-project .easyflix-product-shot::after { content: none !important; }
   main:has(.identity-hero) :is(.active-project-grid, .focused-project-grid) > .project h3 { margin: 6px 0 2px !important; line-height: 1.05; }
   main:has(.identity-hero) :is(.active-project-grid, .focused-project-grid) > .project > p { margin: 0 0 4px !important; line-height: 1.5; }
 }
+
+
+/* Unit 9: the 2x2 focused-tools board works at 390px, but 320px needs one
+   column to prevent title/metadata overflow inside the narrow cards. */
+@media (max-width: 360px) {
+  main:has(.identity-hero) .carousel-small-grid {
+    grid-template-columns: minmax(0,1fr) !important;
+    grid-template-rows: none !important;
+    grid-auto-rows: minmax(112px,auto);
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    min-width: 0 !important;
+  }
+  main:has(.identity-hero) .carousel-small-card {
+    min-width: 0 !important;
+    width: 100%;
+    overflow: hidden;
+  }
+}
