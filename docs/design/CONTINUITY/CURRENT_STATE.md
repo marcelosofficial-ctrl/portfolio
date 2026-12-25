@@ -1,20 +1,20 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Apple-stunning layer and Unit 30 are LIVE on main. Selective Liquid Glass, tactile buttons, compositor-only entrance motion, and the scroll progress line are on the public site. Reduced-transparency fallback is in place. Skip-to-content link added in `533a8ec`. Unit 33 is in `6843aae`. Unit 34 is in `9255960`. Unit 35 is in `f4189a7`. Unit 36 is in `80866ce`. Unit 37 (mobile current-page marker + press state) is in `754c566`. Preservation snapshot remains preservation/production-2026-12-24 at 6c42fcf. LinkedIn materials are prepared but the account was not edited. Do not invent employment dates or titles. Do not touch the electrician repository.
+**Current status:** Apple-stunning layer and Unit 30 are LIVE on main. Selective Liquid Glass, tactile buttons, compositor-only entrance motion, and the scroll progress line are on the public site. Reduced-transparency fallback is in place. Skip-to-content link added in `533a8ec`. Unit 33 is in `6843aae`. Unit 34 is in `9255960`. Unit 35 is in `f4189a7`. Unit 36 is in `80866ce`. Unit 37 is in `754c566`. Unit 38 (mobile menu entrance animation) is in `b1cd2c5`. Preservation snapshot remains preservation/production-2026-12-24 at 6c42fcf. LinkedIn materials are prepared but the account was not edited. Do not invent employment dates or titles. Do not touch the electrician repository.
 
 ## Repositories and branches
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | 754c566 — Unit 37 current-page marker |
+| Live website | marcelosofficial-ctrl/portfolio | main | b1cd2c5 — Unit 38 menu entrance |
 | Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 |
 | Website work | marcelosofficial-ctrl/portfolio | design/career-brand-refresh-2026-12-24 | merged to main as 10c255f |
 | GitHub profile production | marcelosofficial-ctrl/marcelosofficial-ctrl | main | 0dcc4c8a91c141cc79503d7e95937dd424c6b0dc — merged PR #2 |
 
 ## Completed units (latest)
 
-Units 1–31 are complete and the visual polish is live. Unit 32 adds a skip-to-content link. Unit 33 adds smooth in-page scroll. Unit 34 styles the real mobile menu button. Unit 35 locks scroll and dims the page. Unit 36 closes the menu on outside click. Unit 37 adds a current-page marker and press state in the mobile menu.
+Units 1–31 are complete and the visual polish is live. Unit 32 adds a skip-to-content link. Unit 33 adds smooth in-page scroll. Unit 34 styles the real mobile menu button. Unit 35 locks scroll and dims the page. Unit 36 closes the menu on outside click. Unit 37 adds a current-page marker. Unit 38 adds a short entrance animation for the mobile menu.
 
 See UNIT_LOG.md for the full sequence.
 
