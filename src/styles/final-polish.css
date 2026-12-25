@@ -2624,7 +2624,7 @@ main:has(.identity-hero) .project-carousel-slide p{
 /* Unit 9: the focused-tools carousel is a compact index, not a second
    miniature case-study page. Preserve the real project names and status;
    remove tiny decorative motifs here so the four cards can breathe. */
-@media (min-width:1101px) and (max-width:1599px) {
+@media (min-width:1101px) and (max-width:2399px) {
   main:has(.identity-hero) .carousel-small-projects-slide {
     justify-content: flex-start !important;
     gap: 13px !important;
