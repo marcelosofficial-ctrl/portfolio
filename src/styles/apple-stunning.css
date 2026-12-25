@@ -380,3 +380,11 @@ main .project-snapshot {
   text-shadow: 0 0 14px rgba(214,255,87,.18);
 }
 
+/* Footer, resume toolbar, and carousel dots: press and focus */
+.footer a:focus-visible { outline: 1px solid #d6ff57; outline-offset: 4px; }
+.footer a:active { opacity: .7; }
+.resume-toolbar a:active,
+.resume-toolbar button:active,
+.resume-download:active { transform: scale(.98); }
+.carousel-dot:focus-visible { outline: 1px solid #d6ff57; outline-offset: 3px; }
+
