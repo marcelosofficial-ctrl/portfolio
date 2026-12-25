@@ -44,7 +44,7 @@ Exactly one bounded unit per assistant exchange; absolute limit 15. Save evidenc
 
 ## 4. Current progress and next action
 
-Units 1–14 are recorded. The design branch is ahead of the live site. Case studies link to the Software/QA résumé, and the LinkedIn cover PNG is in `docs/design/unit-7-linkedin-kit/cover/`. Read `docs/design/CONTINUITY/CURRENT_STATE.md`. Do not merge PR #39, profile PR #2, or deploy unless the owner explicitly approves that exact surface. Re-fetch the design branch before editing.
+Units 1–15 are recorded. The design branch is ahead of the live site. Hiring readers are pointed at the Software/QA résumé from the menu, About, Contact, case studies, and the support résumé. Read `docs/design/CONTINUITY/CURRENT_STATE.md`. Do not merge PR #39, profile PR #2, or deploy unless the owner explicitly approves that exact surface. Re-fetch the design branch before editing.
 
 - Unit 6 GitHub profile proposal is in draft PR #2. It is not merged or published; keep it awaiting owner review.
 - Unit 7 LinkedIn copy, skills, Featured order, Experience fact-check and cover asset are prepared for owner review in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. The report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG source is `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`; an upload-ready 1584 × 396 PNG was produced in the originating chat. No LinkedIn account was accessed or edited.

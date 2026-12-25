@@ -59,7 +59,7 @@ const brandImageURL = new URL(`${basePrefix}/brand/social.png`, origin);
 const personURL = new URL(`${basePrefix}/about/`, origin);
 const englishHomeURL = new URL(`${basePrefix || ''}/`, origin);
 const japaneseHomeURL = new URL(`${basePrefix || ''}/ja/`, origin);
-const isCaseStudy = localPath.startsWith('/projects/') || localPath.startsWith('/ja/projects/');
+const isCaseStudy = !noindex && (localPath.startsWith('/projects/') || localPath.startsWith('/ja/projects/'));
 const isLocalizedHome = localPath === '/' || localPath === '/ja';
 
 const languagePairs = new Map<string, string>([
