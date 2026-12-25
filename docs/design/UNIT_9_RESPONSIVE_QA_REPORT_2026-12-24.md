@@ -89,7 +89,7 @@ A replacement PDF was generated from the current built English Software/QA résu
 - No stale 48-test count, no ReelShelf, no Download PDF / Print toolbar, and no Skip to content text.
 - Both pages visually checked; project metadata wraps within page bounds.
 
-**Important unresolved integration item:** the new PDF exists as a verified downloadable file in this work session, but `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` in the GitHub design branch has not yet been replaced. Therefore the draft website's static PDF download still serves the old file. Do not merge PR #39 or approve production while this mismatch remains.
+**Important unresolved integration item:** the new PDF exists as a verified downloadable file in this work session, but `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` in the GitHub design branch has not yet been replaced. Therefore the draft website's static PDF download still serves the old file. The binary file must be uploaded by the repository owner to branch `design/career-brand-refresh-2026-12-24` using GitHub's **Add file → Upload files** flow and committed to that current branch. The exact filename and target path are identical: `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf`. If the UI rejects overwriting the existing path, delete the old file on this design branch first and upload the replacement in the next commit. After the upload, re-fetch the GitHub blob and run CI again. Do not merge PR #39 or approve production while this mismatch remains.
 
 ## 6. Unit 9 code changes
 
@@ -106,8 +106,8 @@ No new UI framework, runtime JavaScript interaction or animation dependency was 
 
 ## 7. What remains before Unit 10
 
-1. Replace `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` with the verified replacement PDF and confirm its SHA/size after commit.
-2. Re-run GitHub CI and verify the updated PDF in the built artifact.
+1. Repository owner uploads `Marcelo_Ellwanger_Software_QA_Resume.pdf` to `public/resume/` on the design branch using GitHub Add file → Upload files. Commit to `design/career-brand-refresh-2026-12-24`, not main.
+2. Re-fetch the GitHub blob, verify the PDF SHA/size match the prepared file, then re-run GitHub CI and verify the updated PDF in the built artifact.
 3. Keep PR #39 draft/unmerged until the PDF is synchronized.
 4. Then Unit 10 can compare the preserved production website with the working design preview and prepare an owner-review checklist. Explicit owner approval is required before any merge or deployment.
 

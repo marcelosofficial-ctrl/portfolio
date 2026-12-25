@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action: synchronize the downloadable PDF in the repository.** The replacement PDF is generated and verified locally; details and hash are in `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`. The public file at `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still stale. Browser QA and latest CI passed on head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed` / run `51704065887`. Replace the binary source file and rerun CI. Then Unit 10 is the before/after review and explicit owner approval. Do not merge or deploy.
+**Next action: upload the replacement PDF to the working branch.** Download `Marcelo_Ellwanger_Software_QA_Resume.pdf` from the originating chat (160,073 bytes; SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`). On GitHub, open `public/resume/` in branch `design/career-brand-refresh-2026-12-24`, choose Add file → Upload files, select the downloaded file, and commit it to the current branch. If the upload refuses the existing path, delete the old PDF on the design branch and upload the replacement in the next commit. Then the assistant can verify the blob/artifact and rerun CI. Unit 10 is blocked until this is done. Do not merge or deploy.
 
 ## Unit 8 result
 
@@ -49,6 +49,10 @@ The detailed recruiter-facing cards, About achievements and both English/Japanes
 - Passing Unit 9 CI: https://github.com/marcelosofficial-ctrl/portfolio/actions/runs/51704065887.
 - Responsive Chromium tests and key interaction checks passed; full results are in `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`.
 - Public PDF is still stale; no merge/deploy until its source file is synchronized and rechecked.
+
+## Unit 9 handoff file
+
+Prepared file name matches the repository path: `Marcelo_Ellwanger_Software_QA_Resume.pdf`. Download from the originating chat; verified 2-page A4, 160,073 bytes, SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`.
 
 ## Safety
 
