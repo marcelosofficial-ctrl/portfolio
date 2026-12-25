@@ -14,6 +14,31 @@
   --glass-highlight: rgba(255, 255, 255, .08);
 }
 
+
+/* In-page anchors settle smoothly; reduced-motion keeps instant jumps */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .language-toggle > i { transition: none; }
+}
+
+/* Display type: clearer edges on large headings */
+main h1,
+main .identity-name,
+main .carousel-slide-copy h2,
+main .case-hero h1,
+main .section-head h2 {
+  text-rendering: optimizeLegibility;
+}
+
+/* Header glass settles without a hard cut */
+.site-header {
+  transition: background .32s var(--stunning-ease), box-shadow .32s var(--stunning-ease);
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header { transition: none; }
+}
+
 /* Optical tracking closer to apple.com display sizes */
 main h1,
 main .identity-name,
