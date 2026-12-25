@@ -34,5 +34,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 28 | Mobile nav glass + full brief restore | PREPARED on design branch | UNIT_28_APPLE_STUNNING_MOBILE_GLASS_2026-12-25.md |
 | 29 | Source review of Apple-stunning layer and continuity checkpoint | COMPLETE on design branch | UNIT_29_SOURCE_REVIEW_AND_READINESS_2026-12-25.md |
 | 30 | 60fps compositor motion, scroll progress, language-switch base paths | LIVE — PR #40 merged as 10c255f, deploy 51852505764 | UNIT_30_SIXTY_FPS_MOTION_2026-12-25.md |
+| 31 | Reduced-transparency solid fallback for glass surfaces | LIVE — main 2ffc3ed | UNIT_31_REDUCED_TRANSPARENCY_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
