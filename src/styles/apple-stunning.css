@@ -199,6 +199,15 @@ main .project-snapshot {
   }
   .mobile-nav a:hover,
   .mobile-nav a:focus-visible { background: rgba(214,255,87,.06); }
+
+  .mobile-nav a[aria-current="page"] {
+    background: rgba(214,255,87,.08);
+    box-shadow: inset 2px 0 0 #d6ff57;
+    color: #f2f4f0;
+  }
+  .mobile-nav a:active { background: rgba(214,255,87,.12); }
+
+
 }
 
 /* Language toggle: expand hit area to 44px without changing the visual size */
