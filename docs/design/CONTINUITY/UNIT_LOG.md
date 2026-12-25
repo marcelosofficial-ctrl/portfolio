@@ -44,5 +44,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 38 | Short entrance animation for the mobile menu | LIVE — main b1cd2c5 | UNIT_38_MOBILE_MENU_ENTRANCE_2026-12-25.md |
 | 39 | Sheet shadow and clearer focus on mobile menu | LIVE — main 2c6ad29 | UNIT_39_MOBILE_MENU_SHEET_2026-12-25.md |
 | 40 | Press and focus states for desktop header links | LIVE — main c378246 | UNIT_40_HEADER_PRESS_FOCUS_2026-12-25.md |
+| 41 | Press and clearer active state for language toggle | LIVE — main 28f7cc7 | UNIT_41_LANGUAGE_TOGGLE_PRESS_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
