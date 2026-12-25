@@ -373,3 +373,10 @@ main .project-snapshot {
 .site-header nav a:active { transform: scale(.98); }
 .site-header nav a:focus-visible { outline: 1px solid #d6ff57; outline-offset: 6px; }
 
+/* Language toggle: press and clearer active */
+.language-toggle:active { transform: scale(.98); }
+.language-toggle > span.is-active {
+  color: #f2f4f0;
+  text-shadow: 0 0 14px rgba(214,255,87,.18);
+}
+
