@@ -6,7 +6,7 @@ The GitHub repository is the persistent source of truth. Do not depend on an old
 
 Repository: https://github.com/marcelosofficial-ctrl/portfolio
 
-- Production: `main` at `b1cd2c5` (Apple-stunning live + reduced-transparency + skip link + smooth scroll + mobile menu with backdrop, outside-click close, focus move, current-page marker, and entrance animation)
+- Production: `main` at `2c6ad29` (Apple-stunning live + reduced-transparency + skip link + smooth scroll + mobile menu with backdrop, outside-click close, focus move, current-page marker, entrance animation, and sheet shadow)
 - Frozen source snapshot: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`
 - Design notes branch: `design/career-brand-refresh-2026-12-24` (merged to main as 10c255f; deploy 51852505764 succeeded)
 
@@ -17,7 +17,7 @@ Production `main` at `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
 
 Website polish is LIVE. Contrast fixes, slashed zeros, hanging English quotes, restored focus rings, status chips, hiring lines and synced 2-page résumé PDF are all deployed.
 
-Apple-stunning layer (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking, 60fps compositor motion, scroll progress line) is live on main. Reduced-transparency fallback is in place. Skip-to-content link added in 533a8ec (hidden until keyboard focus). Unit 33 adds smooth in-page scroll (reduced-motion keeps instant), display-type legibility, and a header glass settle. Unit 34 styles the real mobile menu button and expands the language toggle hit area. Unit 35 locks scroll and dims the page when the mobile menu is open. Unit 36 closes the menu on outside click and moves focus into the first link. Unit 37 adds a current-page marker and press state. Unit 38 adds a short entrance animation for the mobile menu (reduced-motion skips it).
+Apple-stunning layer (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking, 60fps compositor motion, scroll progress line) is live on main. Reduced-transparency fallback is in place. Skip-to-content link added in 533a8ec (hidden until keyboard focus). Unit 33 adds smooth in-page scroll (reduced-motion keeps instant), display-type legibility, and a header glass settle. Unit 34 styles the real mobile menu button and expands the language toggle hit area. Unit 35 locks scroll and dims the page when the mobile menu is open. Unit 36 closes the menu on outside click and moves focus into the first link. Unit 37 adds a current-page marker and press state. Unit 38 adds a short entrance animation. Unit 39 adds a soft sheet shadow and a clearer focus ring on mobile menu links.
 
 LinkedIn was never edited by this project. Materials are ready in the LinkedIn kit for the owner to apply.
 
@@ -40,4 +40,4 @@ Owner applies the LinkedIn kit (`docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-2
 ## 6. Durable memory
 
 - Design brief, cross-platform spec, proof inventory, unit reports and continuity docs under `docs/design/`.
-- Latest visual polish is on live main (apple-stunning.css, Units 26–38).
+- Latest visual polish is on live main (apple-stunning.css, Units 26–39).
