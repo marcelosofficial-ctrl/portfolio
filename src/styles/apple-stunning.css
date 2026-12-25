@@ -121,6 +121,24 @@ main .project-snapshot {
 }
 
 
+
+/* Mobile menu: lock scroll and dim the page when open */
+@media (max-width: 820px) {
+  body.nav-open { overflow: hidden; }
+  body.nav-open::before {
+    content: "";
+    position: fixed;
+    z-index: 85;
+    inset: 0;
+    background: rgba(0,0,0,.55);
+  }
+  .menu-toggle-icon,
+  .menu-toggle-icon::before,
+  .menu-toggle-icon::after {
+    transition: transform .2s ease, top .2s ease, background .2s ease;
+  }
+}
+
 /* Mobile menu button: the HTML uses .menu-toggle; existing CSS targeted a different class.
    Hide on desktop. On phones, make it a 44px touch target with a clear icon. */
 .menu-toggle { display: none; }
