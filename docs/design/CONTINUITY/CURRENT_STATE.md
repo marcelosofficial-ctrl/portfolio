@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Website polish is LIVE on main (a1ffe98). Apple-stunning optical/material pass is prepared on design/career-brand-refresh-2026-12-24 with the stylesheet imported last in BaseLayout.astro. Not yet merged or deployed. Preservation snapshot remains preservation/production-2026-12-24 at 6c42fcf. LinkedIn materials are prepared but the account was not edited. Do not invent employment dates or titles. Do not touch the electrician repository.
+**Current status:** Website polish is LIVE on main (a1ffe98). Apple-stunning optical/material pass (Units 26+27, with selective Liquid Glass heuristics) is prepared on design/career-brand-refresh-2026-12-24 with the stylesheet imported last in BaseLayout.astro. Not yet merged or deployed. Preservation snapshot remains preservation/production-2026-12-24 at 6c42fcf. LinkedIn materials are prepared but the account was not edited. Do not invent employment dates or titles. Do not touch the electrician repository.
 
 ## Repositories and branches
 
@@ -14,7 +14,7 @@
 
 ## Completed units (latest)
 
-Units 1–25 are complete and the visual polish is live on the portfolio. Unit 26 (Apple-stunning CSS layer) is prepared on the design branch with the import in place.
+Units 1–25 are complete and the visual polish is live on the portfolio. Unit 26 + 27 (Apple-stunning refined with Liquid Glass heuristics) is prepared on the design branch with the import in place.
 
 See UNIT_LOG.md for the full sequence.
 
