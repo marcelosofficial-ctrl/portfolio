@@ -297,7 +297,7 @@ requireContent('Japanese support profile', japaneseSupportResume, [
 
 const softwareResume = readRoute('resume/software/index.html');
 requireContent('software resume', softwareResume, [
-  'Software Engineering · QA · Technical Systems',
+  'Software Engineering · QA / Automation · Technical Systems',
   '266/266 automated .NET tests',
   '0.2365% average Agent CPU',
   '94.58 MB peak working set',
@@ -312,7 +312,7 @@ requireContent('software resume', softwareResume, [
 const japaneseSoftwareResume = readRoute('ja/resume/software/index.html');
 requireContent('Japanese software profile', japaneseSoftwareResume, [
   '<html lang="ja">',
-  'ソフトウェア開発 · QA · テクニカルシステム',
+  'ソフトウェア開発 · QA / 自動化 · テクニカルシステム',
   '英文PDFをダウンロード',
   '266/266件の自動.NETテスト',
   'localhost限定',
