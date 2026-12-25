@@ -2619,3 +2619,86 @@ main:has(.identity-hero) .project-carousel-slide p{
     font-size: .48rem;
   }
 }
+
+
+/* Unit 9: the focused-tools carousel is a compact index, not a second
+   miniature case-study page. Preserve the real project names and status;
+   remove tiny decorative motifs here so the four cards can breathe. */
+@media (min-width:1101px) and (max-width:1599px) {
+  main:has(.identity-hero) .carousel-small-projects-slide {
+    justify-content: flex-start !important;
+    gap: 13px !important;
+    padding: 24px !important;
+  }
+  main:has(.identity-hero) .carousel-small-header {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 8px;
+    align-items: start;
+  }
+  main:has(.identity-hero) .carousel-small-projects-slide .project-top {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+  }
+  main:has(.identity-hero) .carousel-small-projects-slide .project-state {
+    max-width: 100%;
+    white-space: normal;
+    font-size: .45rem;
+    line-height: 1.25;
+    text-align: left;
+  }
+  main:has(.identity-hero) .carousel-small-header h2 {
+    margin: 5px 0 5px;
+    font-size: clamp(2.2rem,2.8vw,2.65rem);
+    line-height: .98;
+  }
+  main:has(.identity-hero) .carousel-small-header p {
+    max-width: 100%;
+    font-size: .76rem;
+    line-height: 1.38;
+  }
+  main:has(.identity-hero) .carousel-small-header > .carousel-link {
+    display: none;
+  }
+  main:has(.identity-hero) .carousel-small-grid {
+    flex: 1;
+    min-height: 0;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-rows: repeat(2,minmax(0,1fr));
+    gap: 10px;
+  }
+  main:has(.identity-hero) .carousel-small-card {
+    min-height: 0;
+    padding: 12px 14px 10px;
+    overflow: hidden;
+  }
+  main:has(.identity-hero) .carousel-small-card .eyebrow {
+    min-height: 0;
+    font-size: .44rem;
+    line-height: 1.25;
+  }
+  main:has(.identity-hero) .carousel-small-card h3 {
+    margin: 7px 0 5px;
+    font-size: 1.08rem;
+    line-height: 1.05;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+  }
+  main:has(.identity-hero) .carousel-small-card p {
+    font-size: .69rem;
+    line-height: 1.3;
+  }
+  main:has(.identity-hero) .carousel-small-card .small-project-motif {
+    display: none !important;
+  }
+  main:has(.identity-hero) .carousel-small-meta {
+    padding-top: 7px;
+    font-size: .45rem;
+    line-height: 1.2;
+  }
+}
