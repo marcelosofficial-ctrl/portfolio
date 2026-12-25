@@ -396,6 +396,7 @@ const websiteSchema = {
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">{isJapanese ? '本文へスキップ' : 'Skip to content'}</a>
     <div class="scroll-progress" aria-hidden="true"></div>
     <header class="site-header">
       <a class="brand" href={isJapanese ? '/ja/' : '/'} aria-label="MARCELO/LAB">
@@ -429,7 +430,7 @@ const websiteSchema = {
         {hasLocalizedPair && <a href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget}>{languageAria}</a>}
       </nav>
     </div>
-    <main>
+    <main id="main-content" tabindex="-1">
       <slot />
     </main>
     <footer class="site-footer">

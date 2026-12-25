@@ -126,6 +126,29 @@ main .project-snapshot {
   .mobile-nav { background: rgba(11, 13, 14, .96); }
 }
 
+
+/* Skip link: hidden until keyboard focus */
+.skip-link {
+  position: absolute;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #0b0d0e;
+  color: #d6ff57;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-120%);
+  transition: transform .18s ease;
+}
+.skip-link:focus {
+  transform: translateY(0);
+  outline: 1.5px solid #d6ff57;
+  outline-offset: 3px;
+}
+
 /* Focus rings stay, just a bit softer */
 :where(a, button, [role="button"]):focus-visible {
   outline: 1.5px solid var(--accent);
