@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action:** Publish the slashed-zero number treatment if it is not already on `main`. The previous live site is `141f2fe` with deploy `51714277433`. Do not rebuild the site. Do not edit LinkedIn or invent dates. Do not touch the electrician repository. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
+**Next action:** Publish the architecture-caption contrast if it is not already on `main`. The previous live site is `de23050` with deploy `51714895100`. Do not rebuild the site. Do not edit LinkedIn or invent dates. Do not touch the electrician repository. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Unit 8 result
 

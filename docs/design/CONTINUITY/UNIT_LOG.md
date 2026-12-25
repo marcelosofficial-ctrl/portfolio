@@ -26,6 +26,7 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 20 | Make section kickers and proof captions readable | LIVE | Gray section labels and homepage proof captions move to 6.30:1 and weight 500. Hero eyebrows stay lime. Decorative art labels stay ghosted. Main ed3b6ed. Deploy 51713111967 succeeded |
 | 21 | Make project-card proof keys readable | LIVE | Card labels such as Stack and Automated tests, plus Retro decision lines, move from about 4.27:1 to 6.30:1. Illustration labels stay ghosted. Main d4067e8. Deploy 51713629648 succeeded |
 | 22 | Put the keyboard focus ring back on the carousel | LIVE | The pause control and the focused-tool cards had outline:none on focus. The lime ring is restored. Main 141f2fe. Deploy 51714277433 succeeded |
-| 23 | Use a slashed zero on code-like numbers | READY TO PUBLISH with this commit | Version chips, proof values, decision codes and case-study readouts now request a slashed zero. No sideways scroll at 1280 or 390 |
+| 23 | Use a slashed zero on code-like numbers | LIVE | Version chips, proof values, decision codes and case-study readouts now request a slashed zero. Main de23050. Deploy 51714895100 succeeded |
+| 24 | Make architecture captions readable | READY TO PUBLISH with this commit | Case-study diagram captions move from about 4.27:1 to 5.99:1. Node titles stay brighter. No sideways scroll |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
