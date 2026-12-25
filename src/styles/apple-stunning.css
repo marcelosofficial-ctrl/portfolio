@@ -1,0 +1,107 @@
+/* apple-stunning.css — final optical and material pass.
+   Loaded last. Refines existing surfaces toward Apple marketing-site cadence
+   without changing layout, content, or identity. Safe to remove. */
+
+:root {
+  --stunning-ease: cubic-bezier(.25, .1, .25, 1);
+  --stunning-out: cubic-bezier(.16, 1, .3, 1);
+}
+
+/* Optical tracking closer to apple.com display sizes */
+main h1,
+main .identity-name,
+main .carousel-slide-copy h2,
+main .case-hero h1,
+main .section-head h2 {
+  letter-spacing: -.032em;
+  font-weight: 600;
+}
+html[lang="ja"] main h1,
+html[lang="ja"] main .identity-name,
+html[lang="ja"] main .carousel-slide-copy h2 {
+  letter-spacing: 0;
+}
+
+/* Slightly more generous reading measure and line height on body */
+main .hero-copy,
+main .case-copy,
+main .section-intro,
+main .about-story p {
+  line-height: 1.62;
+  max-width: 38rem;
+}
+
+/* Premium button material: soft inner highlight, restrained hover lift */
+.button {
+  position: relative;
+  border-radius: 980px;
+  background: linear-gradient(180deg, rgba(255,255,255,.04), transparent 40%), var(--panel);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06);
+  transition: transform .28s var(--stunning-out), box-shadow .28s var(--stunning-ease), background .28s ease;
+}
+.button.primary {
+  background: linear-gradient(180deg, #f7f6f2, #e8e6e0);
+  color: #0a0c0d;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 1px 2px rgba(0,0,0,.12);
+}
+.button.primary:hover {
+  background: linear-gradient(180deg, #eaff9a, #d6ff57);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 8px 24px -8px rgba(214,255,87,.4);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .button:hover { transform: translateY(-1.5px); }
+  .button:active { transform: scale(.985); transition-duration: .1s; }
+}
+
+/* Cards: softer material, less hard edge */
+main .project,
+main .case-status-panel,
+main .lab-panel {
+  border-radius: 20px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.05),
+    0 24px 60px -28px rgba(0,0,0,.55);
+}
+main .project:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.07),
+    0 32px 72px -24px rgba(0,0,0,.65),
+    0 0 40px -20px rgba(214,255,87,.12);
+}
+
+/* Screenshots sit in a quieter frame */
+main .priority-screenshot,
+main .carousel-shot,
+main .project-snapshot {
+  border-radius: 14px;
+  box-shadow: 0 12px 40px -16px rgba(0,0,0,.5);
+}
+
+/* Section rhythm: a touch more air */
+.section,
+.case-section {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+@media (max-width: 760px) {
+  .section,
+  .case-section { padding-top: 80px; padding-bottom: 80px; }
+}
+
+/* Header: quieter, more product-like */
+.site-header {
+  backdrop-filter: blur(12px);
+  background: rgba(11,13,14,.72);
+  border-bottom-color: rgba(255,255,255,.06);
+}
+
+/* Focus rings stay, just a bit softer */
+:where(a, button, [role="button"]):focus-visible {
+  outline: 1.5px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Reduced motion: no transforms */
+@media (prefers-reduced-motion: reduce) {
+  .button, main .project { transition: none; }
+}
