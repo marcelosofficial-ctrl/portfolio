@@ -1,13 +1,13 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** The website refresh is live. `main` is `de2305015eb15fd07bff2267da9ba06a6f7cf219`. Deploy run `51714895100` succeeded. Code-like numbers request a slashed zero. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Do not invent employment dates or titles. Do not touch the electrician repository. Re-fetch before editing. Do not start a new website.
+**Current status:** The website refresh is live. `main` is `af1f733bb20d5fbc11d62a8e6819155e497102a2`. Deploy run `51716854114` succeeded. Case-study architecture captions are readable and the node titles stay brighter. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Do not invent employment dates or titles. Do not touch the electrician repository. Re-fetch before editing. Do not start a new website.
 
 ## Repositories and branches
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | de2305015eb15fd07bff2267da9ba06a6f7cf219 — deploy 51714895100 succeeded |
+| Live website | marcelosofficial-ctrl/portfolio | main | af1f733bb20d5fbc11d62a8e6819155e497102a2 — deploy 51716854114 succeeded |
 | Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 — the site from before this refresh |
 | Website work | marcelosofficial-ctrl/portfolio | design/career-brand-refresh-2026-12-24 | re-fetch; notes may be ahead of main |
 | GitHub profile production | marcelosofficial-ctrl/marcelosofficial-ctrl | main | 0dcc4c8a91c141cc79503d7e95937dd424c6b0dc — merged PR #2 |
