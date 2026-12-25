@@ -40,5 +40,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 34 | Style real mobile menu button and expand language hit area | LIVE — main 9255960 | UNIT_34_MOBILE_MENU_BUTTON_2026-12-25.md |
 | 35 | Lock scroll and dim page when mobile menu is open | LIVE — main f4189a7 | UNIT_35_MOBILE_MENU_BACKDROP_2026-12-25.md |
 | 36 | Close mobile menu on outside click and move focus into it | LIVE — main 80866ce | UNIT_36_MOBILE_MENU_FOCUS_2026-12-25.md |
+| 37 | Current-page marker and press state in mobile menu | LIVE — main 754c566 | UNIT_37_MOBILE_CURRENT_PAGE_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
