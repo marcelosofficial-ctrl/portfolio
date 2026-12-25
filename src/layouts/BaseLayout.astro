@@ -1,0 +1,469 @@
+---
+import '../styles/global.css';
+import '../styles/polish.css';
+import '../styles/product-shots.css';
+import '../styles/project-organization.css';
+import '../styles/about.css';
+import '../styles/resume.css';
+import '../styles/display-polish.css';
+import '../styles/identity-home.css';
+import '../styles/art-direction.css';
+import '../styles/final-polish.css';
+import '../styles/homepage-polish.css';
+import '../styles/mobile-experience.css';
+import '../styles/mobile-qa.css';
+import '../styles/apple-motion.css';
+import '../styles/career-polish.css';
+import '../styles/apple-stunning.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+  canonicalPath?: string;
+  locale?: 'en' | 'ja';
+  alternatePath?: string;
+}
+
+const {
+  title = 'Marcelo Ellwanger | Software & Systems Developer',
+  description = 'Software and systems developer building practical tools across Windows diagnostics, local AI, automation, computer vision and evidence-driven data systems.',
+  noindex = false,
+  canonicalPath,
+  locale: localeProp,
+  alternatePath
+} = Astro.props;
+
+const origin = Astro.site ?? new URL(Astro.url.origin);
+const configuredBase = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+const rawPath = canonicalPath ?? Astro.url.pathname ?? '/';
+const pathWithBase = configuredBase && configuredBase !== '/' && !rawPath.startsWith(`${configuredBase}/`) && rawPath !== configuredBase
+  ? `${configuredBase}${rawPath.startsWith('/') ? rawPath : `/${rawPath}`}`
+  : rawPath;
+const canonicalURL = new URL(pathWithBase || '/', origin);
+const basePrefix = configuredBase && configuredBase !== '/' ? configuredBase : '';
+const withBase = (path: string) => `${basePrefix}${path.startsWith('/') ? path : `/${path}`}`;
+const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const localPath = basePrefix && currentPath.startsWith(basePrefix)
+  ? (currentPath.slice(basePrefix.length) || '/')
+  : currentPath;
+const locale = localeProp ?? (localPath === '/ja' || localPath.startsWith('/ja/') ? 'ja' : 'en');
+const isJapanese = locale === 'ja';
+const navCurrent = (path: string) => localPath === path || (path !== '/' && localPath.startsWith(`${path}/`));
+const workCurrent = isJapanese ? (localPath === '/ja' || localPath.startsWith('/ja/projects/')) : (localPath === '/' || localPath.startsWith('/projects/'));
+const aboutCurrent = isJapanese ? navCurrent('/ja/about') : navCurrent('/about');
+const resumeCurrent = isJapanese ? navCurrent('/ja/resume') : navCurrent('/resume');
+const contactCurrent = isJapanese ? navCurrent('/ja/contact') : navCurrent('/contact');
+const siteURL = new URL(`${basePrefix || ''}/`, origin);
+const profileImageURL = new URL(`${basePrefix}/profile/marcelo-profile.webp`, origin);
+const brandImageURL = new URL(`${basePrefix}/brand/social.png`, origin);
+const personURL = new URL(`${basePrefix}/about/`, origin);
+const englishHomeURL = new URL(`${basePrefix || ''}/`, origin);
+const japaneseHomeURL = new URL(`${basePrefix || ''}/ja/`, origin);
+const isCaseStudy = !noindex && (localPath.startsWith('/projects/') || localPath.startsWith('/ja/projects/'));
+const isLocalizedHome = localPath === '/' || localPath === '/ja';
+
+const languagePairs = new Map<string, string>([
+  ['/', '/ja'],
+  ['/about', '/ja/about'],
+  ['/contact', '/ja/contact'],
+  ['/resume', '/ja/resume'],
+  ['/resume/software', '/ja/resume/software'],
+  ['/resume/support', '/ja/resume/support'],
+  ['/projects/crashscope', '/ja/projects/crashscope'],
+  ['/projects/easyflix', '/ja/projects/easyflix'],
+  ['/projects/revdev', '/ja/projects/revdev'],
+  ['/projects/reseller-ai', '/ja/projects/reseller-ai'],
+  ['/projects/vektordeck', '/ja/projects/vektordeck'],
+  ['/projects/rainmeter-clock', '/ja/projects/rainmeter-clock'],
+  ['/projects/exactartifact', '/ja/projects/exactartifact'],
+  ['/projects/gaptrace', '/ja/projects/gaptrace'],
+  ['/projects/configtrace', '/ja/projects/configtrace']
+]);
+const reverseLanguagePairs = new Map(Array.from(languagePairs, ([en, ja]) => [ja, en]));
+const inferredAlternatePath = isJapanese ? reverseLanguagePairs.get(localPath) : languagePairs.get(localPath);
+const inferredAlternateHref = inferredAlternatePath
+  ? (inferredAlternatePath === '/' ? '/' : `${inferredAlternatePath}/`)
+  : undefined;
+const languageTarget = isJapanese ? 'en' : 'ja';
+const languageHref = alternatePath ?? inferredAlternateHref ?? (isJapanese ? '/' : '/ja/');
+const languageAria = isJapanese ? '英語に切り替える' : '日本語に切り替える';
+const hasLocalizedPair = isLocalizedHome || Boolean(alternatePath) || Boolean(inferredAlternatePath);
+const alternateLanguageURL = new URL(withBase(languageHref), origin);
+const pairedEnglishURL = isJapanese ? alternateLanguageURL : canonicalURL;
+const pairedJapaneseURL = isJapanese ? canonicalURL : alternateLanguageURL;
+
+const labels = isJapanese ? {
+  work: 'プロジェクト',
+  about: 'プロフィール',
+  resume: '職務プロフィール',
+  contact: 'お問い合わせ',
+  menu: 'メニュー',
+  openMenu: 'ナビゲーションを開く',
+  closeMenu: 'ナビゲーションを閉じる',
+  footer: 'Windows診断、ローカルAI、自動化、データ、コンピュータビジョンを中心に、実際の課題から実用的なソフトウェアを開発しています。'
+} : {
+  work: 'Work',
+  about: 'About',
+  resume: 'Résumé',
+  contact: 'Contact',
+  menu: 'MENU',
+  openMenu: 'Open navigation',
+  closeMenu: 'Close navigation',
+  footer: 'Building practical software across Windows diagnostics, local AI, automation, data and computer vision.'
+};
+
+const navHrefs = isJapanese ? {
+  work: '/ja/#work',
+  about: '/ja/about/',
+  resume: '/ja/resume/software/',
+  contact: '/ja/contact/'
+} : {
+  work: '/#work',
+  about: '/about/',
+  resume: '/resume/software/',
+  contact: '/contact/'
+};
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': `${personURL.toString()}#marcelo`,
+  name: 'Marcelo Ellwanger',
+  url: personURL.toString(),
+  image: profileImageURL.toString(),
+  sameAs: [
+    'https://github.com/marcelosofficial-ctrl',
+    'https://www.linkedin.com/in/marcelo-ellwanger-10657a435/'
+  ],
+  jobTitle: 'Software and Systems Developer',
+  knowsAbout: [
+    'Software engineering',
+    'QA automation',
+    'Release engineering',
+    'AI tooling',
+    'Automation',
+    'Windows diagnostics',
+    'Computer vision',
+    'Data systems',
+    'Technical support',
+    'Operations management',
+    'Electrical troubleshooting'
+  ]
+};
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${siteURL.toString()}#website`,
+  name: 'MARCELO/LAB',
+  url: siteURL.toString(),
+  creator: { '@id': `${personURL.toString()}#marcelo` },
+  inLanguage: locale
+};
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <meta name="author" content="Marcelo Ellwanger" />
+    <meta name="creator" content="Marcelo Ellwanger" />
+    <meta name="application-name" content="MARCELO/LAB" />
+    <meta name="keywords" content="Marcelo Ellwanger, software engineering, systems engineering, QA automation, release engineering, Windows diagnostics, local AI, computer vision, Python, C#, .NET, React, TypeScript" />
+    <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'} />
+    <meta name="theme-color" content="#0b0d0e" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/png" sizes="64x64" href={`${basePrefix}/brand/favicon.png`} />
+    <link rel="apple-touch-icon" sizes="180x180" href={`${basePrefix}/brand/apple-touch-icon.png`} />
+    <link rel="canonical" href={canonicalURL} />
+    {hasLocalizedPair && <link rel="alternate" hreflang="en" href={pairedEnglishURL} />}
+    {hasLocalizedPair && <link rel="alternate" hreflang="ja" href={pairedJapaneseURL} />}
+    {hasLocalizedPair && <link rel="alternate" hreflang="x-default" href={pairedEnglishURL} />}
+    <link rel="me" href="https://github.com/marcelosofficial-ctrl" />
+    <link rel="me" href="https://www.linkedin.com/in/marcelo-ellwanger-10657a435/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={isJapanese ? 'ja_JP' : 'en_US'} />
+    <meta property="og:site_name" content="MARCELO/LAB" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={brandImageURL} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={isJapanese ? 'Marcelo Ellwanger — MARCELO/LAB ソフトウェア・システム開発ポートフォリオ' : 'Marcelo Ellwanger — MARCELO/LAB software and systems portfolio'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={brandImageURL} />
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)}></script>
+    <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)}></script>
+    <script is:inline define:vars={{ basePrefix, locale, localPath }}>
+      document.documentElement.classList.add('mobile-nav-ready');
+      try {
+        const savedLanguage = localStorage.getItem('marcelo-language');
+        const primaryBrowserLanguage = navigator.languages?.[0] || navigator.language || '';
+        const browserJapanese = /^ja(?:-|$)/i.test(primaryBrowserLanguage);
+        if (localPath === '/' && locale === 'en' && (savedLanguage === 'ja' || (!savedLanguage && browserJapanese))) {
+          window.location.replace(`${basePrefix}/ja/`);
+        }
+      } catch (_) {}
+    </script>
+    <title>{title}</title>
+    <style is:global>
+      html[lang="ja"] body {
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "YuGothic", Meiryo, "Segoe UI", sans-serif;
+      }
+      .brand > img {
+        width: 30px;
+        height: 30px;
+        margin-right: .55rem;
+        border-radius: 8px;
+        vertical-align: middle;
+        object-fit: cover;
+        box-shadow: 0 0 18px rgba(189, 255, 0, .13);
+      }
+      .project-title-row {
+        width: 100%;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .project-title-row > h3 {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+      .project-brand-icon {
+        position: static;
+        flex: 0 0 auto;
+        width: 48px;
+        height: 48px;
+        margin-top: 18px;
+        padding: 4px;
+        object-fit: contain;
+        border: 1px solid rgba(255,255,255,.09);
+        border-radius: 13px;
+        background: #0d1012;
+        opacity: 1;
+        pointer-events: none;
+        box-shadow: 0 10px 24px rgba(0,0,0,.18), 0 0 18px rgba(189,255,0,.09);
+      }
+      .project { position: relative; overflow: hidden; }
+      .case-brand-icon {
+        width: 82px;
+        height: 82px;
+        padding: 5px;
+        object-fit: contain;
+        border: 1px solid rgba(255,255,255,.09);
+        border-radius: 20px;
+        margin-bottom: 1.2rem;
+        background: #0d1012;
+        filter: drop-shadow(0 0 20px rgba(189, 255, 0, .10));
+      }
+
+      /* ENG / 日本語 control: a real language link presented as a compact instrument switch. */
+      .site-header nav { margin-left:auto; }
+      .language-toggle {
+        --language-toggle-pad:3px;
+        position:relative;
+        isolation:isolate;
+        flex:0 0 auto;
+        width:100px;
+        height:34px;
+        margin-left:18px;
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        align-items:stretch;
+        padding:var(--language-toggle-pad);
+        border:1px solid rgba(255,255,255,.105);
+        border-radius:999px;
+        background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.008)),#0b0f10;
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.025),0 7px 24px rgba(0,0,0,.16);
+        overflow:hidden;
+        color:#7d868a;
+        font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+        text-decoration:none;
+        transition:border-color .2s ease,box-shadow .2s ease,transform .18s ease;
+      }
+      .language-toggle::before,
+      .language-toggle::after { content:none !important; }
+      .language-toggle > span {
+        position:relative;
+        z-index:2;
+        display:grid;
+        place-items:center;
+        min-width:0;
+        color:#7d868a;
+        font-size:.56rem;
+        font-weight:600;
+        line-height:1;
+        letter-spacing:.055em;
+        transition:color .24s ease,text-shadow .24s ease;
+      }
+      .language-toggle > span.is-active {
+        color:#eef1ec;
+        text-shadow:0 0 14px rgba(214,255,87,.10);
+      }
+      .language-toggle > i {
+        position:absolute;
+        z-index:1;
+        left:var(--language-toggle-pad);
+        top:var(--language-toggle-pad);
+        bottom:var(--language-toggle-pad);
+        width:calc(50% - var(--language-toggle-pad));
+        border:1px solid rgba(214,255,87,.22);
+        border-radius:999px;
+        background:linear-gradient(180deg,rgba(214,255,87,.105),rgba(214,255,87,.04));
+        box-shadow:0 0 18px rgba(214,255,87,.055),inset 0 1px 0 rgba(255,255,255,.03);
+        transform:translateX(0);
+        transition:transform .30s cubic-bezier(.22,.75,.24,1),background .24s ease,box-shadow .24s ease;
+        pointer-events:none;
+      }
+      .language-toggle > i::after {
+        content:"";
+        position:absolute;
+        right:7px;
+        top:50%;
+        width:4px;
+        height:4px;
+        border-radius:50%;
+        background:var(--accent);
+        box-shadow:0 0 9px rgba(214,255,87,.55);
+        transform:translateY(-50%);
+        opacity:.82;
+      }
+      html[lang="ja"] .language-toggle > i { transform:translateX(100%); }
+      .language-toggle:hover,
+      .language-toggle:focus-visible {
+        border-color:rgba(214,255,87,.27);
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.03),0 0 24px rgba(214,255,87,.055);
+      }
+      .language-toggle:active { transform:scale(.985); }
+
+      @media (min-width:821px) and (max-width:1180px) {
+        .site-header { gap:12px; }
+        .site-header .header-meta { display:none !important; }
+        .site-header nav { gap:clamp(12px,1.7vw,20px); }
+        .language-toggle { width:92px; margin-left:8px; }
+      }
+
+      /* Mobile hero identity field: same signal/grid language as the desktop rail and banner,
+         but integrated behind the opening typography so it adds identity without adding scroll. */
+      @media (max-width: 820px) {
+        main:has(.identity-hero) .identity-main {
+          position:relative;
+          isolation:isolate;
+        }
+        main:has(.identity-hero) .identity-main::before {
+          content:"";
+          position:absolute;
+          z-index:0;
+          top:34px;
+          left:-7%;
+          width:114%;
+          height:170px;
+          pointer-events:none;
+          opacity:.64;
+          background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 180' preserveAspectRatio='none'%3E%3Cg fill='none'%3E%3Cg stroke='%23d6ff57' stroke-width='1'%3E%3Cpath opacity='.06' d='M0 28H720M0 68H720M0 108H720M0 148H720'/%3E%3Cpath opacity='.045' d='M88 0V180M208 0V180M328 0V180M448 0V180M568 0V180M688 0V180'/%3E%3Cpath opacity='.16' d='M0 109 C70 91 114 129 184 108 S298 78 370 106 S484 137 552 107 S654 89 720 104'/%3E%3Cpath opacity='.085' d='M0 119 C70 101 114 139 184 118 S298 88 370 116 S484 147 552 117 S654 99 720 114'/%3E%3Ccircle cx='602' cy='65' r='31' opacity='.16'/%3E%3Ccircle cx='602' cy='65' r='17' opacity='.08'/%3E%3Cpath opacity='.18' d='M553 65H651M602 16V114'/%3E%3C/g%3E%3Ccircle cx='602' cy='65' r='3' fill='%23d6ff57' opacity='.82'/%3E%3C/g%3E%3C/svg%3E");
+          background-repeat:no-repeat;
+          background-size:100% 100%;
+          -webkit-mask-image:linear-gradient(90deg,transparent 0,black 12%,black 90%,transparent 100%);
+          mask-image:linear-gradient(90deg,transparent 0,black 12%,black 90%,transparent 100%);
+          /* Static field treatment: the signal remains atmospheric without running a perpetual animation. */
+        }
+        main:has(.identity-hero) .identity-main::after {
+          content:"M/E · SIGNAL / 01";
+          position:absolute;
+          z-index:1;
+          top:46px;
+          right:2px;
+          color:#59645f;
+          font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+          font-size:.43rem;
+          letter-spacing:.13em;
+          pointer-events:none;
+        }
+        main:has(.identity-hero) .identity-kicker,
+        main:has(.identity-hero) .identity-name,
+        main:has(.identity-hero) .identity-statement,
+        main:has(.identity-hero) .identity-actions {
+          position:relative;
+          z-index:2;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href={isJapanese ? '/ja/' : '/'} aria-label="MARCELO/LAB">
+        <img src={`${basePrefix}/brand/favicon.png`} alt="" width="30" height="30" />
+        MARCELO/LAB
+      </a>
+      <nav aria-label={isJapanese ? 'メインナビゲーション' : 'Main navigation'}>
+        <a href={navHrefs.work} aria-current={workCurrent ? 'page' : undefined}>{labels.work}</a>
+        <a href={navHrefs.about} aria-current={aboutCurrent ? 'page' : undefined}>{labels.about}</a>
+        <a href={navHrefs.resume} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
+        <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
+        {hasLocalizedPair && (
+          <a class="language-toggle" href={languageHref} aria-label={languageAria} data-language-target={languageTarget}>
+            <span class={!isJapanese ? 'is-active' : undefined}>ENG</span>
+            <span class={isJapanese ? 'is-active' : undefined}>日本語</span>
+            <i aria-hidden="true"></i>
+          </a>
+        )}
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label={labels.openMenu}>
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">{labels.menu}</span>
+      </button>
+    </header>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label={isJapanese ? 'モバイルナビゲーション' : 'Mobile navigation'}>
+        <a href={navHrefs.work} aria-current={workCurrent ? 'page' : undefined}>{labels.work}</a>
+        <a href={navHrefs.about} aria-current={aboutCurrent ? 'page' : undefined}>{labels.about}</a>
+        <a href={navHrefs.resume} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
+        <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
+        {hasLocalizedPair && <a href={languageHref} data-language-target={languageTarget}>{languageAria}</a>}
+      </nav>
+    </div>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>{labels.footer}</p>
+      <p class="footer-meta">
+        <a href="https://github.com/marcelosofficial-ctrl" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/marcelo-ellwanger-10657a435/" rel="me">LinkedIn</a>
+      </p>
+    </footer>
+    <script is:inline>
+      const menuToggle = document.querySelector('.menu-toggle');
+      const mobileNav = document.querySelector('.mobile-nav');
+      const openLabel = menuToggle?.getAttribute('aria-label') || '';
+      const closeLabel = document.documentElement.lang === 'ja' ? 'ナビゲーションを閉じる' : 'Close navigation';
+      const setMenu = (open) => {
+        if (!menuToggle || !mobileNav) return;
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? closeLabel : openLabel);
+        mobileNav.hidden = !open;
+        document.body.classList.toggle('nav-open', open);
+      };
+      menuToggle?.addEventListener('click', () => {
+        setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
+      });
+      mobileNav?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMenu(false));
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') setMenu(false);
+      });
+      document.querySelectorAll('[data-language-target]').forEach((link) => {
+        link.addEventListener('click', () => {
+          try { localStorage.setItem('marcelo-language', link.getAttribute('data-language-target') || ''); } catch (_) {}
+        });
+      });
+    </script>
+  </body>
+</html>
