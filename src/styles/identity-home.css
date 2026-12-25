@@ -118,3 +118,22 @@
     font-size: .62rem;
   }
 }
+
+
+/* Unit 9 narrow-screen CTA: keep the longest action fully visible at 320px. */
+@media (max-width:355px) {
+  .identity-hero .identity-main .hero-actions {
+    display: grid !important;
+    grid-template-columns: minmax(0,1fr) !important;
+    gap: 9px !important;
+  }
+  .identity-hero .identity-main .hero-actions .button {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 44px;
+    justify-content: center;
+    padding-inline: 10px;
+    text-align: center;
+    white-space: normal;
+  }
+}
