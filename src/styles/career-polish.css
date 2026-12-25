@@ -228,3 +228,9 @@ main:has(.identity-hero) .carousel-rotation-toggle:focus-visible {
   color: #8b9498;
   font-weight: 500;
 }
+
+/* Rule-table keys such as CONTROL SURFACE were too dim to scan. The sentence stays brighter. */
+.rule-row > span {
+  color: #8b9498;
+  font-weight: 500;
+}
