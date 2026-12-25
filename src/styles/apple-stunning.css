@@ -1,10 +1,17 @@
-/* apple-stunning.css — final optical and material pass.
-   Loaded last. Refines existing surfaces toward Apple marketing-site cadence
-   without changing layout, content, or identity. Safe to remove. */
+/* apple-stunning.css — final optical, material and motion pass.
+   Loaded last. Refines existing surfaces toward Apple marketing-site and HIG cadence
+   without changing layout, content, or identity. Safe to remove.
+   Informed by Apple HIG materials, motion principles, and selective Liquid Glass approximation. */
 
 :root {
   --stunning-ease: cubic-bezier(.25, .1, .25, 1);
   --stunning-out: cubic-bezier(.16, 1, .3, 1);
+  --stunning-spring: cubic-bezier(.2, .8, .2, 1);
+  --glass-blur: 20px;
+  --glass-sat: 160%;
+  --glass-bg: rgba(11, 13, 14, .62);
+  --glass-border: rgba(255, 255, 255, .14);
+  --glass-highlight: rgba(255, 255, 255, .08);
 }
 
 /* Optical tracking closer to apple.com display sizes */
@@ -31,13 +38,13 @@ main .about-story p {
   max-width: 38rem;
 }
 
-/* Premium button material: soft inner highlight, restrained hover lift */
+/* Premium button material: soft inner highlight, restrained hover lift, tactile press */
 .button {
   position: relative;
   border-radius: 980px;
   background: linear-gradient(180deg, rgba(255,255,255,.04), transparent 40%), var(--panel);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.06);
-  transition: transform .28s var(--stunning-out), box-shadow .28s var(--stunning-ease), background .28s ease;
+  transition: transform .22s var(--stunning-spring), box-shadow .28s var(--stunning-ease), background .28s ease;
 }
 .button.primary {
   background: linear-gradient(180deg, #f7f6f2, #e8e6e0);
@@ -50,16 +57,16 @@ main .about-story p {
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .button:hover { transform: translateY(-1.5px); }
-  .button:active { transform: scale(.985); transition-duration: .1s; }
+  .button:active { transform: scale(.978); transition-duration: .08s; }
 }
 
-/* Cards: softer material, less hard edge */
+/* Cards: softer material, less hard edge, subtle specular */
 main .project,
 main .case-status-panel,
 main .lab-panel {
   border-radius: 20px;
   box-shadow:
-    inset 0 1px 0 rgba(255,255,255,.05),
+    inset 0 1px 0 var(--glass-highlight),
     0 24px 60px -28px rgba(0,0,0,.55);
 }
 main .project:hover {
@@ -88,11 +95,24 @@ main .project-snapshot {
   .case-section { padding-top: 80px; padding-bottom: 80px; }
 }
 
-/* Header: quieter, more product-like */
+/* Header: refined Liquid Glass approximation for functional chrome */
 .site-header {
-  backdrop-filter: blur(12px);
-  background: rgba(11,13,14,.72);
-  border-bottom-color: rgba(255,255,255,.06);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  background: var(--glass-bg);
+  border-bottom: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 var(--glass-highlight);
+}
+@supports not ((backdrop-filter: blur(1px))) {
+  .site-header { background: rgba(11, 13, 14, .92); }
+}
+
+/* Language toggle: subtle glass capsule */
+.language-toggle {
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  background: rgba(11, 15, 16, .55);
+  border-color: var(--glass-border);
 }
 
 /* Focus rings stay, just a bit softer */
@@ -101,7 +121,8 @@ main .project-snapshot {
   outline-offset: 3px;
 }
 
-/* Reduced motion: no transforms */
+/* Reduced motion: no transforms, no extra filters */
 @media (prefers-reduced-motion: reduce) {
   .button, main .project { transition: none; }
+  .site-header { backdrop-filter: none; }
 }
