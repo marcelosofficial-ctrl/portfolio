@@ -2702,3 +2702,38 @@ main:has(.identity-hero) .project-carousel-slide p{
     line-height: 1.2;
   }
 }
+
+
+/* Unit 9 mobile carousel: stack all four focused tools in a true single
+   column. A narrow two-column grid caused child-level horizontal overflow. */
+@media (max-width:760px) {
+  main:has(.identity-hero) .carousel-small-projects-slide {
+    justify-content: flex-start !important;
+    gap: 12px !important;
+  }
+  main:has(.identity-hero) .carousel-small-grid {
+    grid-template-columns: minmax(0,1fr) !important;
+    grid-template-rows: none !important;
+    grid-auto-rows: minmax(112px,auto);
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    min-width: 0 !important;
+    width: 100%;
+  }
+  main:has(.identity-hero) .carousel-small-card {
+    min-width: 0 !important;
+    width: 100%;
+    min-height: 112px;
+    padding: 12px 14px;
+    overflow-wrap: anywhere;
+  }
+  main:has(.identity-hero) .carousel-small-card h3,
+  main:has(.identity-hero) .carousel-small-card p,
+  main:has(.identity-hero) .carousel-small-meta {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  main:has(.identity-hero) .carousel-small-card .small-project-motif {
+    display: none !important;
+  }
+}
