@@ -1,18 +1,18 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Units 1–15 are saved on the design branch. Head `443e25d701a97084d650e55bf583b7bb339b5acd` passed CI run `51709429924`. The live site is unchanged. About, Contact, the menu, case studies, and both support pages now point a hiring reader at Software Engineering · QA / Automation · Technical Systems. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn. Re-fetch the design branch before new work, because a later note may sit on top of `443e25d`.
+**Current status:** The website refresh is live. Deploy run `51710065034` succeeded for `main` `c14cde0a3250b7760044f5a2d3ecceac25e0d0b4`. Profile pull request #2 is merged; profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. The next polish hangs English opening quotes outside the field note and the About signature. LinkedIn was not edited. Do not invent employment dates or titles. Re-fetch before editing.
 
 ## Repositories and branches
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 |
-| Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | same as main |
-| Website work | marcelosofficial-ctrl/portfolio | design/career-brand-refresh-2026-12-24 | fetch live HEAD before work |
-| GitHub profile production | marcelosofficial-ctrl/marcelosofficial-ctrl | main | c9ecfddc6065f47c07f4eb0284861491f92bcbb9 — unchanged at Unit 7 |
-| GitHub profile proposal | marcelosofficial-ctrl/marcelosofficial-ctrl | design/profile-career-brand-2026-12-24 | 888ce58a029c0b7758f47388181cb4fa4048d14e |
-| GitHub profile review | marcelosofficial-ctrl/marcelosofficial-ctrl | PR #2 | open, draft, unmerged; owner review required |
+| Live website | marcelosofficial-ctrl/portfolio | main | c14cde0a3250b7760044f5a2d3ecceac25e0d0b4 — merged PR #39. Confirm deploy run 51710065034 |
+| Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 — the site from before this refresh |
+| Website work | marcelosofficial-ctrl/portfolio | design/career-brand-refresh-2026-12-24 | merged into main at c14cde0; re-fetch before more edits |
+| GitHub profile production | marcelosofficial-ctrl/marcelosofficial-ctrl | main | 0dcc4c8a91c141cc79503d7e95937dd424c6b0dc — merged PR #2 |
+| GitHub profile proposal | marcelosofficial-ctrl/marcelosofficial-ctrl | design/profile-career-brand-2026-12-24 | 888ce58a029c0b7758f47388181cb4fa4048d14e — included in the merge |
+| GitHub profile review | marcelosofficial-ctrl/marcelosofficial-ctrl | PR #2 | MERGED |
 
 Unit 6 report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`. Final profile integrity workflow `51695308957` passed.
 
