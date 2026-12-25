@@ -67,7 +67,21 @@ main:has(.identity-hero) .hero-actions .button {
 .eyebrow,
 .project-state,
 .identity-proof strong,
-.active-build-visual b {
+.active-build-visual,
+.active-build-visual b,
+.decision-item b,
+.decision-index,
+.lab-topline,
+.lab-state,
+.lab-readouts,
+.rule-row > b,
+.failure-fix span,
+.boundary-table span,
+.carousel-facts,
+.carousel-small-meta,
+.mini-pipeline,
+code,
+kbd {
   font-variant-numeric: slashed-zero tabular-nums;
 }
 
