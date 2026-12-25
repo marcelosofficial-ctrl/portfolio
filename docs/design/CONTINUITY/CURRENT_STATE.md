@@ -1,13 +1,13 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** The website refresh is live. `main` is `ed3b6edd673d681e55208b1a4f316ae78e2eb8c9`. Deploy run `51713111967` succeeded. Section kickers and homepage proof captions are readable gray, not lime. Hero eyebrows stay lime. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Do not invent employment dates or titles. Re-fetch before editing. Do not start a new website.
+**Current status:** The website refresh is live. `main` is `d4067e8f26ab97c374fea5e0444e6af2b2a27d4b`. Deploy run `51713629648` succeeded. Project-card proof keys and Retro decision lines are readable. Illustration labels stay quiet. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Do not invent employment dates or titles. Re-fetch before editing. Do not start a new website.
 
 ## Repositories and branches
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | ed3b6edd673d681e55208b1a4f316ae78e2eb8c9 — deploy 51713111967 succeeded |
+| Live website | marcelosofficial-ctrl/portfolio | main | d4067e8f26ab97c374fea5e0444e6af2b2a27d4b — deploy 51713629648 succeeded |
 | Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 — the site from before this refresh |
 | Website work | marcelosofficial-ctrl/portfolio | design/career-brand-refresh-2026-12-24 | re-fetch; notes may be ahead of main |
 | GitHub profile production | marcelosofficial-ctrl/marcelosofficial-ctrl | main | 0dcc4c8a91c141cc79503d7e95937dd424c6b0dc — merged PR #2 |
