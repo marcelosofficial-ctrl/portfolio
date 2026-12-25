@@ -2529,7 +2529,7 @@ main:has(.identity-hero) .project-carousel-slide p{
 
 /* Unit 9: widen the evidence row without sacrificing copy or product imagery.
    The facts belong to the whole carousel panel, not just the screenshot column. */
-@media (min-width:1101px) and (max-width:1599px) {
+@media (min-width:1101px) {
   main:has(.identity-hero) .project-carousel-slide {
     padding-bottom: 116px;
   }
