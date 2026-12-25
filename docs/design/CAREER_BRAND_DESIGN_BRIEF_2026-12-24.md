@@ -2,8 +2,8 @@
 
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
-**Units:** 1–6 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation, GitHub profile refresh proposal  
-**Status:** Units 1–6 complete; website production and GitHub profile main remain untouched; profile proposal is in draft PR #2 awaiting owner review; next is Unit 7 LinkedIn materials  
+**Units:** 1–7 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation, GitHub profile refresh proposal, LinkedIn preparation package  
+**Status:** Units 1–7 complete; website production and GitHub profile main remain untouched; profile proposal remains in draft PR #2; LinkedIn materials are ready for owner review; next is Unit 8 website refinements  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
@@ -195,7 +195,7 @@ This is a working hierarchy proposal, not an approved replacement for existing p
 - **Unit 4 — completed:** create canonical message hierarchy, career direction, project order/status rules, website refinement rules, GitHub README consolidation plan, LinkedIn copy/Featured/Skills/banner direction, and acceptance checks.
 - **Unit 5 — completed:** pin and vendor the required Emil and Taste upstream instructions with original MIT license files; create project-local skill adapters and AI continuity files; verify source backup and published Pages build; document mirror clone and restore.
 - **Unit 6 — completed:** refresh the profile README and banner on `design/profile-career-brand-2026-12-24`; retain one primary evidence block per flagship and three genuine screenshots; preserve accurate statuses and source/CI links; remove the unexplained readout; update the integrity workflow; save draft PR #2. Report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`. Final workflow `51695308957` passed on commit `888ce58a029c0b7758f47388181cb4fa4048d14e`. Profile `main` remains unchanged; do not merge without owner approval.
-- **Unit 7 — next:** prepare LinkedIn headline/About/Featured/Skills recommendations, an Experience fact-check list and a cover asset for owner review; do not access or edit the LinkedIn account.
+- **Unit 7 — completed:** prepare LinkedIn headline, About, Featured order, Skills shortlist, Experience fact-check, and 1584 × 396 cover for owner review. Package: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`; report: `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG: `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`. The public lookup did not return the specified LinkedIn profile; similar-name profiles were excluded. No LinkedIn account was accessed or edited.
 - **Unit 8:** implement high-value, evidence-backed website refinements on the isolated design branch, using Taste and Emil workflows.
 - **Unit 9:** run build/content/artifact checks plus responsive/browser QA; review exact diff and recruiter journey.
 - **Unit 10:** present before/after and ask for owner approval before any production merge/deployment.
