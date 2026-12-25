@@ -21,6 +21,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 15 | Same job line on About, Contact, and the support résumé | COMPLETE — included in the website merge | About focus line matches the Software/QA target in English and Japanese. Contact’s second button opens that résumé. Support pages say they are the support version. CI run 51709429924 passed on 443e25d |
 | 16 | Publish the approved website and GitHub profile | LIVE | Website PR #39 merged as c14cde0. Deploy 51710065034 succeeded. Profile PR #2 merged as 0dcc4c8. Preservation remains 6c42fcf. LinkedIn not edited |
 | 17 | Hang English quote marks outside the text | LIVE | career-polish.css. English field note and About signature only. Japanese text unchanged. Main 18e8c29. Deploy 51710466702 succeeded |
-| 18 | Make GitHub, LinkedIn, and contact labels readable | READY TO PUBLISH with this commit | Desktop header links move from 3.96:1 to 5.24:1 and stay quieter than the main menu. Contact labels move to 6.30:1. Phone menu unchanged |
+| 18 | Make GitHub, LinkedIn, and contact labels readable | LIVE | Desktop header links move from 3.96:1 to 5.24:1 and stay quieter than the main menu. Contact labels move to 6.30:1. Phone menu unchanged. Main 1c6b590. Deploy 51710966290 succeeded |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
