@@ -396,6 +396,7 @@ const websiteSchema = {
     </style>
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <header class="site-header">
       <a class="brand" href={isJapanese ? '/ja/' : '/'} aria-label="MARCELO/LAB">
         <img src={`${basePrefix}/brand/favicon.png`} alt="" width="30" height="30" />
@@ -407,7 +408,7 @@ const websiteSchema = {
         <a href={navHrefs.resume} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
         <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
         {hasLocalizedPair && (
-          <a class="language-toggle" href={languageHref} aria-label={languageAria} data-language-target={languageTarget}>
+          <a class="language-toggle" href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget} aria-label={languageAria}>
             <span class={!isJapanese ? 'is-active' : undefined}>ENG</span>
             <span class={isJapanese ? 'is-active' : undefined}>日本語</span>
             <i aria-hidden="true"></i>
@@ -425,7 +426,7 @@ const websiteSchema = {
         <a href={navHrefs.about} aria-current={aboutCurrent ? 'page' : undefined}>{labels.about}</a>
         <a href={navHrefs.resume} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
         <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
-        {hasLocalizedPair && <a href={languageHref} data-language-target={languageTarget}>{languageAria}</a>}
+        {hasLocalizedPair && <a href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget}>{languageAria}</a>}
       </nav>
     </div>
     <main>

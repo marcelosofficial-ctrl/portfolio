@@ -33,5 +33,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 27 | Apple-stunning refinement (stronger glass, tactile press) | PREPARED on design branch | UNIT_27_APPLE_STUNNING_REFINE_2026-12-25.md |
 | 28 | Mobile nav glass + full brief restore | PREPARED on design branch | UNIT_28_APPLE_STUNNING_MOBILE_GLASS_2026-12-25.md |
 | 29 | Source review of Apple-stunning layer and continuity checkpoint | COMPLETE on design branch | UNIT_29_SOURCE_REVIEW_AND_READINESS_2026-12-25.md |
+| 30 | 60fps compositor motion, scroll progress, language-switch base paths | COMPLETE on design branch — local build:verify passed | UNIT_30_SIXTY_FPS_MOTION_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
