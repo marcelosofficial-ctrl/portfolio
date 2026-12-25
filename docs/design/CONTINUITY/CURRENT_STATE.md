@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Units 1–14 are saved on the design branch. The live site is unchanged. Case studies now end with one line that links to the Software/QA résumé, in English and Japanese. The LinkedIn cover PNG is in the repository at `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.png`. Local build and verifier passed after the case-study line. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn. Re-fetch the design branch before new work.
+**Current status:** Units 1–14 are saved on the design branch at `6dfb24715de6857f2d665388704e5e0bf82024f2`. CI run `51708675426` passed. The live site is unchanged. Case studies now end with one line that links to the Software/QA résumé, in English and Japanese. The LinkedIn cover PNG is in the repository at `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.png`. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn. Re-fetch the design branch before new work, because a later note may sit on top of `6dfb247`.
 
 ## Repositories and branches
 
