@@ -18,6 +18,7 @@
 /* In-page anchors settle smoothly; reduced-motion keeps instant jumps */
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
+  .mobile-nav { animation: none; }
   html { scroll-behavior: auto; }
   .language-toggle > i { transition: none; }
 }
@@ -206,6 +207,14 @@ main .project-snapshot {
     color: #f2f4f0;
   }
   .mobile-nav a:active { background: rgba(214,255,87,.12); }
+
+  .mobile-nav { animation: menu-in .22s ease; }
+  @keyframes menu-in {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: none; }
+  }
+
+
 
 
 }
