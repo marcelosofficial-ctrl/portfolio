@@ -14,7 +14,7 @@ Fetch these before working:
 
 ## Current state
 
-Units 1–8 are complete as scoped; Unit 8 automated build, content and artifact verification passed in GitHub Actions run 51699244133. Unit 6 profile proposal is open in draft PR #2 and remains unmerged. Unit 7 LinkedIn materials are prepared for owner review; no LinkedIn account was accessed or changed.
+Units 1–9 browser QA are complete as scoped; repository PDF replacement remains pending. Unit 9 head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed` passed GitHub Actions run 51704065887. Unit 6 profile proposal is open in draft PR #2 and remains unmerged. Unit 7 LinkedIn materials are prepared for owner review; no LinkedIn account was accessed or changed.
 
 Read:
 - `docs/design/CONTINUITY/CURRENT_STATE.md`
@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Unit 9 — rendered responsive-browser QA and résumé PDF/content review**, on the latest live HEAD of `design/career-brand-refresh-2026-12-24`. Unit 8 page/style commit is `290db991c3c96a0f59017fa2d29a76c9eafe2906`; verifier correction/final implementation head is `a33ec88204fcdd52f4012f5c86983a9055b4bede`; report is `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`. Build/content/artifact CI already passed on run 51699244133. Re-fetch live refs first. Check project routes/assets; compare the HTML Software/QA résumé against `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf`; then complete Taste/Emil viewport, keyboard/focus, reduced-motion, touch, zoom and overflow review. Be exact about what did and did not run. Do not merge or deploy.
+**Next action: synchronize the downloadable PDF in the repository.** The replacement PDF is generated and verified locally; details and hash are in `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`. The public file at `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still stale. Browser QA and latest CI passed on head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed` / run `51704065887`. Replace the binary source file and rerun CI. Then Unit 10 is the before/after review and explicit owner approval. Do not merge or deploy.
 
 ## Unit 8 result
 
@@ -42,6 +42,13 @@ The detailed recruiter-facing cards, About achievements and both English/Japanes
 - Passing CI run: https://github.com/marcelosofficial-ctrl/portfolio/actions/runs/51699244133.
 - Build and repository verifier passed; 281 passing assertions, 694 local references resolved, portfolio verification passed, artifact verification passed.
 - Browser QA and PDF comparison are not complete.
+
+## Unit 9 QA result
+
+- Draft PR #39: https://github.com/marcelosofficial-ctrl/portfolio/pull/39 (open, draft, unmerged).
+- Passing Unit 9 CI: https://github.com/marcelosofficial-ctrl/portfolio/actions/runs/51704065887.
+- Responsive Chromium tests and key interaction checks passed; full results are in `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`.
+- Public PDF is still stale; no merge/deploy until its source file is synchronized and rechecked.
 
 ## Safety
 

@@ -3,7 +3,7 @@
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
 **Units:** 1–7 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation, GitHub profile refresh proposal, LinkedIn preparation package  
-**Status:** Units 1–8 complete as scoped; website source refinements are saved on the design branch; website production and GitHub profile main remain untouched; profile proposal remains in draft PR #2; LinkedIn materials are ready for owner review; next is Unit 9 QA  
+**Status:** Units 1–8 complete as scoped; website source refinements are saved on the design branch; website production and GitHub profile main remain untouched; profile proposal remains in draft PR #2; LinkedIn materials are ready for owner review; Unit 9 rendered browser QA passed; the public PDF source replacement is pending, then Unit 10 owner review  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
@@ -250,3 +250,10 @@ The implementation is source-checked and GitHub-compare-checked, but not yet bui
 ### Unit 8 verification follow-up
 
 The first Unit 8 draft PR check (`51699111515`) revealed two stale expected résumé headings in `scripts/verify-dist.mjs` after the canonical role line was updated. The verifier was corrected for the approved English and Japanese role strings in commit `a33ec88204fcdd52f4012f5c86983a9055b4bede`. The follow-up CI run `51699244133` passed: 281 assertions, 694 local href/src references resolved, portfolio verification passed, and artifact verification passed. The draft review is PR #39 and remains unmerged. Responsive browser QA and PDF comparison remain Unit 9 work.
+
+
+## 15. Unit 9 responsive QA — 24 December 2026
+
+The Unit 9 report is `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`. On design-branch head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed`, GitHub Actions run `51704065887` passed build, portfolio verification, artifact verification, 281 assertions and 694 local href/src references. Chromium rendered the current build at 320, 390, 768, 1024, 1440 and 1920px; EN/JA résumé and About pages were checked at narrow widths. No document-level horizontal overflow or broken images were reported. The focused-tools carousel now uses 2×2 at 390/1440/1920 and one column at 320. Next/pause, mobile-nav Escape focus return, reduced-motion and 200%-equivalent CSS zoom checks passed. No physical-device or screen-reader audit was performed.
+
+A replacement two-page A4 PDF was generated from the HTML résumé and verified. SHA-256: `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`. However, `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still the stale file and has not yet been replaced in the repo. Do not merge PR #39 or proceed to owner approval until that static download is synchronized and CI verifies it. Production/preservation remain unchanged.

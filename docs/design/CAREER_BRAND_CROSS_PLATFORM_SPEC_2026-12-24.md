@@ -1,7 +1,7 @@
 # Career Brand — Cross-Platform Design & Messaging Specification
 **Date:** 2026-12-24  
 **Unit:** 4 — cross-platform specification  
-**Status:** Unit 4 blueprint COMPLETE; Unit 6 GitHub profile proposal saved in draft PR #2; Unit 7 LinkedIn package prepared; Unit 8 website source refinement and automated CI passed (rendered browser QA pending); all production/account surfaces unchanged  
+**Status:** Unit 4 blueprint COMPLETE; Unit 6 GitHub profile proposal saved in draft PR #2; Unit 7 LinkedIn package prepared; Unit 8 website source refinement and automated CI passed; Unit 9 responsive Chromium QA passed (repository PDF replacement still pending); all production/account surfaces unchanged  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`  
 **Source checks:** portfolio production main `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`; portfolio design branch at Unit 3 checkpoint `88146ea7b93858ea7a9f946ea2da8ff9d6be5792`; GitHub profile repo main `c9ecfddc6065f47c07f4eb0284861491f92bcbb9`.
@@ -239,3 +239,10 @@ Source commit on the isolated design branch: `290db991c3c96a0f59017fa2d29a76c9ea
 ### Unit 8 CI result
 
 The initial draft PR check surfaced two outdated test expectations for the old résumé role heading. The verifier was aligned to the canonical English and Japanese role strings. Follow-up GitHub Actions run `51699244133` passed `npm run build:verify`, recorded 281 passing assertions, resolved 694 local references, and passed both portfolio and artifact verification. Draft PR #39 remains open, mergeable and unmerged. The downloadable résumé PDF was not changed or inspected; responsive screenshots, 200% zoom, keyboard/focus, reduced-motion, touch and actual browser overflow checks remain outstanding.
+
+
+## 9. Unit 9 QA update
+
+Rendered Chromium QA on the design-branch build passed at 320/390/768/1024/1440/1920px for the English homepage, plus narrow Japanese homepage/About/EN+JA Software/QA résumé routes. No document-level horizontal overflow or broken image elements were reported. The focused-tools slide now uses 2×2 cards at 390/1440/1920 and one column at 320. Next/pause, mobile-nav Escape focus return, reduced motion and a 200%-equivalent CSS zoom test passed. Latest CI run `51704065887` passed. Full details: `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`.
+
+The new two-page résumé PDF has been generated and verified, but it is not yet the repository's public static PDF. Keep PR #39 draft/unmerged until `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is replaced and CI passes. Unit 10 owner review remains blocked until then.

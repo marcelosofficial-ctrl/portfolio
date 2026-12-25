@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-24  
-**Current status:** Units 1–8 are COMPLETE as scoped. Unit 8 source/design commit `290db991c3c96a0f59017fa2d29a76c9eafe2906`; verifier correction/final head `a33ec88204fcdd52f4012f5c86983a9055b4bede`. Draft website PR #39 is open, mergeable and unmerged. GitHub CI run `51699244133` passed build, 281 verifier assertions, 694 local references and artifact verification. Rendered browser QA and résumé PDF comparison remain for Unit 9. Unit 6 GitHub profile proposal remains in draft PR #2 (unmerged); Unit 7 LinkedIn materials are ready for owner review and LinkedIn remains untouched. Next: Unit 9 — responsive browser QA and PDF/content review.
+**Current status:** Units 1–8 are complete as scoped. Unit 9 responsive/browser QA passed on the current design branch head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed`; GitHub Actions run `51704065887` passed. Draft website PR #39 remains open, draft, mergeable and unmerged. The replacement two-page résumé PDF is generated and verified locally, but the repository file `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still the old version and must be replaced before Unit 10/approval. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Unit 6 GitHub profile PR #2 remains unmerged; Unit 7 LinkedIn materials remain for owner review; LinkedIn itself is untouched. Next: finish the PDF source-file replacement, then Unit 10 before/after review and owner approval.
 
 ## Repositories and branches
 
@@ -46,6 +46,17 @@ Unit 7 kit: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. Unit report: 
 - Not yet run: rendered viewport screenshots, 200% zoom, interaction/keyboard/focus checks, reduced-motion checks, touch/real carousel interaction, or real browser overflow review. Do not describe Unit 8 as visually/browser-tested.
 - The static downloadable PDF at `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` was not changed. Unit 9 must compare it with the updated HTML résumé and decide whether an update is justified before the final review.
 - A draft website PR/CI run is the next safe mechanism for build verification; do not merge or deploy.
+
+## Unit 9 — responsive browser QA and résumé comparison
+
+- Report: `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`
+- Latest tested design branch head: `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed`
+- Passing GitHub Actions CI: run `51704065887` (281 assertions; 694 local references; build, portfolio verifier and artifact verifier passed).
+- Chromium tested English homepage at 320/390/768/1024/1440/1920; Japanese homepage/About/English and Japanese Software/QA résumé at 390; English résumé at 1440. No document-level horizontal overflow or broken image elements were reported.
+- Focused-tools carousel: 2×2 at 390, 1440 and 1920; single column at 320. Other four slides were checked at desktop. Next/pause, mobile nav + Escape focus restoration and reduced-motion checks passed. 200%-equivalent CSS zoom test passed (not native browser zoom).
+- Replacement PDF generated and verified locally: `Marcelo_Ellwanger_Software_QA_Resume_Updated.pdf`, 2 A4 pages, 160,073 bytes; SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`.
+- IMPORTANT: repository PDF at `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` remains stale and is not yet replaced. Keep PR #39 draft and unmerged; Unit 10/owner approval is blocked until the public PDF is replaced and CI verifies its artifact.
+- Full QA results and limitations are recorded in the Unit 9 report. No physical-device or screen-reader test was completed.
 
 ## LinkedIn safety and accuracy
 

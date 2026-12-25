@@ -77,5 +77,6 @@ A unit requires a useful deliverable, evidence, a GitHub commit, changed-path ve
 - Unit 6 report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`
 - Unit 7 LinkedIn kit/report: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`, `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`
 - Unit 8 website refinements: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`
+- Unit 9 responsive QA: `docs/design/UNIT_9_RESPONSIVE_QA_REPORT_2026-12-24.md`
 - AI continuity: `docs/design/CONTINUITY/`
 - Pinned upstream skills and licenses: `docs/design/reference-skills/upstream/`

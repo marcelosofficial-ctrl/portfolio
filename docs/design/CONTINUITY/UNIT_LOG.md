@@ -12,7 +12,7 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 6 | GitHub profile README/banner refresh on separate branch | COMPLETE | Unit 6 report, profile PR #2; integrity workflow passed; not merged |
 | 7 | LinkedIn headline/About/Featured/Skills, Experience fact-check and cover | COMPLETE | LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md; UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md; cover SVG + PNG |
 | 8 | Highest-value website refinements on isolated design branch | COMPLETE — source + CI passed; rendered browser QA pending | 10 page/style files plus verifier alignment; Unit 8 report; draft PR #39 |
-| 9 | Rendered browser QA, résumé PDF and content review | NEXT | CI build passed on run 51699244133; inspect 320/390/768/1024/1440/1920 views, 200% zoom, interaction/accessibility, project routes/assets and the downloadable PDF |
-| 10 | Before/after review and owner approval for production | NOT STARTED | Explicit owner approval before any merge/deploy |
+| 9 | Rendered browser QA, résumé PDF and content review | QA COMPLETE; repository PDF replacement PENDING | CI run 51704065887 passed; viewport/interaction checks passed; verified replacement PDF prepared locally; public PDF file still stale; see Unit 9 report |
+| 10 | Before/after review and owner approval for production | BLOCKED until PDF source sync | Replace `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf`, confirm CI artifact, then show before/after and request explicit approval; never merge/deploy without it |
 
 Stop earlier if the work is already strong. Do not add units to reach 15. LinkedIn account and production branches remain untouched.
