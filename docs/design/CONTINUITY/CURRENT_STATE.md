@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** The owner approved publishing the prepared work. Website pull request #39 is merged. `main` is `c14cde0a3250b7760044f5a2d3ecceac25e0d0b4`. GitHub Pages deploy run `51710065034` was started by that merge; confirm it finished before calling the live site updated. GitHub profile pull request #2 is merged. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Do not invent employment dates or titles.
+**Current status:** The website refresh is live. Deploy run `51710065034` succeeded for `main` `c14cde0a3250b7760044f5a2d3ecceac25e0d0b4`. Profile pull request #2 is merged; profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. The next polish hangs English opening quotes outside the field note and the About signature. LinkedIn was not edited. Do not invent employment dates or titles. Re-fetch before editing.
 
 ## Repositories and branches
 

@@ -142,3 +142,19 @@ main:has(.identity-hero) .hero-actions .button {
 @media print {
   .case-hiring { display: none !important; }
 }
+
+/* Hang the opening quote outside the words so the first line stays aligned.
+   English only. The Japanese note already uses corner brackets inside the sentence. */
+html[lang="en"] .field-note blockquote,
+html[lang="en"] .about-signature {
+  padding-left: 0.55em;
+  text-indent: -0.55em;
+}
+html[lang="en"] .field-note blockquote::before,
+html[lang="en"] .about-signature::before {
+  content: "“";
+}
+html[lang="en"] .field-note blockquote::after,
+html[lang="en"] .about-signature::after {
+  content: "”";
+}
