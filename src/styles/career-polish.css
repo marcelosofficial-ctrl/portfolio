@@ -179,3 +179,18 @@ html[lang="en"] .about-signature::after {
 .about-portrait figcaption {
   color: #8b9498;
 }
+
+/* Section kickers and proof captions were below the text-contrast minimum.
+   They stay gray, not lime. Decorative art labels stay ghosted. */
+.case-section-heading .eyebrow,
+.case-section > .case-intro-grid .eyebrow,
+.about-manifesto-label,
+.identity-proof span,
+.field-console > div > span,
+.failure-grid .failure-label,
+.case-status-head,
+.carousel-count,
+.project-snapshot figcaption {
+  color: #8b9498;
+  font-weight: 500;
+}
