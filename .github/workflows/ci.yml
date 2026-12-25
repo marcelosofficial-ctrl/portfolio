@@ -29,3 +29,13 @@ jobs:
 
       - name: Build and verify portfolio
         run: npm run build:verify
+
+      # Temporary visual-QA aid for this review workflow; never deploys to Pages.
+      - name: Upload static preview for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: static-site-preview
+          path: dist/
+          if-no-files-found: error
+          retention-days: 2
+          compression-level: 6
