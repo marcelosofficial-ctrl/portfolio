@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action:** The live site is `main` `1c6b590b182e7f26a2fbbbb05e5509bce0badabd`. Deploy `51710966290` succeeded. Keep polishing only when a measured gap remains. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
+**Next action:** Publish the language-switch and proof-label contrast if it is not already on `main`. The previous live site is `1c6b590` with deploy `51710966290`. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Unit 8 result
 

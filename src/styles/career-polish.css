@@ -171,3 +171,11 @@ html[lang="en"] .about-signature::after {
 .contact-panel span {
   color: #8b9498;
 }
+
+/* Small proof labels were quieter than the text-contrast minimum.
+   Decorative indexes stay ghosted. */
+.case-status-row span,
+.integrity,
+.about-portrait figcaption {
+  color: #8b9498;
+}
