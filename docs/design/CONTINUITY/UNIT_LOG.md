@@ -45,5 +45,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 39 | Sheet shadow and clearer focus on mobile menu | LIVE — main 2c6ad29 | UNIT_39_MOBILE_MENU_SHEET_2026-12-25.md |
 | 40 | Press and focus states for desktop header links | LIVE — main c378246 | UNIT_40_HEADER_PRESS_FOCUS_2026-12-25.md |
 | 41 | Press and clearer active state for language toggle | LIVE — main 28f7cc7 | UNIT_41_LANGUAGE_TOGGLE_PRESS_2026-12-25.md |
+| 42 | Press and focus for footer, resume toolbar, and carousel dots | LIVE — main 6949b5a | UNIT_42_FOOTER_RESUME_CAROUSEL_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
