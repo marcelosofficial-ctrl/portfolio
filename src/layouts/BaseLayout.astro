@@ -14,6 +14,7 @@ import '../styles/mobile-experience.css';
 import '../styles/mobile-qa.css';
 import '../styles/apple-motion.css';
 import '../styles/career-polish.css';
+import '../styles/apple-stunning.css';
 
 interface Props {
   title?: string;
@@ -387,563 +388,83 @@ const websiteSchema = {
         main:has(.identity-hero) .identity-kicker,
         main:has(.identity-hero) .identity-name,
         main:has(.identity-hero) .identity-statement,
-        main:has(.identity-hero) .hero-actions,
-        main:has(.identity-hero) .identity-foot {
+        main:has(.identity-hero) .identity-actions {
           position:relative;
           z-index:2;
         }
-        main:has(.identity-hero) .identity-name {
-          text-shadow:0 20px 64px rgba(0,0,0,.30);
-        }
-.site-header nav { margin-left:0; }
-        .language-toggle {
-          --language-toggle-pad:3px;
-          width:78px;
-          height:36px;
-          margin-left:auto;
-          margin-right:8px;
-          border-color:rgba(255,255,255,.095);
-          box-shadow:inset 0 1px 0 rgba(255,255,255,.02),0 7px 18px rgba(0,0,0,.14);
-        }
-        .language-toggle > span {
-          font-size:.50rem;
-          letter-spacing:.035em;
-        }
-        .language-toggle > i::after { right:5px; }
-
-        /* No-JS resilience: if the enhancement script never marks the document ready,
-           show the navigation directly instead of leaving a dead hamburger. */
-        html:not(.mobile-nav-ready) .mobile-nav-toggle,
-        html:not(.mobile-nav-ready) .mobile-nav-backdrop { display:none !important; }
-        html:not(.mobile-nav-ready) .site-header {
-          flex-wrap:wrap;
-          height:auto;
-          padding-bottom:8px;
-        }
-        html:not(.mobile-nav-ready) .site-header nav {
-          position:static !important;
-          width:100%;
-          margin-top:4px;
-          display:grid !important;
-          grid-template-columns:repeat(2,minmax(0,1fr));
-          max-height:none !important;
-          padding:6px 0 !important;
-          border:0 !important;
-          background:transparent !important;
-          box-shadow:none !important;
-          transform:none !important;
-          opacity:1 !important;
-          visibility:visible !important;
-          pointer-events:auto !important;
-          overflow:visible !important;
-        }
-        html:not(.mobile-nav-ready) .site-header nav a {
-          min-height:44px !important;
-          padding:0 8px !important;
-          opacity:1 !important;
-          transform:none !important;
-          animation:none !important;
-        }
-        html:not(.mobile-nav-ready) .mobile-nav-meta { display:none !important; }
-      }
-
-      @media (max-width: 700px) {
-        .project-title-row { gap: 14px; }
-        .project-brand-icon { width: 40px; height: 40px; margin-top: 15px; border-radius: 11px; }
-        .case-brand-icon { width: 68px; height: 68px; border-radius: 17px; }
-      }
-
-      @media (max-width:355px) {
-        .brand { font-size:.70rem !important; letter-spacing:.075em !important; }
-        .brand > img { width:25px !important; height:25px !important; }
-        .language-toggle { width:70px; margin-right:6px; }
-        .mobile-nav-toggle { min-width:62px !important; padding-inline:8px !important; }
-      }
-
-      /* Final real-phone pass: safe areas, stable page chrome, tactile one-shot motion. */
-      @media (max-width: 820px) {
-        .wrap {
-          width: auto !important;
-          max-width: var(--max);
-          margin-left: max(var(--mobile-gutter, 18px), env(safe-area-inset-left, 0px)) !important;
-          margin-right: max(var(--mobile-gutter, 18px), env(safe-area-inset-right, 0px)) !important;
-        }
-        .site-header nav {
-          left: max(var(--mobile-gutter, 18px), env(safe-area-inset-left, 0px)) !important;
-          right: max(var(--mobile-gutter, 18px), env(safe-area-inset-right, 0px)) !important;
-        }
-        .identity-name,
-        .section-head h2,
-        .project-tier-head h3,
-        .project h3,
-        .case-title-block h1,
-        .case-hero h1,
-        .about-hero h1,
-        .contact-hero h1,
-        .resume-head h1,
-        .resume-title,
-        .field-note blockquote {
-          text-wrap: balance;
-        }
-        .identity-role,
-        .hero-copy,
-        .section-intro,
-        .project p,
-        .status-note,
-        .case-copy,
-        .case-section p,
-        .case-section li,
-        .about-hero-copy p,
-        .resume-section p,
-        .resume-section li,
-        .contact-hero p,
-        .home-about-strip p {
-          text-wrap: pretty;
-        }
-        .project-rename-note {
-          display: block;
-          margin-top: .32rem;
-          color: #7f898c;
-          font-size: .46em;
-          line-height: 1.25;
-          font-weight: 520;
-          letter-spacing: -.01em;
-        }
-        .button,
-        .mobile-nav-toggle,
-        .language-toggle,
-        .site-header nav a,
-        .project,
-        .text-link,
-        .resume-variant,
-        .current-focus-grid a {
-          -webkit-tap-highlight-color: transparent;
-        }
-      }
-
-      /* iPhone-class 375–390px screens keep the proof block compact as a 2×2 grid. */
-      @media (min-width: 360px) and (max-width: 390px) {
-        .identity-proof {
-          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        }
-        .identity-proof > div,
-        .identity-proof > div + div,
-        .identity-proof > div:nth-child(3),
-        .identity-proof > div:nth-child(4) {
-          min-height: 84px !important;
-          border-right: 1px solid rgba(255,255,255,.06) !important;
-          border-bottom: 1px solid rgba(255,255,255,.06) !important;
-        }
-        .identity-proof > div:nth-child(2),
-        .identity-proof > div:nth-child(4) { border-right: 0 !important; }
-        .identity-proof > div:nth-child(3),
-        .identity-proof > div:nth-child(4) { border-bottom: 0 !important; }
-      }
-
-      @media (max-width: 820px) and (prefers-reduced-motion: no-preference) {
-        .site-shell { view-transition-name: site-chrome; }
-        #main-content { view-transition-name: page-content; }
-        ::view-transition-group(root) { animation: none !important; }
-        ::view-transition-group(site-chrome) { animation: none !important; }
-        ::view-transition-old(page-content) {
-          animation: mobile-content-out .14s cubic-bezier(.4,0,1,1) both !important;
-        }
-        ::view-transition-new(page-content) {
-          animation: mobile-content-in .24s cubic-bezier(.22,.75,.24,1) both !important;
-        }
-        .project.reveal-in .meter i {
-          transform-origin: left center;
-          animation: mobile-meter-fill .62s cubic-bezier(.22,.75,.24,1) both;
-        }
-        .project.reveal-in .decision-item,
-        .project.reveal-in .active-build-visual > div {
-          animation:mobile-readout-in .36s cubic-bezier(.22,.75,.24,1) both;
-        }
-        .project.reveal-in .decision-item:nth-child(3),
-        .project.reveal-in .active-build-visual > div:nth-child(2) { animation-delay:45ms; }
-        .project.reveal-in .decision-item:nth-child(4),
-        .project.reveal-in .active-build-visual > div:nth-child(3) { animation-delay:85ms; }
-        .project.reveal-in .active-build-visual > div:nth-child(4) { animation-delay:125ms; }
-      }
-
-      @keyframes mobile-content-out {
-        to { opacity:0; transform:translate3d(0,-4px,0); }
-      }
-      @keyframes mobile-content-in {
-        from { opacity:0; transform:translate3d(0,7px,0); }
-        to { opacity:1; transform:translate3d(0,0,0); }
-      }
-      @keyframes mobile-meter-fill {
-        from { transform:scaleX(.14); opacity:.48; }
-        to { transform:scaleX(1); opacity:1; }
-      }
-      @keyframes mobile-readout-in {
-        from { opacity:.40; transform:translate3d(0,5px,0); }
-        to { opacity:1; transform:translate3d(0,0,0); }
-      }
-
-      @media (max-width: 820px) and (hover: none) and (pointer: coarse) {
-        .button:active,
-        .mobile-nav-toggle:active {
-          border-color:rgba(214,255,87,.26) !important;
-          box-shadow:inset 0 0 0 1px rgba(214,255,87,.035),0 0 22px rgba(214,255,87,.055) !important;
-        }
-        .project:active {
-          border-color:rgba(214,255,87,.24) !important;
-          box-shadow:inset 0 -1px 0 rgba(214,255,87,.18),0 18px 42px rgba(0,0,0,.18) !important;
-        }
-        .text-link:active { color:var(--accent) !important; }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .site-shell,
-        #main-content { view-transition-name:none !important; }
-        .language-toggle,
-        .language-toggle > span,
-        .language-toggle > i,
-        .project .meter i,
-        .project .decision-item,
-        .project .active-build-visual > div,
-        main:has(.identity-hero) .identity-main::before {
-          animation:none !important;
-          transition:none !important;
-          transform:none !important;
-        }
-        html[lang="ja"] .language-toggle > i { transform:translateX(100%) !important; }
       }
     </style>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">{isJapanese ? '本文へ移動' : 'Skip to content'}</a>
-    <div class="site-shell">
-      <header class="site-header wrap">
-        <a class="brand" href={withBase(isJapanese ? '/ja/' : '/')} aria-label={isJapanese ? 'Marcelo Ellwanger 日本語ホーム' : 'Marcelo Ellwanger home'}><img src={`${basePrefix}/brand/marcelo-lab.webp`} alt="" width="30" height="30" />MARCELO<span>/</span>LAB</a>
-        <div class="header-meta mono" aria-hidden="true">ENGINEERING · SYSTEMS · AI</div>
-        <nav id="primary-navigation" aria-label={isJapanese ? 'メインナビゲーション' : 'Primary navigation'}>
-          <a href={withBase(navHrefs.work)} aria-current={workCurrent ? 'page' : undefined}>{labels.work}</a>
-          <a href={withBase(navHrefs.about)} aria-current={aboutCurrent ? 'page' : undefined}>{labels.about}</a>
-          <a href={withBase(navHrefs.resume)} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
-          <a href={withBase(navHrefs.contact)} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
-          <a href="https://github.com/marcelosofficial-ctrl" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/marcelo-ellwanger-10657a435/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <div class="mobile-nav-meta" aria-hidden="true"><span>JAPAN / 2026</span><span>REMOTE / GLOBAL</span></div>
-        </nav>
-        <a class="language-toggle" href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} aria-label={languageAria}>
-          <span class={!isJapanese ? 'is-active' : ''} lang="en">ENG</span>
-          <span class={isJapanese ? 'is-active' : ''} lang="ja">日本語</span>
-          <i aria-hidden="true"></i>
-        </a>
-        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label={labels.openMenu}>
-          <span class="mobile-nav-label">{labels.menu}</span>
-          <span class="mobile-nav-icon" aria-hidden="true"></span>
-        </button>
-      </header>
-      <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href={isJapanese ? '/ja/' : '/'} aria-label="MARCELO/LAB">
+        <img src={`${basePrefix}/brand/favicon.png`} alt="" width="30" height="30" />
+        MARCELO/LAB
+      </a>
+      <nav aria-label={isJapanese ? 'メインナビゲーション' : 'Main navigation'}>
+        <a href={navHrefs.work} aria-current={workCurrent ? 'page' : undefined}>{labels.work}</a>
+        <a href={navHrefs.about} aria-current={aboutCurrent ? 'page' : undefined}>{labels.about}</a>
+        <a href={navHrefs.resume} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
+        <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
+        {hasLocalizedPair && (
+          <a class="language-toggle" href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget} aria-label={languageAria}>
+            <span class={!isJapanese ? 'is-active' : undefined}>ENG</span>
+            <span class={isJapanese ? 'is-active' : undefined}>日本語</span>
+            <i aria-hidden="true"></i>
+          </a>
+        )}
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label={labels.openMenu}>
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">{labels.menu}</span>
+      </button>
+    </header>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label={isJapanese ? 'モバイルナビゲーション' : 'Mobile navigation'}>
+        <a href={navHrefs.work} aria-current={workCurrent ? 'page' : undefined}>{labels.work}</a>
+        <a href={navHrefs.about} aria-current={aboutCurrent ? 'page' : undefined}>{labels.about}</a>
+        <a href={navHrefs.resume} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
+        <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
+        {hasLocalizedPair && <a href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget}>{languageAria}</a>}
+      </nav>
     </div>
-    <div class="mobile-nav-backdrop" aria-hidden="true"></div>
-    <main id="main-content"><slot /></main>
-    {isCaseStudy && (
-      <aside class="case-hiring wrap" aria-label={isJapanese ? '採用資料' : 'Hiring materials'}>
-        <p>
-          {isJapanese
-            ? '採用をご検討の方は、この実績の短い版をこちらから。'
-            : 'Hiring for software, QA, or technical systems? The short version of this work is here.'}
-          <a href={isJapanese ? '/ja/resume/software/' : '/resume/software/'}>{isJapanese ? 'ソフトウェア / QA ↗' : 'Software / QA résumé ↗'}</a>
-        </p>
-      </aside>
-    )}
-    <footer class="footer wrap">
-      <div>
-        <strong>Marcelo Ellwanger</strong>
-        <p>{labels.footer}</p>
-      </div>
-      <div class="footer-links mono">
-        <a href={withBase(navHrefs.work)}>{isJapanese ? 'プロジェクト' : 'WORK'}</a>
-        <a href={withBase(navHrefs.about)}>{isJapanese ? 'プロフィール' : 'ABOUT'}</a>
-        <a href={withBase(navHrefs.resume)}>{isJapanese ? '職務プロフィール' : 'RÉSUMÉ'}</a>
-        <a href={withBase(navHrefs.contact)}>{isJapanese ? 'お問い合わせ' : 'CONTACT'}</a>
-        <a href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget}>{isJapanese ? 'ENGLISH' : '日本語'}</a>
-        <a href="https://github.com/marcelosofficial-ctrl" target="_blank" rel="noreferrer">GITHUB ↗</a>
-        <a href="https://www.linkedin.com/in/marcelo-ellwanger-10657a435/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
-      </div>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>{labels.footer}</p>
+      <p class="footer-meta">
+        <a href="https://github.com/marcelosofficial-ctrl" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/marcelo-ellwanger-10657a435/" rel="me">LinkedIn</a>
+      </p>
     </footer>
-
-    <script is:inline define:vars={{ basePrefix, labels }}>
-      if (basePrefix) {
-        for (const link of document.querySelectorAll('a[href^="/"]')) {
-          const href = link.getAttribute('href');
-          if (!href || href.startsWith('//') || href === basePrefix || href.startsWith(`${basePrefix}/`) || href.startsWith(`${basePrefix}#`)) continue;
-          link.setAttribute('href', `${basePrefix}${href}`);
-        }
-      }
-
-      document.querySelectorAll('[data-language-choice]').forEach((link) => {
-        link.addEventListener('click', () => {
-          try { localStorage.setItem('marcelo-language', link.dataset.languageChoice || 'en'); } catch (_) {}
-        });
-      });
-
-      const navToggle = document.querySelector('.mobile-nav-toggle');
-      const languageToggle = document.querySelector('.language-toggle');
-      const primaryNav = document.getElementById('primary-navigation');
-      const navBackdrop = document.querySelector('.mobile-nav-backdrop');
-      const mobileNavQuery = window.matchMedia('(max-width: 820px)');
-      let navReturnFocus = null;
-
-      const setMobileNav = (open, restoreFocus = true) => {
-        const shouldOpen = Boolean(open && mobileNavQuery.matches);
-        document.documentElement.classList.toggle('mobile-nav-open', shouldOpen);
-        navToggle?.setAttribute('aria-expanded', String(shouldOpen));
-        navToggle?.setAttribute('aria-label', shouldOpen ? labels.closeMenu : labels.openMenu);
-
-        if (shouldOpen) {
-          navReturnFocus = document.activeElement;
-          window.requestAnimationFrame(() => primaryNav?.querySelector('a[href]')?.focus({ preventScroll:true }));
-        } else if (restoreFocus && navReturnFocus instanceof HTMLElement && document.contains(navReturnFocus)) {
-          navReturnFocus.focus({ preventScroll:true });
-          navReturnFocus = null;
-        }
+    <script is:inline>
+      const menuToggle = document.querySelector('.menu-toggle');
+      const mobileNav = document.querySelector('.mobile-nav');
+      const openLabel = menuToggle?.getAttribute('aria-label') || '';
+      const closeLabel = document.documentElement.lang === 'ja' ? 'ナビゲーションを閉じる' : 'Close navigation';
+      const setMenu = (open) => {
+        if (!menuToggle || !mobileNav) return;
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? closeLabel : openLabel);
+        mobileNav.hidden = !open;
+        document.body.classList.toggle('nav-open', open);
       };
-
-      navToggle?.addEventListener('click', () => {
-        setMobileNav(!document.documentElement.classList.contains('mobile-nav-open'), false);
+      menuToggle?.addEventListener('click', () => {
+        setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
       });
-      navBackdrop?.addEventListener('click', () => setMobileNav(false));
-      primaryNav?.querySelectorAll('a[href]').forEach((link) => {
-        link.addEventListener('click', () => setMobileNav(false, false));
+      mobileNav?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMenu(false));
       });
-      mobileNavQuery.addEventListener?.('change', (event) => {
-        if (!event.matches) setMobileNav(false, false);
-      });
-      window.addEventListener('pageshow', () => setMobileNav(false, false));
-
       document.addEventListener('keydown', (event) => {
-        if (!document.documentElement.classList.contains('mobile-nav-open')) return;
-
-        if (event.key === 'Escape') {
-          event.preventDefault();
-          setMobileNav(false);
-          return;
-        }
-
-        if (event.key !== 'Tab' || !primaryNav) return;
-        const focusable = [languageToggle, navToggle, ...primaryNav.querySelectorAll('a[href]')].filter((el) => el instanceof HTMLElement);
-        if (!focusable.length) return;
-        const first = focusable[0];
-        const last = focusable[focusable.length - 1];
-        if (event.shiftKey && document.activeElement === first) {
-          event.preventDefault();
-          last.focus();
-        } else if (!event.shiftKey && document.activeElement === last) {
-          event.preventDefault();
-          first.focus();
-        }
+        if (event.key === 'Escape') setMenu(false);
       });
-
-      const projectMarks = [
-        ['reseller-ai', 'reseller.webp', 'Retro Game Vision & Resale System'],
-        ['vektordeck', 'vektordeck.webp', 'VektorDeck'],
-        ['crashscope', 'crashscope.webp', 'CrashScope'],
-        ['easyflix', 'reelshelf.webp', 'EasyFlix'],
-
-      ];
-
-      for (const [slug, file, label] of projectMarks) {
-        const src = `${basePrefix}/brand/${file}`;
-        const card = document.querySelector(`.project[href*="/projects/${slug}/"]`);
-        if (card && !card.querySelector('.project-brand-icon')) {
-          const heading = card.querySelector('h3');
-          if (heading && heading.parentElement) {
-            const titleRow = document.createElement('div');
-            titleRow.className = 'project-title-row';
-            heading.before(titleRow);
-
-            const mark = document.createElement('img');
-            mark.className = 'project-brand-icon';
-            mark.src = src;
-            mark.alt = '';
-            mark.width = 48;
-            mark.height = 48;
-            mark.loading = 'lazy';
-            mark.decoding = 'async';
-
-            titleRow.appendChild(heading);
-            titleRow.appendChild(mark);
-          }
-        }
-
-        if (window.location.pathname.includes(`/projects/${slug}`)) {
-          const titleBlock = document.querySelector('.case-title-block');
-          if (titleBlock && !titleBlock.querySelector('.case-brand-icon')) {
-            const mark = document.createElement('img');
-            mark.className = 'case-brand-icon';
-            mark.src = src;
-            mark.alt = `${label} icon`;
-            mark.width = 82;
-            mark.height = 82;
-            mark.loading = 'eager';
-            mark.decoding = 'async';
-            titleBlock.prepend(mark);
-          }
-        }
-      }
-
-      const carousel = document.querySelector('[data-carousel]');
-      if (carousel) {
-        const slides = Array.from(carousel.querySelectorAll('[data-slide]'));
-        const dots = Array.from(carousel.querySelectorAll('[data-carousel-dot]'));
-        const prev = carousel.querySelector('[data-carousel-prev]');
-        const next = carousel.querySelector('[data-carousel-next]');
-        const rotationToggle = carousel.querySelector('[data-carousel-toggle]');
-        const progressBar = carousel.querySelector('[data-carousel-progress]');
-        const liveRegion = carousel.querySelector('[data-carousel-live]');
-        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-        const intervalMs = 6500;
-        let index = Math.max(0, slides.findIndex((slide) => slide.classList.contains('is-active')));
-        let timer = 0;
-        let userPaused = false;
-        let paused = reduceMotion.matches;
-
-        const resetProgress = () => {
-          if (!progressBar) return;
-          progressBar.style.transition = 'none';
-          progressBar.style.width = '0%';
-          if (paused) return;
-          requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-              progressBar.style.transition = 'width ' + intervalMs + 'ms linear';
-              progressBar.style.width = '100%';
-            });
-          });
-        };
-
-        const stopAuto = () => {
-          if (timer) window.clearTimeout(timer);
-          timer = 0;
-          if (progressBar) {
-            progressBar.style.transition = 'none';
-            progressBar.style.width = '0%';
-          }
-        };
-
-        const updateRotationToggle = () => {
-          if (!rotationToggle) return;
-          rotationToggle.setAttribute('aria-label', userPaused ? 'Start automatic slide rotation' : 'Stop automatic slide rotation');
-          rotationToggle.textContent = userPaused ? 'PLAY' : 'PAUSE';
-        };
-
-        const scheduleAuto = (force = false) => {
-          if (paused || userPaused || document.hidden || slides.length < 2) return;
-          if (!force && (carousel.matches(':hover') || carousel.contains(document.activeElement))) return;
-          if (timer) window.clearTimeout(timer);
-          resetProgress();
-          timer = window.setTimeout(() => {
-            index = (index + 1) % slides.length;
-            render(index);
-            scheduleAuto();
-          }, intervalMs);
-        };
-
-        const render = (nextIndex, announce = false) => {
-          index = (nextIndex + slides.length) % slides.length;
-          slides.forEach((slide, i) => {
-            const active = i === index;
-            slide.classList.toggle('is-active', active);
-            slide.setAttribute('aria-hidden', String(!active));
-            slide.style.pointerEvents = active ? 'auto' : 'none';
-            slide.querySelectorAll('a,button').forEach((el) => el.tabIndex = active ? 0 : -1);
-          });
-          dots.forEach((dot, i) => {
-            const active = i === index;
-            dot.classList.toggle('is-active', active);
-            dot.setAttribute('aria-pressed', String(active));
-          });
-          resetProgress();
-          if (announce && liveRegion) {
-            const activeSlide = slides[index];
-            const title = activeSlide?.querySelector('h2,h3')?.textContent?.trim() || ('Slide ' + (index + 1));
-            liveRegion.textContent = 'Slide ' + (index + 1) + ' of ' + slides.length + ': ' + title;
-          }
-        };
-
-        const userGo = (nextIndex) => {
-          stopAuto();
-          render(nextIndex, true);
-          paused = reduceMotion.matches;
-          if (!userPaused && !carousel.matches(':hover') && !carousel.contains(document.activeElement)) scheduleAuto();
-        };
-
-        rotationToggle?.addEventListener('click', () => {
-          userPaused = !userPaused;
-          if (userPaused) stopAuto();
-          else if (!reduceMotion.matches) scheduleAuto(true);
-          updateRotationToggle();
+      document.querySelectorAll('[data-language-target]').forEach((link) => {
+        link.addEventListener('click', () => {
+          try { localStorage.setItem('marcelo-language', link.getAttribute('data-language-target') || ''); } catch (_) {}
         });
-
-        prev?.addEventListener('click', (event) => { event.preventDefault(); userGo(index - 1); });
-        next?.addEventListener('click', (event) => { event.preventDefault(); userGo(index + 1); });
-        dots.forEach((dot, i) => dot.addEventListener('click', () => userGo(i)));
-        carousel.addEventListener('mouseenter', stopAuto);
-        carousel.addEventListener('mouseleave', () => { if (!reduceMotion.matches) scheduleAuto(); });
-        carousel.addEventListener('focusin', stopAuto);
-        carousel.addEventListener('focusout', () => {
-          // WAI-ARIA APG: once keyboard focus has entered an auto-rotating carousel,
-          // rotation remains stopped until the user explicitly presses PLAY.
-          stopAuto();
-        });
-        carousel.addEventListener('keydown', (event) => {
-          if (event.key === 'ArrowLeft') { event.preventDefault(); userGo(index - 1); }
-          if (event.key === 'ArrowRight') { event.preventDefault(); userGo(index + 1); }
-        });
-        document.addEventListener('visibilitychange', () => {
-          if (document.hidden) stopAuto();
-          else if (!carousel.contains(document.activeElement) && !carousel.matches(':hover')) scheduleAuto();
-        });
-        reduceMotion.addEventListener?.('change', (event) => {
-          paused = event.matches;
-          if (paused) stopAuto();
-          else if (!userPaused && !carousel.matches(':hover') && !carousel.contains(document.activeElement)) scheduleAuto();
-          updateRotationToggle();
-        });
-
-        updateRotationToggle();
-        render(index);
-        if (!paused) scheduleAuto();
-      }
-
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!prefersReducedMotion) {
-        const targets = document.querySelectorAll('.section-head, .project, .principle-grid article, .case-section-heading, .arch-node, .model-grid article, .failure-grid article, .skill-matrix div, .field-console, .boundary-table, .field-note, .about-story-grid article, .achievement-grid article, .current-focus-grid a, .home-about-strip, .about-manifesto');
-        targets.forEach((el) => el.classList.add('reveal-ready'));
-
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('reveal-in');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold:mobileNavQuery.matches ? 0.08 : 0.12, rootMargin:mobileNavQuery.matches ? '0px 0px -4% 0px' : '0px 0px -7% 0px' });
-
-        targets.forEach((el) => observer.observe(el));
-
-        const progress = document.getElementById('scroll-progress-bar');
-        let progressFrame = 0;
-        const updateProgress = () => {
-          progressFrame = 0;
-          if (!progress) return;
-          const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-          const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
-          progress.style.transform = `scaleX(${ratio})`;
-        };
-        const queueProgress = () => {
-          if (progressFrame) return;
-          progressFrame = window.requestAnimationFrame(updateProgress);
-        };
-        updateProgress();
-        window.addEventListener('scroll', queueProgress, { passive:true });
-        window.addEventListener('resize', queueProgress, { passive:true });
-      }
+      });
     </script>
   </body>
 </html>
