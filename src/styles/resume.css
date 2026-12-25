@@ -25,7 +25,7 @@
 .resume-section article+article { border-top:1px solid var(--line-soft); }
 .resume-section article>div { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:10px 24px; }
 .resume-section article strong { font-size:1rem; }
-.resume-section article span { color:#7e878b; font-size:.76rem; }
+.resume-section article span { color:#9aa3a0; font-size:.76rem; }
 .resume-section ul { margin:8px 0 0; padding-left:18px; color:#aab1b4; line-height:1.6; font-size:.9rem; }
 .resume-last { border-bottom:0; }
 .resume-availability { margin-top:30px; padding:18px; border:1px solid rgba(214,255,87,.2); color:#b9c0bc; text-align:center; font-size:.68rem; letter-spacing:.06em; }
@@ -517,4 +517,27 @@
   .resume-variant,
   .resume-variant::after,
   .resume-section article { transition:none !important; transform:none !important; animation:none !important; }
+}
+
+
+/* Unit 9 PDF polish: keep project metadata on its own wrapping line so no
+   technology/status strings run beyond the printed page edge. */
+@media print {
+  html body main#main-content .resume-page .resume-section article > div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 1px !important;
+  }
+  html body main#main-content .resume-page .resume-section article > div > span {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
+    text-align: left !important;
+  }
 }

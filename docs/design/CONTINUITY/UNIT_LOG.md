@@ -1,0 +1,23 @@
+# Unit log — career-brand project
+
+One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each unit boundary.
+
+| Unit | Scope | Status | Durable output |
+|---:|---|---|---|
+| 1 | Repository discovery, source preservation, design branch and brief | COMPLETE | CAREER_BRAND_DESIGN_BRIEF_2026-12-24.md |
+| 2 | Current project proof and cross-surface inventory | COMPLETE | PROJECT_PROOF_INVENTORY_2026-12-24.md |
+| 3 | Existing website source/UX audit | COMPLETE (source-based only) | UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md |
+| 4 | Cross-platform visual and messaging specification | COMPLETE | CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md |
+| 5 | Pin/use Emil and Taste; backup verification; cross-AI continuity | COMPLETE | CONTINUITY/, reference-skills/, .agents/skills/, root instructions |
+| 6 | GitHub profile README/banner refresh on separate branch | COMPLETE | Unit 6 report, profile PR #2; integrity workflow passed; not merged |
+| 7 | LinkedIn headline/About/Featured/Skills, Experience fact-check and cover | COMPLETE | LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md; UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md; cover SVG + PNG |
+| 8 | Highest-value website refinements on isolated design branch | COMPLETE — source + CI passed; rendered browser QA pending | 10 page/style files plus verifier alignment; Unit 8 report; draft PR #39 |
+| 9 | Rendered browser QA, résumé PDF and content review | QA COMPLETE; PDF now replaced in Unit 10 | CI run 51704065887 passed; viewport/interaction checks passed; see Unit 9 report |
+| 10 | Dedicated visual polish pass on the existing MARCELO/LAB website | COMPLETE — design branch only, not merged | career-polish.css; EN/JA proof order and status chips; synced 2-page résumé PDF; report UNIT_10_VISUAL_POLISH_2026-12-25.md |
+| 11 | Build + rendered-browser QA after visual polish | CHECKS DONE WITH UNIT 10 | Overflow, carousel, mobile Escape, reduced-motion and verifier passed on the polished build. Physical device, screen reader and native 200% zoom were not run |
+| 12 | Before/after review and owner approval for production | REVIEW SAVED — waiting for the owner | UNIT_12_OWNER_REVIEW_2026-12-25.md. CI 51707838604 passed on the docs head. Do not merge or deploy without an explicit yes |
+| 13 | Make the default résumé path match the job target | COMPLETE on the design branch — not merged | Menu Résumé opens Software/QA in English and Japanese. Balanced-profile order is CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. CI run 51708228039 passed on d6b917e |
+| 14 | Case-study hiring line and saved LinkedIn cover | COMPLETE on the design branch — not merged | English and Japanese case studies link to the Software/QA résumé. LinkedIn PNG is in the repo. CI run 51708675426 passed on 6dfb247. No LinkedIn account edit |
+| 15 | Same job line on About, Contact, and the support résumé | COMPLETE on the design branch — not merged | About focus line matches the Software/QA target in English and Japanese. Contact’s second button opens that résumé. Support pages say they are the support version. Redirect pages do not show the case-study hiring line. CI run 51709429924 passed on 443e25d |
+
+Unit 15 aligned the About card, the Contact button, and the support résumé with the same job target. Do not merge or deploy until the owner names that surface. Do not invent LinkedIn dates or titles.
