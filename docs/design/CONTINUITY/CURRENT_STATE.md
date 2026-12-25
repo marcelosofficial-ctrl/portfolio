@@ -1,20 +1,20 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Apple-stunning layer and Unit 30 are LIVE on main. Selective Liquid Glass, tactile buttons, compositor-only entrance motion, and the scroll progress line are on the public site. Reduced-transparency fallback added in `2ffc3ed`. Preservation snapshot remains preservation/production-2026-12-24 at 6c42fcf. LinkedIn materials are prepared but the account was not edited. Do not invent employment dates or titles. Do not touch the electrician repository.
+**Current status:** Apple-stunning layer and Unit 30 are LIVE on main. Selective Liquid Glass, tactile buttons, compositor-only entrance motion, and the scroll progress line are on the public site. Reduced-transparency fallback is in place. Skip-to-content link added in `533a8ec`. Preservation snapshot remains preservation/production-2026-12-24 at 6c42fcf. LinkedIn materials are prepared but the account was not edited. Do not invent employment dates or titles. Do not touch the electrician repository.
 
 ## Repositories and branches
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | 2ffc3ed5c4da2ea4a28afc7ead9f75bca0a27619 — reduced-transparency fallback |
+| Live website | marcelosofficial-ctrl/portfolio | main | 533a8ec5146183625f8008a2cf3d1301d75ceeb6 — skip link |
 | Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 |
 | Website work | marcelosofficial-ctrl/portfolio | design/career-brand-refresh-2026-12-24 | merged to main as 10c255f |
 | GitHub profile production | marcelosofficial-ctrl/marcelosofficial-ctrl | main | 0dcc4c8a91c141cc79503d7e95937dd424c6b0dc — merged PR #2 |
 
 ## Completed units (latest)
 
-Units 1–30 are complete and the visual polish is live. Unit 31 adds the prefers-reduced-transparency solid fallback for glass surfaces.
+Units 1–31 are complete and the visual polish is live. Unit 32 adds a skip-to-content link that appears only on keyboard focus.
 
 See UNIT_LOG.md for the full sequence.
 

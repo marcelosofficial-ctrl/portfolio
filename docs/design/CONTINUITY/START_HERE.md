@@ -6,7 +6,7 @@ The GitHub repository is the persistent source of truth. Do not depend on an old
 
 Repository: https://github.com/marcelosofficial-ctrl/portfolio
 
-- Production: `main` at `2ffc3ed5c4da2ea4a28afc7ead9f75bca0a27619` (Apple-stunning live + reduced-transparency fallback)
+- Production: `main` at `533a8ec5146183625f8008a2cf3d1301d75ceeb6` (Apple-stunning live + reduced-transparency + skip link)
 - Frozen source snapshot: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`
 - Design notes branch: `design/career-brand-refresh-2026-12-24` (merged to main as 10c255f; deploy 51852505764 succeeded)
 
@@ -17,7 +17,7 @@ Production `main` at `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
 
 Website polish is LIVE. Contrast fixes, slashed zeros, hanging English quotes, restored focus rings, status chips, hiring lines and synced 2-page résumé PDF are all deployed.
 
-Apple-stunning layer (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking, 60fps compositor motion, scroll progress line) is live on main. Reduced-transparency fallback added in 2ffc3ed so glass surfaces go solid when the user requests it.
+Apple-stunning layer (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking, 60fps compositor motion, scroll progress line) is live on main. Reduced-transparency fallback is in place. Skip-to-content link added in 533a8ec (hidden until keyboard focus).
 
 LinkedIn was never edited by this project. Materials are ready in the LinkedIn kit for the owner to apply.
 
@@ -40,4 +40,4 @@ Owner applies the LinkedIn kit (`docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-2
 ## 6. Durable memory
 
 - Design brief, cross-platform spec, proof inventory, unit reports and continuity docs under `docs/design/`.
-- Latest visual polish is on live main (apple-stunning.css, Units 26–31).
+- Latest visual polish is on live main (apple-stunning.css, Units 26–32).
