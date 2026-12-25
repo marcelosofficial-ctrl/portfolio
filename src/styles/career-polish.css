@@ -158,3 +158,16 @@ html[lang="en"] .field-note blockquote::after,
 html[lang="en"] .about-signature::after {
   content: "”";
 }
+
+/* Desktop GitHub and LinkedIn links were quieter than the text-contrast minimum.
+   Keep them secondary, but readable. The phone menu already uses a lighter color. */
+@media (min-width: 821px) {
+  .site-header nav a[href^="https://github.com"],
+  .site-header nav a[href^="https://www.linkedin.com"] {
+    color: #7d868a;
+    font-weight: 500;
+  }
+}
+.contact-panel span {
+  color: #8b9498;
+}
