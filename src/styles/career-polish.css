@@ -194,3 +194,10 @@ html[lang="en"] .about-signature::after {
   color: #8b9498;
   font-weight: 500;
 }
+
+/* Card proof keys and decision lines were just under the contrast minimum. */
+.active-build-visual span,
+.decision-item small {
+  color: #8b9498;
+  font-weight: 500;
+}
