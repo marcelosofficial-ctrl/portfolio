@@ -44,15 +44,15 @@ Exactly one bounded unit per assistant exchange; absolute limit 15. Save evidenc
 
 ## 4. Current progress and next action
 
-Units 1–8 are complete as scoped; Unit 8 source changes are saved and Unit 9 QA is next.
+Units 1–8 are complete as scoped; Unit 8 source changes are saved and its GitHub CI build/artifact verification passed (run 51699244133).
 
 - Unit 6 GitHub profile proposal is in draft PR #2. It is not merged or published; keep it awaiting owner review.
 - Unit 7 LinkedIn copy, skills, Featured order, Experience fact-check and cover asset are prepared for owner review in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. The report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG source is `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`; an upload-ready 1584 × 396 PNG was produced in the originating chat. No LinkedIn account was accessed or edited.
 - Exact Experience dates/titles/employers and some credential/language facts remain for owner confirmation.
 
-Unit 8 report: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`. Source commit: `290db991c3c96a0f59017fa2d29a76c9eafe2906` (10 source/style paths). The detailed recruiter-facing project cards, About achievements and English/Japanese Software/QA HTML résumés now use CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel retains its existing editorial sequence and controls. Selected metadata labels have stronger contrast; the canonical role line is visible on both homepages and both Software/QA résumé pages. No production files changed.
+Unit 8 report: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`. Page/style source commit: `290db991c3c96a0f59017fa2d29a76c9eafe2906`; verifier correction/final implementation head: `a33ec88204fcdd52f4012f5c86983a9055b4bede`. The initial page/style change touched 10 files and the follow-up aligned two stale verifier expectations in `scripts/verify-dist.mjs`. The detailed recruiter-facing project cards, About achievements and English/Japanese Software/QA HTML résumés now use CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The homepage carousel retains its existing editorial sequence and controls. Selected metadata labels have stronger contrast; the canonical role line is visible on both homepages and both Software/QA résumé pages. No production files changed.
 
-Next: **Unit 9 — build and responsive/browser QA** on the design branch. Run `npm run build:verify` through safe PR CI or a trusted checkout; check routes/assets and inspect `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` because Unit 8 changed the HTML résumé only. Then follow the Taste/Emil viewport, keyboard/focus, reduced-motion, touch, zoom and overflow checklist. Do not merge or deploy.
+Next: **Unit 9 — rendered responsive/browser QA and résumé PDF/content review** on the design branch. Build/verification already passed in GitHub Actions run 51699244133. Check routes/assets and compare the HTML résumé with `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` (the PDF was not changed in Unit 8). Then follow the Taste/Emil viewport, keyboard/focus, reduced-motion, touch, zoom and overflow checklist. Draft website PR #39 remains open, mergeable and unmerged. Do not merge or deploy.
 
 ## 5. Safety
 

@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-24  
-**Current status:** Units 1–8 are COMPLETE as scoped proposals/refinements. Unit 8 source changes are committed on the isolated website design branch at `290db991c3c96a0f59017fa2d29a76c9eafe2906`; no production merge or deployment. Unit 6 GitHub profile proposal remains in draft PR #2 (unmerged). Unit 7 LinkedIn materials remain ready for owner review; LinkedIn itself was not accessed or changed. Next: Unit 9 — build, artifact, content and responsive-browser QA.
+**Current status:** Units 1–8 are COMPLETE as scoped. Unit 8 source/design commit `290db991c3c96a0f59017fa2d29a76c9eafe2906`; verifier correction/final head `a33ec88204fcdd52f4012f5c86983a9055b4bede`. Draft website PR #39 is open, mergeable and unmerged. GitHub CI run `51699244133` passed build, 281 verifier assertions, 694 local references and artifact verification. Rendered browser QA and résumé PDF comparison remain for Unit 9. Unit 6 GitHub profile proposal remains in draft PR #2 (unmerged); Unit 7 LinkedIn materials are ready for owner review and LinkedIn remains untouched. Next: Unit 9 — responsive browser QA and PDF/content review.
 
 ## Repositories and branches
 
@@ -32,7 +32,7 @@ Unit 7 kit: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. Unit report: 
 
 **Unit 8 — focused website refinements** on the current live HEAD of `design/career-brand-refresh-2026-12-24`. Re-fetch the branch, read the Unit 3 audit, proof inventory, cross-platform spec, Taste+Emil checklist and current website source. Identify the smallest high-value fixes, preserve existing Astro design and working interactions, and save a separate review-ready checkpoint. No rebuild, production merge, Pages deployment or profile PR merge without owner approval.
 
-## Unit 8 — website refinements (source changes saved; QA pending)
+## Unit 8 — website refinements (source changes and CI complete; visual QA pending)
 
 - Report: `docs/design/UNIT_8_WEBSITE_REFINEMENTS_2026-12-24.md`
 - Design branch commit: `290db991c3c96a0f59017fa2d29a76c9eafe2906`
@@ -42,7 +42,8 @@ Unit 7 kit: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. Unit report: 
 - Canonical role line is present on both homepages and both Software/QA résumé pages. English About target-role copy was aligned; Japanese About already expressed the same target categories in Japanese.
 - Selected information-bearing metadata colors were raised to `#9aa3a0` (and status metadata to `#a0aaa6`) in existing CSS owners. This is a targeted source change, not a full contrast audit.
 - Source-level checks and GitHub compare passed. The branch is one commit ahead of its previous checkpoint and zero commits behind.
-- Not yet run: Astro build, artifact checks, link/case-study route checks, rendered viewport screenshots, 200% zoom, interaction/keyboard/focus checks, reduced-motion checks, or browser QA. Do not describe Unit 8 as visually/browser-tested.
+- GitHub CI run `51699244133` passed `npm run build:verify`: 281 verifier assertions, 694 local href/src references, portfolio verification and artifact verification all passed.
+- Not yet run: rendered viewport screenshots, 200% zoom, interaction/keyboard/focus checks, reduced-motion checks, touch/real carousel interaction, or real browser overflow review. Do not describe Unit 8 as visually/browser-tested.
 - The static downloadable PDF at `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` was not changed. Unit 9 must compare it with the updated HTML résumé and decide whether an update is justified before the final review.
 - A draft website PR/CI run is the next safe mechanism for build verification; do not merge or deploy.
 

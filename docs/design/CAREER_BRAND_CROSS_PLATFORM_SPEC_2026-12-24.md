@@ -1,7 +1,7 @@
 # Career Brand — Cross-Platform Design & Messaging Specification
 **Date:** 2026-12-24  
 **Unit:** 4 — cross-platform specification  
-**Status:** Unit 4 blueprint COMPLETE; Unit 6 GitHub profile proposal saved in draft PR #2; Unit 7 LinkedIn package prepared; Unit 8 website source refinement commit saved (QA pending); all production/account surfaces unchanged  
+**Status:** Unit 4 blueprint COMPLETE; Unit 6 GitHub profile proposal saved in draft PR #2; Unit 7 LinkedIn package prepared; Unit 8 website source refinement and automated CI passed (rendered browser QA pending); all production/account surfaces unchanged  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`  
 **Source checks:** portfolio production main `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`; portfolio design branch at Unit 3 checkpoint `88146ea7b93858ea7a9f946ea2da8ff9d6be5792`; GitHub profile repo main `c9ecfddc6065f47c07f4eb0284861491f92bcbb9`.
@@ -234,3 +234,8 @@ Before publishing any coordinated changes, check:
 The existing Astro site was refined in place, not rebuilt. The detailed project-card hierarchy, About achievement order and English/Japanese Software/QA HTML résumé order now follow CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. The carousel intentionally keeps its previous editorial sequence and must be checked in browser QA. The primary role line and selected small-text metadata colors were aligned without changing the brand palette or adding a new interaction/dependency.
 
 Source commit on the isolated design branch: `290db991c3c96a0f59017fa2d29a76c9eafe2906` (10 source/style files). Source assertions and GitHub diff checks passed. Build verification, rendered screenshots, responsive widths, keyboard/focus, touch, reduced motion and zoom remain outstanding. The linked/downloadable Software/QA résumé PDF was not changed and must be inspected in Unit 9. Production remains untouched; explicit owner approval is still required before merge/deploy.
+
+
+### Unit 8 CI result
+
+The initial draft PR check surfaced two outdated test expectations for the old résumé role heading. The verifier was aligned to the canonical English and Japanese role strings. Follow-up GitHub Actions run `51699244133` passed `npm run build:verify`, recorded 281 passing assertions, resolved 694 local references, and passed both portfolio and artifact verification. Draft PR #39 remains open, mergeable and unmerged. The downloadable résumé PDF was not changed or inspected; responsive screenshots, 200% zoom, keyboard/focus, reduced-motion, touch and actual browser overflow checks remain outstanding.
