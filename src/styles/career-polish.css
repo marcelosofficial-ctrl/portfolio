@@ -1,0 +1,101 @@
+/* Unit 10 — recruiter polish on the existing MARCELO/LAB site.
+   One last stylesheet so this pass can be reverted without untangling older layers.
+   No new palette, no new sections, no motion library. */
+
+/* The hiring line should read as intent, not as faint metadata. */
+main:has(.identity-hero) .identity-target-roles {
+  max-width: 40rem;
+  margin: -4px 0 22px;
+  padding: 1px 0 1px 12px;
+  border-left: 2px solid var(--accent);
+  color: #e6ece4;
+  font-size: clamp(.74rem, .95vw, .88rem);
+  font-weight: 600;
+  letter-spacing: .035em;
+  line-height: 1.45;
+}
+
+/* Status is said in words AND in treatment. Same lime hue, different weight.
+   Released is the only solid chip. In-progress stays an outline. */
+main:has(.identity-hero) .project-state.is-released {
+  color: #14180c;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+main:has(.identity-hero) .project-state.is-mixed {
+  color: #edf6d4;
+  background: rgba(214, 255, 87, .08);
+  border-color: rgba(214, 255, 87, .55);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+main:has(.identity-hero) .project-state.is-progress {
+  color: #d5decc;
+  background: transparent;
+  border-color: rgba(214, 255, 87, .38);
+}
+main:has(.identity-hero) .project-state.is-field,
+main:has(.identity-hero) .project-state.is-source,
+main:has(.identity-hero) .project-state.is-shipped {
+  color: #dfe6d8;
+  background: rgba(214, 255, 87, .045);
+  border-color: rgba(214, 255, 87, .28);
+}
+
+/* Let the real product show. The caption fade eases in instead of cutting the shot in half. */
+main:has(.identity-hero) .carousel-shot figcaption {
+  background: linear-gradient(
+    180deg,
+    rgba(5, 8, 9, 0) 0%,
+    rgba(5, 8, 9, 0) 46%,
+    rgba(5, 8, 9, .28) 72%,
+    rgba(5, 8, 9, .88) 100%
+  ) !important;
+}
+
+/* Buttons stay one line. The existing 320px rule may wrap the longest label on purpose. */
+main:has(.identity-hero) .hero-actions .button {
+  white-space: nowrap;
+}
+@media (max-width: 355px) {
+  main:has(.identity-hero) .identity-main .hero-actions .button {
+    white-space: normal;
+  }
+}
+
+/* Code-like numbers use a slashed zero so 0 and O do not blur together. */
+.mono,
+.eyebrow,
+.project-state,
+.identity-proof strong,
+.active-build-visual b {
+  font-variant-numeric: slashed-zero tabular-nums;
+}
+
+/* Small interface labels stay medium, never hairline. Focus rings stay. */
+.art-label,
+.carousel-facts span,
+.identity-foot,
+.lab-topline,
+.priority-screenshot figcaption,
+.carousel-shot figcaption {
+  font-weight: 500;
+}
+:where(a, button, [role="button"]):focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  main:has(.identity-hero) .identity-target-roles {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: .72rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main:has(.identity-hero) .project-state,
+  main:has(.identity-hero) .button {
+    transition: none;
+  }
+}

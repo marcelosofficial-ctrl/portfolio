@@ -14,7 +14,7 @@ Fetch these before working:
 
 ## Current state
 
-Units 1–9 browser QA are complete as scoped; repository PDF replacement remains pending. Unit 9 head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed` passed GitHub Actions run 51704065887. Unit 6 profile proposal is open in draft PR #2 and remains unmerged. Unit 7 LinkedIn materials are prepared for owner review; no LinkedIn account was accessed or changed.
+Units 1–10 are complete on the design branch. The résumé PDF is synced (SHA-256 `5cf5b071c89dd73b46afb580eb6732b242fcc5ede3299fdc448de9e6780b711e`). Unit 10 report: `docs/design/UNIT_10_VISUAL_POLISH_2026-12-25.md`. Draft website PR #39 and draft profile PR #2 stay unmerged. LinkedIn was not edited. Production main is still `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 Read:
 - `docs/design/CONTINUITY/CURRENT_STATE.md`
@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action: upload the replacement PDF to the working branch.** Download `Marcelo_Ellwanger_Software_QA_Resume.pdf` from the originating chat (160,073 bytes; SHA-256 `2b83ca231203b80ed9e2ec552af6979e718bfa0e95c73fc1d4e5d558d6f029ed`). On GitHub, open `public/resume/` in branch `design/career-brand-refresh-2026-12-24`, choose Add file → Upload files, select the downloaded file, and commit it to the current branch. If the upload refuses the existing path, delete the old PDF on the design branch and upload the replacement in the next commit. Then the assistant can verify the blob/artifact and rerun CI. Unit 10 is blocked until this is done. Do not merge or deploy.
+**Next action: Unit 12, owner review only.** Do not upload another PDF. Do not merge PR #39 or deploy. Show the owner what changed, the rollback path, and wait for an explicit yes before production. If they want more visual polish, edit only `design/career-brand-refresh-2026-12-24` and keep the existing Astro site.
 
 ## Unit 8 result
 

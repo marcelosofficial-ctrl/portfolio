@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
-**Checkpoint date:** 2026-12-24  
-**Current status:** Units 1–8 are complete as scoped. Unit 9 responsive/browser QA passed on the current design branch head `74f9b4e90fa758777f4be1ca8c62748ddbbe8aed`; GitHub Actions run `51704065887` passed. Draft website PR #39 remains open, draft, mergeable and unmerged. The replacement two-page résumé PDF is generated and verified locally, but the repository file `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` is still the old version. Repository owner must upload `Marcelo_Ellwanger_Software_QA_Resume.pdf` to `public/resume/` on the design branch (Add file → Upload files), then the assistant can verify and rerun CI. Unit 10/approval is blocked until the source PDF matches. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Unit 6 GitHub profile PR #2 remains unmerged; Unit 7 LinkedIn materials remain for owner review; LinkedIn itself is untouched. Next: finish the PDF source-file replacement. Then Unit 10 is a dedicated visual polish pass on the existing MARCELO/LAB site (no rebuild); Unit 11 re-tests the refined site; Unit 12 is the before/after review and explicit owner-approval gate.
+**Checkpoint date:** 2026-12-25  
+**Current status:** Units 1–10 are complete on the design branch. The résumé PDF in `public/resume/` now matches the HTML résumé (2 A4 pages, SHA-256 `5cf5b071c89dd73b46afb580eb6732b242fcc5ede3299fdc448de9e6780b711e`). Unit 10 added `src/styles/career-polish.css` and small English/Japanese homepage edits. Overflow, carousel, mobile Escape, reduced-motion and `npm run verify` passed on that build. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Next is Unit 12: owner review and an explicit yes before any merge or deploy. Do not start a new website.
 
 ## Repositories and branches
 

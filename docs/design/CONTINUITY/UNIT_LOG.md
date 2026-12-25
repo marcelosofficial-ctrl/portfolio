@@ -12,9 +12,9 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 6 | GitHub profile README/banner refresh on separate branch | COMPLETE | Unit 6 report, profile PR #2; integrity workflow passed; not merged |
 | 7 | LinkedIn headline/About/Featured/Skills, Experience fact-check and cover | COMPLETE | LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md; UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md; cover SVG + PNG |
 | 8 | Highest-value website refinements on isolated design branch | COMPLETE — source + CI passed; rendered browser QA pending | 10 page/style files plus verifier alignment; Unit 8 report; draft PR #39 |
-| 9 | Rendered browser QA, résumé PDF and content review | QA COMPLETE; repository PDF replacement PENDING | CI run 51704065887 passed; viewport/interaction checks passed; verified replacement PDF prepared locally; public PDF file still stale; see Unit 9 report |
-| 10 | Dedicated visual polish pass on the existing MARCELO/LAB website | NEXT — after PDF sync | Improve design quality in place: typography, hierarchy, spacing/rhythm, card/image composition and purposeful motion; preserve Astro, identity and working behavior; no rebuild |
-| 11 | Build + rendered-browser QA after visual polish | NOT STARTED | Re-run CI and Taste/Emil responsive, interaction, accessibility and reduced-motion checks; verify the synchronized PDF |
-| 12 | Before/after review and owner approval for production | NOT STARTED — explicit approval gate | Show a clear comparison and rollback path. Do not merge/deploy without explicit owner approval |
+| 9 | Rendered browser QA, résumé PDF and content review | QA COMPLETE; PDF now replaced in Unit 10 | CI run 51704065887 passed; viewport/interaction checks passed; see Unit 9 report |
+| 10 | Dedicated visual polish pass on the existing MARCELO/LAB website | COMPLETE — design branch only, not merged | career-polish.css; EN/JA proof order and status chips; synced 2-page résumé PDF; report UNIT_10_VISUAL_POLISH_2026-12-25.md |
+| 11 | Build + rendered-browser QA after visual polish | CHECKS DONE WITH UNIT 10 | Overflow, carousel, mobile Escape, reduced-motion and verifier passed on the polished build. Physical device, screen reader and native 200% zoom were not run |
+| 12 | Before/after review and owner approval for production | NEXT — explicit approval gate | Show a clear comparison and rollback path. Do not merge/deploy without explicit owner approval |
 
 Stop earlier if the work is already strong. Do not add units to reach 15. The plan now ends at Unit 12 unless a new, clearly useful requirement appears. LinkedIn account and production branches remain untouched.
