@@ -41,9 +41,9 @@ GitHub: https://github.com/marcelosofficial-ctrl
 | 3 | CrashScope case study | https://marcelosofficial-ctrl.github.io/portfolio/projects/crashscope/ | Strongest Windows diagnostics example; v1.2.0 released, v1.3 in development. |
 | 4 | EasyFlix case study | https://marcelosofficial-ctrl.github.io/portfolio/projects/easyflix/ | Finished Windows product, read-only media handling, 219 tests and v1.4.0 release. |
 | 5 | VektorDeck case study | https://marcelosofficial-ctrl.github.io/portfolio/projects/vektordeck/ | Local-AI differentiator; public source release 1.0.0, no packaged installer. |
-| 6 | Retro Game Vision case study | https://marcelosofficial-ctrl.github.io/portfolio/projects/retro-game-vision/ | Optional for computer-vision/data roles; distinguish private field system from public synthetic demo. |
+| 6 | Retro Game Vision public safe-core repository | https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline | Optional for computer-vision/data roles; distinguish private field system from public synthetic demo. |
 
-For a shorter profile, start with the first five. Add Retro Game Vision when the target role values computer vision, data provenance or decision systems. Do not make RevDev a lead Featured item; it remains active development, acceptance pending and unreleased. If used under Projects, preserve that status explicitly.
+For a shorter profile, start with the first five. Add Retro Game Vision when the target role values computer vision, data provenance or decision systems. There is no Retro Game Vision page in the portfolio's current `src/pages/projects/` routes, so use the verified public safe-core repository link above rather than a guessed portfolio URL. Do not make RevDev a lead Featured item; it remains active development, acceptance pending and unreleased. If used under Projects, preserve that status explicitly.
 
 Use the case-study links rather than a loose repository list; the case studies explain context and proof boundaries.
 
