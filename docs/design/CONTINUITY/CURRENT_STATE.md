@@ -1,13 +1,13 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** The website refresh is live. `main` is `1c6b590b182e7f26a2fbbbb05e5509bce0badabd`. Deploy run `51710966290` succeeded. Desktop GitHub and LinkedIn links now clear the text-contrast minimum without becoming as loud as the main menu. Contact labels are readable. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Do not invent employment dates or titles. Re-fetch before editing. Do not start a new website.
+**Current status:** The website refresh is live. `main` is `15389d34927de6bf938f73192ecbd4a82a42441e`. Deploy run `51711504242` succeeded. The inactive language label, case-study keys, portrait name, and integrity readouts are now readable. Decorative indexes stay quiet. Profile `main` is `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`. The pre-change website snapshot remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. LinkedIn was not edited. Do not invent employment dates or titles. Re-fetch before editing. Do not start a new website.
 
 ## Repositories and branches
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | 1c6b590b182e7f26a2fbbbb05e5509bce0badabd — deploy 51710966290 succeeded |
+| Live website | marcelosofficial-ctrl/portfolio | main | 15389d34927de6bf938f73192ecbd4a82a42441e — deploy 51711504242 succeeded |
 | Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 — the site from before this refresh |
 | Website work | marcelosofficial-ctrl/portfolio | design/career-brand-refresh-2026-12-24 | re-fetch; notes may be ahead of main |
 | GitHub profile production | marcelosofficial-ctrl/marcelosofficial-ctrl | main | 0dcc4c8a91c141cc79503d7e95937dd424c6b0dc — merged PR #2 |
