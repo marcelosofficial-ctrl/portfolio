@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2026-12-25  
-**Current status:** Units 1–13 are saved on the design branch. The live site is unchanged. CI run `51707838604` passed on docs head `efe5c3c`. After that, the menu’s Résumé link was pointed at the Software/QA résumé in English and Japanese, and the balanced résumé’s projects were reordered to CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. Local `npm run build` and `npm run verify` passed on that change. GitHub Actions for the new commit must be re-checked after push. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn.
+**Current status:** Units 1–13 are saved on the design branch. The live site is unchanged. The résumé-route change is commit `d6b917eb58d62cbd45ac1d85cdd859992befdc64` and passed CI run `51708228039`. The menu’s Résumé link opens the Software/QA résumé in English and Japanese. The balanced résumé’s projects follow CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev. Draft PR #39 stays unmerged. Production `main` and preservation remain at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Do not merge, deploy, or edit LinkedIn. Re-fetch the branch before new work, because a later docs commit may sit on top of `d6b917e`.
 
 ## Repositories and branches
 
