@@ -451,12 +451,25 @@ const websiteSchema = {
         menuToggle.setAttribute('aria-label', open ? closeLabel : openLabel);
         mobileNav.hidden = !open;
         document.body.classList.toggle('nav-open', open);
+        if (open) {
+          const first = mobileNav.querySelector('a');
+          first?.focus();
+        } else if (document.activeElement && mobileNav.contains(document.activeElement)) {
+          menuToggle.focus();
+        }
       };
       menuToggle?.addEventListener('click', () => {
         setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
       });
       mobileNav?.querySelectorAll('a').forEach((link) => {
         link.addEventListener('click', () => setMenu(false));
+      });
+      document.addEventListener('click', (event) => {
+        if (!mobileNav || mobileNav.hidden) return;
+        const target = event.target;
+        if (target instanceof Node && !mobileNav.contains(target) && !menuToggle?.contains(target)) {
+          setMenu(false);
+        }
       });
       document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') setMenu(false);
