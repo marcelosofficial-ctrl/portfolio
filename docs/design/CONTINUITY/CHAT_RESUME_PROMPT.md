@@ -30,7 +30,7 @@ Read:
 
 ## Next unit
 
-**Next action:** The site at `c14cde0` is already deployed (run `51710065034`). Publish the hanging-quote polish by merging `design/career-brand-refresh-2026-12-24` into `main` if that commit is not already on `main`. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
+**Next action:** The live site is `main` `18e8c29c66fae5137a18892d05ca11e9b76afb30` and deploy `51710466702` succeeded. Keep polishing only when a real visual gap remains. Do not rebuild the site. Do not edit LinkedIn or invent dates. The old source remains `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Unit 8 result
 
