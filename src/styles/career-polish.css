@@ -201,3 +201,10 @@ html[lang="en"] .about-signature::after {
   color: #8b9498;
   font-weight: 500;
 }
+
+/* These two controls had removed the keyboard focus ring. Put it back. */
+main:has(.identity-hero) .carousel-small-card:focus-visible,
+main:has(.identity-hero) .carousel-rotation-toggle:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+}
