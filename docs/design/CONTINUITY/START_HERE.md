@@ -1,27 +1,26 @@
 # START HERE — MARCELO/LAB career-brand project
 
-This is the entry point for any ChatGPT chat or other AI continuing the career-brand project. GitHub is the source of truth; do not depend on an old chat transcript.
+The GitHub repository is the persistent source of truth. Do not depend on an old chat transcript.
 
-## 1. Fetch live state first
+## 1. Live refs first
 
-Portfolio repository: https://github.com/marcelosofficial-ctrl/portfolio
+Repository: https://github.com/marcelosofficial-ctrl/portfolio
 
 - Production: `main`
 - Frozen source snapshot: `preservation/production-2026-12-24`
 - Only permitted website work branch: `design/career-brand-refresh-2026-12-24`
 
-Fetch all three refs before work. Expected production baseline: `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. If live main differs, inspect it first.
+Expected production baseline: `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`. Re-fetch all refs before work. Never assume a SHA in a handoff is still current.
 
 GitHub profile repository: https://github.com/marcelosofficial-ctrl/marcelosofficial-ctrl
+- Production: `main`, expected `c9ecfddc6065f47c07f4eb0284861491f92bcbb9`.
+- Proposal: `design/profile-career-brand-2026-12-24`, final Unit 6 SHA `888ce58a029c0b7758f47388181cb4fa4048d14e`.
+- Draft PR #2 remains open and unmerged. Re-fetch its status; do not merge without explicit owner approval.
 
-- Production `main`: `c9ecfddc6065f47c07f4eb0284861491f92bcbb9` at Unit 6; re-fetch before continuing.
-- Unit 6 proposal: `design/profile-career-brand-2026-12-24`, expected head `888ce58a029c0b7758f47388181cb4fa4048d14e`.
-- Draft review: [PR #2](https://github.com/marcelosofficial-ctrl/marcelosofficial-ctrl/pull/2). It is open and unmerged. Do not merge without explicit owner approval.
-
-## 2. Read these files in order
+## 2. Read in order
 
 1. `AGENTS.md`
-2. `.github/copilot-instructions.md` (when using GitHub Copilot)
+2. `.github/copilot-instructions.md` when using Copilot
 3. `docs/design/CONTINUITY/CURRENT_STATE.md`
 4. `docs/design/CONTINUITY/DECISIONS.md`
 5. `docs/design/CONTINUITY/UNIT_LOG.md`
@@ -29,47 +28,51 @@ GitHub profile repository: https://github.com/marcelosofficial-ctrl/marcelosoffi
 7. `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`
 8. `docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md`
 9. `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`
-10. `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`
-11. `docs/design/CONTINUITY/BACKUP_AND_RESTORE.md`
-12. `docs/design/CONTINUITY/PROJECT_BACKUP_MANIFEST.md`
-13. `docs/design/CONTINUITY/REFERENCE_SKILLS.md`
-14. `docs/design/CONTINUITY/SKILL_USAGE_CHECKLIST.md`
-15. The relevant local skill in `.agents/skills/`.
+10. `docs/design/CONTINUITY/BACKUP_AND_RESTORE.md`
+11. `docs/design/CONTINUITY/PROJECT_BACKUP_MANIFEST.md`
+12. `docs/design/CONTINUITY/REFERENCE_SKILLS.md`
+13. `docs/design/CONTINUITY/SKILL_USAGE_CHECKLIST.md`
+14. Relevant local skill under `.agents/skills/`
+15. `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`
+16. `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`
 
-## 3. Project objective
+## 3. Objective and project rules
 
-Improve the existing MARCELO/LAB personal engineering portfolio and connected GitHub/LinkedIn presentation so hiring managers can quickly understand the work and trust the evidence. This is refinement, not a rebuild. Preserve the existing polished website.
+Improve the existing MARCELO/LAB website and connected GitHub/LinkedIn presentation for hiring managers. Refine, do not replace. Preserve the Astro website, established identity, bilingual pages, real case studies and working behavior.
 
-## 4. Current unit and next action
+Exactly one bounded unit per assistant exchange; absolute limit 15. Save evidence and GitHub checkpoints after each unit. Use pinned Emil and Taste instructions as real design inputs. Never claim browser QA unless performed. Do not invent facts or credentials.
 
-Units 1–6 are COMPLETE. Unit 6's profile proposal is in draft PR #2. The final Profile integrity workflow passed on commit `888ce58a029c0b7758f47388181cb4fa4048d14e`, run `51695308957`.
+## 4. Current progress and next action
 
-Next: **Unit 7 — LinkedIn headline/About/Featured/Skills/Experience recommendations and a cover asset for owner review.** Do not access or edit the live LinkedIn account. Use the cross-platform spec and evidence boundaries. Do not invent employment details, dates, language levels or credentials.
+Units 1–7 are complete.
 
-## 5. Work rules
+- Unit 6 GitHub profile proposal is in draft PR #2. It is not merged or published; keep it awaiting owner review.
+- Unit 7 LinkedIn copy, skills, Featured order, Experience fact-check and cover asset are prepared for owner review in `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`. The report is `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`; editable SVG source is `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.svg`; an upload-ready 1584 × 396 PNG was produced in the originating chat. No LinkedIn account was accessed or edited.
+- Exact Experience dates/titles/employers and some credential/language facts remain for owner confirmation.
 
-- Exactly one bounded unit per exchange; maximum 15.
-- Save a GitHub checkpoint at each unit boundary. Update CURRENT_STATE, UNIT_LOG, START_HERE, CHAT_RESUME_PROMPT and the design brief.
-- Do not rebuild. Keep the Astro site, identity, assets, bilingual structure, case studies and working content.
-- Do not modify portfolio `main` or preservation. Website work stays on the design branch until approval.
-- Do not merge profile PR #2 or edit profile `main` without explicit owner approval.
-- No production merge/deploy or LinkedIn account edit without explicit owner approval.
-- Use the pinned Taste and Emil sources for relevant design work.
-- Preserve verified status, tests and source links. Never invent claims.
-- Keep public project repo free of personal email, private addresses and unrelated support/creator material.
-- Do not claim browser QA, screenshots or builds that were not actually run.
-- Claude's free-plan daily quota is small. Prefer built-in tools and GitHub integration; use Claude only when truly necessary. Do not claim separate agents were launched if they were not.
+Next: **Unit 8 — evidence-led refinements to the existing website** on the current live HEAD of `design/career-brand-refresh-2026-12-24`. Read the Unit 3 audit, proof inventory, cross-platform spec, current website source and Taste/Emil workflow. Do not rebuild or deploy production.
 
-## 6. Unit completion standard
+## 5. Safety
 
-A unit needs a useful result, evidence, a GitHub commit, verification of changed paths and an explicit next step. If blocked, record the exact blocker; do not call an unrun check passed.
+- Do not modify portfolio `main` or the preservation branch.
+- Do not merge/deploy the website or merge profile PR #2 without explicit owner approval.
+- Do not access/edit LinkedIn; Unit 7 materials are for the owner to apply.
+- Do not invent employment dates, titles, employer names, credentials, language proficiency or software employment.
+- Keep location at country level only; no town/prefecture/neighborhood or personal email.
+- Prefer built-in tools; Claude's free-plan quota is small, so use it only when truly necessary.
+- Keep public portfolio content free of private support-campaign or creator-partnership details.
 
-## 7. Durable project memory
+## 6. Completion standard
 
-- Brief: `docs/design/CAREER_BRAND_DESIGN_BRIEF_2026-12-24.md`
-- Cross-platform spec: `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`
-- Verified claims: `docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md`
+A unit requires a useful deliverable, evidence, a GitHub commit, changed-path verification and an exact next step. If blocked, record the blocker honestly. Stop after one defined unit.
+
+## 7. Durable memory
+
+- Design brief: `docs/design/CAREER_BRAND_DESIGN_BRIEF_2026-12-24.md`
+- Cross-platform specification: `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`
+- Verified project claims: `docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md`
 - Website audit: `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`
-- Unit 6 profile report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`
-- Backup/restore and AI continuity: `docs/design/CONTINUITY/`
-- Pinned upstream skills/licenses: `docs/design/reference-skills/upstream/`
+- Unit 6 report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`
+- Unit 7 LinkedIn kit/report: `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`, `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`
+- AI continuity: `docs/design/CONTINUITY/`
+- Pinned upstream skills and licenses: `docs/design/reference-skills/upstream/`
