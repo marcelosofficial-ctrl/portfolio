@@ -1,7 +1,7 @@
 # Career Brand — Cross-Platform Design & Messaging Specification
 **Date:** 2026-12-24  
 **Unit:** 4 — cross-platform specification  
-**Status:** COMPLETE — blueprint saved; no public presentation edited  
+**Status:** Unit 4 blueprint COMPLETE; Unit 6 GitHub profile proposal saved in draft PR #2; profile `main` unchanged  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`  
 **Source checks:** portfolio production main `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`; portfolio design branch at Unit 3 checkpoint `88146ea7b93858ea7a9f946ea2da8ff9d6be5792`; GitHub profile repo main `c9ecfddc6065f47c07f4eb0284861491f92bcbb9`.
@@ -127,33 +127,21 @@ Do not add parallax, cursor-follow effects, unnecessary transitions, auto-playin
 - The current modest technology badge row; do not expand the badge wall.
 - The concise engineering-method section and toolchain.
 
-### Change in Unit 5
+### Change completed in Unit 6
 
-The current README splits project information into “SEE IT RUNNING”, “SYSTEM STATUS”, and “FEATURED BUILDS”, and repeats CrashScope/EasyFlix project details and test counts. The “SEE IT RUNNING” image grid also shows EasyFlix twice while omitting Retro Game Vision from that image group.
+The implementation report is `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`. The proposal is on `design/profile-career-brand-2026-12-24` in draft PR #2; profile `main` was not changed.
 
-Replace the repeated structure with one **SELECTED WORK** section. Each project should appear once in the primary proof area and have:
-- one short purpose sentence;
-- one exact status label;
-- one strongest proof point (only one occurrence of the metric);
-- clear links to the public case study and public source/release where one exists.
+The old README repeated project information across “SEE IT RUNNING”, “SYSTEM STATUS”, and “FEATURED BUILDS”, repeated test counts/links and showed EasyFlix twice. Unit 6 consolidated those blocks into one **Selected work** section in canonical order. Each flagship appears once with one primary evidence block and links appropriate to its status.
 
-Use visual proof for CrashScope, EasyFlix and VektorDeck. Use Retro Game Vision's public-safe visual/case-study representation only if it is clearly not presented as a private production capture. RevDev should be a text-led, in-development case-study link; no fake source link. Keep the focused tools compact after the five primary projects.
+The README retains one authentic screenshot each for CrashScope, EasyFlix and VektorDeck; it does not invent a Retro Game Vision production capture; it keeps RevDev text-led and in development; and it keeps focused tools compact. The existing graphite/lime identity was retained. The unexplained `SIGNAL / 147` readout was removed.
 
-Suggested README order:
-1. existing banner;
-2. centered website / résumé / LinkedIn links;
-3. name + canonical career direction;
-4. two short human paragraphs;
-5. one selected-work section in the canonical order;
-6. one compact focused-tools section;
-7. short engineering method + toolchain;
-8. one final contact invitation.
+The profile integrity workflow now checks status/proof language, links, eight CI run IDs, the three screenshot references, duplicate project headings and stale/ambiguous wording. Final run `51695308957` passed on commit `888ce58a029c0b7758f47388181cb4fa4048d14e`.
 
-Do not add duplicate “status” and “featured builds” presentations. Remove the second EasyFlix image or replace the slot with a different project only when an authentic public-safe capture is available. Keep image alt text descriptive. Do not add profile-view counters, fake contribution totals, invented badges, or repeated CI badges.
+Do not add profile-view counters, fake contribution totals, invented badges or duplicate project/CI blocks.
 
 ### Existing banner cleanup
 
-The SVG currently includes the readout **“SIGNAL / 147”**, which has no defined source or meaning in the reviewed README/portfolio evidence. It looks like telemetry and can be mistaken for a measured result. In Unit 5, remove it or replace it with a plainly decorative label that cannot be confused with data; preferred option is removal. Retain the actual project and career wording.
+The prior SVG included **“SIGNAL / 147”**, which had no defined source or meaning and could be mistaken for measured telemetry. Unit 6 removed the readout entirely and retained the MARCELO/LAB identity, signal artwork and career wording.
 
 ## 6. LinkedIn specification — human, searchable, evidence-backed
 
@@ -196,7 +184,7 @@ RevDev can be added as an in-development case study when useful for a role, but 
 
 Do not create an employment entry such as “Senior Software Engineer”, “QA Engineer”, or “Founder” without the owner confirming the exact title, dates, and employment/independent status.
 
-The current public source describes electrical trade experience, coffee operations at Alma, and selected customer-service/teaching work, but it does not provide enough complete employer/date/title information to author or reorder a fully verified LinkedIn employment history. Unit 6 should prepare a fact-check list rather than fabricate missing details.
+The current public source describes electrical trade experience, coffee operations at Alma, and selected customer-service/teaching work, but it does not provide enough complete employer/date/title information to author or reorder a fully verified LinkedIn employment history. Unit 7 should prepare a fact-check list rather than fabricate missing details.
 
 Use the Projects / Featured areas for personal software projects. Do not present a personal project as a job at an employer.
 
@@ -232,7 +220,7 @@ Design direction:
 
 ### Owner review boundary
 
-Unit 6 can prepare copy and an image file for the owner to upload. Do not claim the live LinkedIn headline, About, Featured list, Experience, Skills or cover image was updated. The user must review and apply the changes in their own account.
+Unit 7 can prepare copy and an image file for the owner to upload. Do not claim the live LinkedIn headline, About, Featured list, Experience, Skills or cover image was updated. The user must review and apply the changes in their own account.
 
 ## 7. Cross-platform quality gates
 
@@ -266,17 +254,15 @@ Before publishing any coordinated changes, check:
 - LinkedIn copy/banner are deliverables for owner review, not automated edits.
 - Show exact before/after and the change list before any production merge or upload instruction.
 
-## 8. Unit 4 completion and next actions
+## 8. Unit 4 blueprint and Unit 6 profile checkpoint
 
-- Live portfolio branches and GitHub profile branch were re-fetched before the specification was written.
-- Current GitHub profile README and the custom banner/signal artwork were read.
-- LinkedIn current profile content remains unauthenticated/unverified; no LinkedIn changes were made.
-- Canonical message, role target, project order and maturity rules are now specified.
-- Website visual/interaction preservation rules and targeted contrast token are specified.
-- GitHub README consolidation and banner cleanup are specified.
-- LinkedIn headline/About/Featured/Skills/banner directions are drafted; Experience gaps are explicitly protected.
-- No production website, GitHub public profile, LinkedIn profile, release, or user account was changed.
-- Next permitted unit: **Unit 5 — update the GitHub profile README and banner on a separate profile-repository branch or PR**, after verifying the current GitHub profile repo state and creating an isolated branch. Do not edit profile `main` directly. Keep the website design branch and profile repo branch distinct.
-- Unit 6 can then prepare LinkedIn assets/copy for owner review; website implementation remains on the isolated portfolio design branch for its own unit and browser QA.
+- Unit 4's cross-platform message, role, evidence, website and LinkedIn specifications remain the governing blueprint.
+- Unit 6 re-fetched profile `main` at `c9ecfddc6065f47c07f4eb0284861491f92bcbb9` and created `design/profile-career-brand-2026-12-24` from that exact commit.
+- The proposal is at `888ce58a029c0b7758f47388181cb4fa4048d14e`; draft PR #2 is open and unmerged. Only `README.md`, `assets/profile-banner.svg` and `.github/workflows/profile-integrity.yml` changed.
+- Final profile integrity run `51695308957` passed. All eight linked project CI runs were re-fetched and returned completed/success.
+- Profile `main`, portfolio `main`, and portfolio preservation remain unchanged.
+- No rendered GitHub desktop/mobile preview was completed; owner visual review is still required before merge.
+- LinkedIn remains unauthenticated/unverified; no LinkedIn changes were made.
+- Next permitted unit: **Unit 7 — prepare LinkedIn headline/About/Featured/Skills/Experience recommendations and a cover asset for owner review.** Do not access or edit the LinkedIn account. Website implementation/browser QA remain separate future units.
 
-**Resume rule:** fetch the live portfolio `main`, preservation branch and design branch; fetch live GitHub profile `main`; read this specification, the Unit 2 proof inventory and Unit 3 audit; then complete Unit 5 only.
+**Resume rule:** fetch all portfolio and GitHub profile refs. Read `START_HERE.md`, `CURRENT_STATE.md`, `UNIT_LOG.md`, `DECISIONS.md`, the Unit 6 report, this specification and the Unit 2 proof inventory. Inspect PR #2 but do not merge it. Complete Unit 7 only.

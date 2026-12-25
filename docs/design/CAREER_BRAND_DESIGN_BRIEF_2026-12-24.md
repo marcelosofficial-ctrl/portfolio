@@ -2,8 +2,8 @@
 
 **Date:** 2026-12-24  
 **Workstream:** recruiter-facing website, GitHub profile, and LinkedIn identity  
-**Units:** 1–5 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation  
-**Status:** Units 1–5 complete; website and public GitHub profile remain untouched; next is GitHub profile refresh on its own branch  
+**Units:** 1–6 — repository preservation, project proof inventory, website audit, cross-platform specification, skill/backup/continuity foundation, GitHub profile refresh proposal  
+**Status:** Units 1–6 complete; website production and GitHub profile main remain untouched; profile proposal is in draft PR #2 awaiting owner review; next is Unit 7 LinkedIn materials  
 **Working repository:** `marcelosofficial-ctrl/portfolio`  
 **Working branch:** `design/career-brand-refresh-2026-12-24`
 
@@ -89,7 +89,7 @@ Do not replace the homepage, carousel, palette, navigation, or CSS architecture 
 
 ### GitHub profile
 
-The public profile README repository is `marcelosofficial-ctrl/marcelosofficial-ctrl`; verified `main` was `c9ecfddc6065f47c07f4eb0284861491f92bcbb9` at the time of this audit.
+The public profile README repository is `marcelosofficial-ctrl/marcelosofficial-ctrl`; profile `main` was `c9ecfddc6065f47c07f4eb0284861491f92bcbb9` at the Unit 6 checkpoint and remains unchanged. The separate proposal branch is `design/profile-career-brand-2026-12-24`, final commit `888ce58a029c0b7758f47388181cb4fa4048d14e`, in draft PR #2.
 
 The live README already includes:
 
@@ -194,8 +194,8 @@ This is a working hierarchy proposal, not an approved replacement for existing p
 - **Unit 3 — completed:** review the live branch's homepage, About, Software/QA résumé, shared layout and responsive/style layers; record contrast, project-order, role-copy and CSS-cascade findings. Source-based only; no browser QA is claimed.
 - **Unit 4 — completed:** create canonical message hierarchy, career direction, project order/status rules, website refinement rules, GitHub README consolidation plan, LinkedIn copy/Featured/Skills/banner direction, and acceptance checks.
 - **Unit 5 — completed:** pin and vendor the required Emil and Taste upstream instructions with original MIT license files; create project-local skill adapters and AI continuity files; verify source backup and published Pages build; document mirror clone and restore.
-- **Unit 6 — next:** improve the GitHub profile README/banner in a separate branch in `marcelosofficial-ctrl/marcelosofficial-ctrl`; keep facts and statuses accurate; do not write to its `main` branch.
-- **Unit 7:** prepare final LinkedIn headline/About/Featured/Experience suggestions and a cover asset for owner review; do not claim direct LinkedIn edits.
+- **Unit 6 — completed:** refresh the profile README and banner on `design/profile-career-brand-2026-12-24`; retain one primary evidence block per flagship and three genuine screenshots; preserve accurate statuses and source/CI links; remove the unexplained readout; update the integrity workflow; save draft PR #2. Report: `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`. Final workflow `51695308957` passed on commit `888ce58a029c0b7758f47388181cb4fa4048d14e`. Profile `main` remains unchanged; do not merge without owner approval.
+- **Unit 7 — next:** prepare LinkedIn headline/About/Featured/Skills recommendations, an Experience fact-check list and a cover asset for owner review; do not access or edit the LinkedIn account.
 - **Unit 8:** implement high-value, evidence-backed website refinements on the isolated design branch, using Taste and Emil workflows.
 - **Unit 9:** run build/content/artifact checks plus responsive/browser QA; review exact diff and recruiter journey.
 - **Unit 10:** present before/after and ask for owner approval before any production merge/deployment.
@@ -211,7 +211,7 @@ The browser page reader could not access the GitHub Pages URL, and local cloning
 
 **Unit 4 is complete.** Read `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`. The specification establishes the shared positioning sentence and target-role line, the canonical project order (CrashScope → EasyFlix → VektorDeck → Retro Game Vision → RevDev), exact release/maturity distinctions, a targeted readable metadata color token, website changes to consider, GitHub README consolidation, and LinkedIn headline/About/Featured/Skills/banner guidance. It also protects against inventing employment history, metrics, release assets or language proficiency.
 
-The live GitHub profile README and existing banner SVG were inspected. The README repeats key proof in three sections and shows EasyFlix twice; Unit 5 should consolidate the content rather than add more. The banner includes an unexplained `SIGNAL / 147` display, which should be removed or explicitly justified as decorative, not treated as measured telemetry. LinkedIn's official Help Center recommends 1584 × 396 pixels and JPG/PNG for a personal cover image, under 8 MB; the cover is behind the profile photo and can crop differently by display. Official source: https://www.linkedin.com/help/linkedin/answer/a568217.
+The live GitHub profile README and banner SVG were inspected during Unit 4. Unit 6 consolidated the profile on a separate review branch: duplicate project sections and EasyFlix imagery were removed; one authentic screenshot each was retained for CrashScope, EasyFlix and VektorDeck; truthful statuses, eight public CI links and the Retro private/public distinction were preserved. The unexplained `SIGNAL / 147` readout was removed. The proposal is in draft PR #2 and profile `main` remains unchanged. LinkedIn's official Help Center recommends 1584 × 396 pixels and JPG/PNG for a personal cover image, under 8 MB; the cover is behind the profile photo and can crop differently by display. Official source: https://www.linkedin.com/help/linkedin/answer/a568217.
 
 No website source, public GitHub README, LinkedIn profile, user account, release, or production branch was changed in Unit 4.
 
@@ -223,6 +223,16 @@ The source preservation branch and production `main` match at `6c42fcf4e03fc57c5
 
 No website source code, production branch, GitHub profile, LinkedIn account or runtime website dependency changed in Unit 5. Node 22 and Chromium exist in the container, but GitHub DNS prevented a local clone and headless Chromium screenshots timed out. Taste's local browser review remains unrun; browser QA is still required.
 
-## 13. Next action
+## 13. Unit 6 completion — GitHub profile README and banner
 
-**Unit 6 — GitHub profile README/banner refresh.** Re-fetch live profile `main`, create a separate branch from that exact SHA, consolidate repeated project sections into one selected-work section, remove the ambiguous `SIGNAL / 147` readout, preserve truthful statuses and source/CI links, and validate all assets. Do not update profile `main`. Re-read the Unit 4 specification and Unit 2 proof inventory before changing the README.
+**Unit 6 is complete.** The full report is `docs/design/UNIT_6_GITHUB_PROFILE_REFRESH_2026-12-24.md`.
+
+The proposal is isolated in profile repository `marcelosofficial-ctrl/marcelosofficial-ctrl`, branch `design/profile-career-brand-2026-12-24`, final commit `888ce58a029c0b7758f47388181cb4fa4048d14e`. Draft PR #2 is open and unmerged. Profile `main` remains at `c9ecfddc6065f47c07f4eb0284861491f92bcbb9`.
+
+The final Profile integrity workflow run `51695308957` passed on the final commit. All eight linked public CI runs were re-fetched and returned completed/success. The README has one primary entry per flagship, one authentic screenshot each for CrashScope/EasyFlix/VektorDeck, compact focused tools, and explicit maturity/private-public boundaries. The unexplained banner readout was removed.
+
+No rendered browser desktop/mobile preview was completed, and no public profile update occurred. Owner review is required before merge.
+
+## 14. Next action
+
+**Unit 7 — LinkedIn package for owner review.** Prepare a final headline, About, Featured order, Skills recommendations, Experience fact-check list, and a 1584 × 396 cover asset. Do not access or edit LinkedIn. Do not invent job titles/dates, employment status, language levels or credentials.
