@@ -251,3 +251,19 @@ Use this when a recruiter asks for proof. Each skill is tied to a public project
 | Technical troubleshooting | 4,000+ electrical trade hours plus CrashScope diagnostics |
 
 Do not claim a skill that is not in this map or on the site.
+
+
+## 21. Recruiter first message (paste)
+
+```
+Hi — I'm Marcelo Ellwanger, a software and systems builder based in Japan. I turn real-world friction into software that earns trust, with a focus on Software Engineering, QA / Automation, and Technical Systems.
+
+Recent public work includes CrashScope (local-first Windows crash diagnostics, 1.2.0 released, 266/266 automated tests), EasyFlix (local media library, 1.4.0 released under MIT, 219 tests), and VektorDeck (local AI workstation manager, public source 1.0.0 under MIT).
+
+Portfolio: https://marcelosofficial-ctrl.github.io/portfolio/
+GitHub: https://github.com/marcelosofficial-ctrl
+
+Open to remote and global roles. Happy to share more detail on any of the projects.
+```
+
+This uses only facts from the live site. Do not add a current employer or a job title that is not on the site.
