@@ -625,5 +625,24 @@ const websiteSchema = {
         scheduleAuto();
       }
     </script>
+    <script is:inline>
+      /* Gentle scroll reveals. Adds .reveal-ready / .reveal-in only when motion is allowed. */
+      (() => {
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+        if (reduce.matches) return;
+        const targets = document.querySelectorAll('main .case-section, main .case-hero, main .project, main .about-story-grid > *, main .principle-grid > *');
+        if (!targets.length || !('IntersectionObserver' in window)) return;
+        targets.forEach((el) => el.classList.add('reveal-ready'));
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('reveal-in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        targets.forEach((el) => io.observe(el));
+      })();
+    </script>
   </body>
 </html>

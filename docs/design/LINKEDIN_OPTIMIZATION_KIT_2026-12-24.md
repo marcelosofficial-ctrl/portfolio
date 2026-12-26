@@ -1,9 +1,12 @@
 # LinkedIn optimization kit — MARCELO/LAB
 
 **Prepared:** 2026-12-24  
+**Updated:** 2026-12-25 — reconciled against live site and GitHub master truth  
 **Unit:** 7 — LinkedIn copy, positioning, Featured order, Skills, Experience fact-check and cover asset  
 **Status:** COMPLETE — prepared for owner review; no LinkedIn account accessed or changed  
 **Profile:** https://www.linkedin.com/in/marcelo-ellwanger-10657a435/
+
+**Master-truth rule:** All facts below match the live portfolio (https://marcelosofficial-ctrl.github.io/portfolio/) and public GitHub. Gaps for exact dates, legal employer names, and certain titles remain marked. Do not invent them. The paste-ready version for direct use is `docs/design/LINKEDIN_PASTE_READY_2026-12-25.md`.
 
 ## 1. Positioning
 
@@ -43,7 +46,7 @@ GitHub: https://github.com/marcelosofficial-ctrl
 | 5 | VektorDeck case study | https://marcelosofficial-ctrl.github.io/portfolio/projects/vektordeck/ | Local-AI differentiator; public source release 1.0.0, no packaged installer. |
 | 6 | Retro Game Vision public safe-core repository | https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline | Optional for computer-vision/data roles; distinguish private field system from public synthetic demo. |
 
-For a shorter profile, start with the first five. Add Retro Game Vision when the target role values computer vision, data provenance or decision systems. There is no Retro Game Vision page in the portfolio's current `src/pages/projects/` routes, so use the verified public safe-core repository link above rather than a guessed portfolio URL. Do not make RevDev a lead Featured item; it remains active development, acceptance pending and unreleased. If used under Projects, preserve that status explicitly.
+For a shorter profile, start with the first five. Add Retro Game Vision when the target role values computer vision, data provenance or decision systems. There is a Retro Game Vision case study at `/projects/reseller-ai/`; use the case study for context and the public repository for source. Do not make RevDev a lead Featured item; it remains active development, acceptance pending and unreleased. If used under Projects, preserve that status explicitly.
 
 Use the case-study links rather than a loose repository list; the case studies explain context and proof boundaries.
 
