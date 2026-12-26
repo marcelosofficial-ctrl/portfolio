@@ -23,7 +23,7 @@ Carousel, captures, diagrams, scroll reveals and fact-only bars are on main as p
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `0348b18` (JA bento + CrashScope pipeline).
+- Live head: `fa8c98f` plus the About proof row. About (EN and JA) now shows 266/266, 219 tests, and VektorDeck 1.0.0 before the story. Those numbers were already in the achievements. Do not redo that row.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
