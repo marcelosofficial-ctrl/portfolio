@@ -32,4 +32,4 @@ Carousel, captures, diagrams, scroll reveals and fact-only bars are on main as p
 
 1. Fetch live `main`. If newer than `9e07558`, re-read before changing anything.
 2. Owner pastes the LinkedIn kit and uploads the assets. Gaps remain owner-only.
-3. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
+3. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots. ConfigTrace, GapTrace, ExactArtifact and MinimalClock now have the same four-card proof row as the flagships, using numbers already on those pages. Do not redo that row.

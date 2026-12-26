@@ -23,6 +23,31 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
+  <section class="case-section wrap">
+    <div class="bento-proof" aria-label="GapTrace proof at a glance">
+      <article class="bento-card bento-focal">
+        <span class="mono">RELEASE</span>
+        <h3>1.0.0 · Go</h3>
+        <p>DNS, TCP and HTTP run together. Peak working set 16.2 MB. Validation CPU time 0.016 s.</p>
+      </article>
+      <article class="bento-card">
+        <span class="mono">MEMORY</span>
+        <strong>16.2 MB</strong>
+        <small>peak working set</small>
+      </article>
+      <article class="bento-card">
+        <span class="mono">CPU</span>
+        <strong>0.016 s</strong>
+        <small>validation run</small>
+      </article>
+      <article class="bento-card">
+        <span class="mono">PROBES</span>
+        <strong>DNS</strong>
+        <small>TCP · HTTP · together</small>
+      </article>
+    </div>
+  </section>
+
   <section class="case-section wrap case-intro-grid">
     <div><p class="eyebrow">The problem</p><h2>“Online” is too coarse to explain a two-second failure.</h2></div>
     <div class="case-long-copy">

@@ -23,6 +23,31 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
+  <section class="case-section wrap">
+    <div class="bento-proof" aria-label="ConfigTrace proof at a glance">
+      <article class="bento-card bento-focal">
+        <span class="mono">RELEASE</span>
+        <h3>1.0.1 · Rust sidecar</h3>
+        <p>CrashScope 1.1 sample. Average working set 4.96 MB. Peak 4.99 MB. Measured average CPU 0%.</p>
+      </article>
+      <article class="bento-card">
+        <span class="mono">MEMORY</span>
+        <strong>4.96 MB</strong>
+        <small>average working set</small>
+      </article>
+      <article class="bento-card">
+        <span class="mono">CPU</span>
+        <strong>0%</strong>
+        <small>measured average</small>
+      </article>
+      <article class="bento-card">
+        <span class="mono">PRIVACY</span>
+        <strong>Hidden</strong>
+        <small>test secret not in plaintext</small>
+      </article>
+    </div>
+  </section>
+
   <section class="case-section wrap case-intro-grid">
     <div><p class="eyebrow">The design choice</p><h2>Keep the evidence provider independent from the product consuming it.</h2></div>
     <div class="case-long-copy">
