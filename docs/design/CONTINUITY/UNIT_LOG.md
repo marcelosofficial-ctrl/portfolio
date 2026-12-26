@@ -51,5 +51,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 45 | Contact link press and focus | LIVE — main c4a8282 | UNIT_45_CONTACT_PRESS_FOCUS_2026-12-25.md |
 | 46 | Restore focus on carousel pause and refine skip link | LIVE — main 358928b | UNIT_46_CAROUSEL_PAUSE_FOCUS_2026-12-25.md |
 | 47 | Carousel arrow press and clearer focus | LIVE — main 97ee042 | UNIT_47_CAROUSEL_ARROW_PRESS_2026-12-25.md |
+| 48 | Case-study and proof card press | LIVE — main 0a22cbb | UNIT_48_CASE_STUDY_PROOF_PRESS_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
