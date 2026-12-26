@@ -2,11 +2,13 @@
 
 Written 2026-12-25, about 21:50 America/Recife (UTC-3), by CHOOM. For any future Grok, ChatGPT, Claude, or other assistant. The repository is the source of truth, not an old chat.
 
-## #1 PRIORITY — CrashScope now has its real overview. Next visuals stay on that page.
+## #1 PRIORITY — Real captures are on CrashScope, VektorDeck, and MinimalClock. RevDev stays gated.
 
-The homepage carousel is restored (`d3f94e7`). CrashScope’s English and Japanese pages now show the real overview capture (`shots/crashscope-overview.webp`, 2560×1440). `shots/crashscope.webp` is the app icon, not a second screenshot, so it was not used as one.
+CrashScope overview, the VektorDeck dashboard, and the MinimalClock desktop capture are on the English and Japanese pages. The VektorDeck stand-in panel is gone. Numbers in those captures are labeled as one moment, not a performance promise.
 
-Next: the rest of the CrashScope visual plan in `docs/design/OWNER_BRIEF_CAROUSEL_AND_VISUALS_2026-12-25.md` — diagrams that only restate text already on the page. Then RevDev and VektorDeck, which already have real dashboard captures. Do not invent screenshots or metrics.
+Do not add `shots/revdev-dashboard.webp` to the RevDev case study. That page still says screenshots wait for the acceptance pass and sanitizing. The capture shows local paths and queue internals.
+
+Next visuals: diagrams that only restate text already on a page, or another capture that is already public and not behind a publication gate. Do not invent screenshots or metrics.
 
 ## #1 PRIORITY — Owner brief 2026-12-25 21:59 UTC-3: carousel + visual richness
 

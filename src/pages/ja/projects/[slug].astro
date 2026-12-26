@@ -204,11 +204,15 @@ const englishPath = `/projects/${slug}/`;
         </figure>
       </div>
     ) : slug === 'vektordeck' ? (
-      <div class="case-media-card vektordeck-evidence-visual" aria-label="VektorDeckの証拠パネル">
-        <div class="priority-visual-head mono"><span>VEKTORDECK / 1.0</span><b>CAPTURE UPDATE PENDING</b></div>
-        <div class="forge-visual mono"><div><span>QWEN 27B · IQ3_XS</span><b>11.15 GB</b></div><div class="meter"><i style="width:82%"></i></div><div><span>SMART LAUNCH</span><b>8K · EXPERIMENTAL</b></div><div class="meter"><i style="width:64%"></i></div><div><span>RELEASE READINESS</span><b>0 BLOCKERS</b></div></div>
-        <div class="diagnostic-foot mono"><span>LOCAL WORKSTATION</span><span>REAL PRODUCT CAPTURE TO FOLLOW</span></div>
-      </div>
+      <figure class="product-shot product-shot-wide">
+        <img src={`${baseURL}shots/vektordeck-dashboard.webp`} alt="VektorDeckの実際のダッシュボード。マシン状態とローカルランタイム" width="2560" height="1440" loading="eager" decoding="async" />
+        <figcaption><span class="mono">DASHBOARD</span><p>実際のVektorDeck画面です。画面上の数値はその瞬間の一台のワークステーションであり、性能の約束ではありません。</p></figcaption>
+      </figure>
+    ) : slug === 'rainmeter-clock' ? (
+      <figure class="product-shot product-shot-wide">
+        <img src={`${baseURL}shots/minimalclock-desktop.webp`} alt="Windowsデスクトップ右上のMinimalClock" width="2560" height="1440" loading="lazy" decoding="async" />
+        <figcaption><span class="mono">DESKTOP</span><p>実際のデスクトップに置いたMinimalClock。壁紙は時計そのものではありません。</p></figcaption>
+      </figure>
     ) : (
       <div class="case-media-card case-evidence-console mono" aria-label="設計・検証状態">
         <div><span>PROJECT</span><b>{project.title}</b></div>

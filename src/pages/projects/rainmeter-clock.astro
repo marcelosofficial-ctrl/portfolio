@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 <BaseLayout title="MinimalClock | Marcelo Ellwanger" description="A lightweight Rainmeter desktop clock for Windows with persistent settings, measured overhead, automated validation and a dependency-free browser implementation.">
   <section class="case-hero case-hero-featured clock-case-hero wrap">
@@ -19,6 +20,18 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="case-status-row"><span>Network measures</span><strong>NONE</strong></div>
       <div class="case-status-foot"><span class="status-dot">MEASURED / RELEASED</span></div>
     </div>
+  </section>
+
+  <section class="case-section wrap product-shot-section">
+    <div class="case-section-heading">
+      <p class="eyebrow">On a real desktop</p>
+      <h2>The clock, not a diagram.</h2>
+      <p>MinimalClock sitting in the corner of a Windows desktop. The wallpaper is not part of the product.</p>
+    </div>
+    <figure class="product-shot product-shot-wide">
+      <img src={baseURL + 'shots/minimalclock-desktop.webp'} alt="MinimalClock in the corner of a Windows desktop" width="2560" height="1440" loading="lazy" decoding="async" />
+      <figcaption><span class="mono">DESKTOP</span><p>The shipped clock skin on a real desktop. Time and date are one captured moment.</p></figcaption>
+    </figure>
   </section>
 
   <section class="case-section wrap case-intro-grid">
