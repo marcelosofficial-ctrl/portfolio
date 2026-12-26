@@ -198,3 +198,37 @@ Native Windows control surface for durable multi-project AI-assisted development
 - [ ] Projects added (not as Experience)
 - [ ] Experience added only after gaps are filled
 - [ ] Languages and credentials added only when confirmed
+
+
+## 16. Current status (paste in About or the intro)
+
+```
+Currently building CrashScope 1.3 (1.2.0 is the public release), EasyFlix 1.4.0 is released, and RevDev is in active development. Open to remote software engineering, QA / automation, and technical systems roles from Japan.
+```
+
+## 17. Open-to-work note
+
+LinkedIn's Open to Work banner is owner-controlled. If used, set the job titles to the target roles only:
+
+- Software Engineer
+- QA Engineer
+- Test Automation Engineer
+- Technical Systems
+
+Do not invent a current employer. Leave the current-position field blank or set it to a neutral line such as "Independent software projects" only if that matches how the owner wants to present the work. The public record supports personal projects, not a conventional software-employer history.
+
+## 18. Contact line (for About or Featured)
+
+```
+Portfolio: https://marcelosofficial-ctrl.github.io/portfolio/
+GitHub: https://github.com/marcelosofficial-ctrl
+Based in Japan. Open to remote and global collaboration.
+```
+
+## 19. What not to paste
+
+- Do not paste a job title that is not on the site.
+- Do not invent month/year dates for electrical work or Alma.
+- Do not invent language names or proficiency levels.
+- Do not invent BCIT program details beyond electrical studies/training.
+- Do not combine the 2023–2025 roles into one fake employer.
