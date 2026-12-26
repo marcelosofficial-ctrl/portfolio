@@ -43,3 +43,7 @@ Live head: `b0a0ba4` — side arrows no longer overlap slide content.
 - ≤820px: floating side arrows hidden; bottom prev/next, dots, PAUSE, and swipe remain.
 - EN = JA (shared CSS). Arrow look, focus, aria, keyboard, and auto-rotation unchanged.
 - `npm run build:verify` NOT RUN in this environment (Node 20 only; Astro requires ≥22.23.4).
+
+## RevDev visual anchor (2026-12-26)
+
+Live head: `65b6f55` — EN and JA RevDev pages open with the real icon and a five-provider diagram. No `shots/revdev-dashboard.webp`. Facts unchanged.
