@@ -526,9 +526,16 @@ const websiteSchema = {
           rotationToggle.textContent = userPaused ? 'PLAY' : 'PAUSE';
         };
 
+        const finePointerHover = window.matchMedia('(hover: hover) and (pointer: fine)');
+        const shouldPauseForHover = () => finePointerHover.matches && carousel.matches(':hover');
+        const shouldPauseForFocus = () => {
+          const active = document.activeElement;
+          return active && carousel.contains(active) && active.matches(':focus-visible');
+        };
+
         const scheduleAuto = () => {
           if (reduceMotion.matches || userPaused || document.hidden || slides.length < 2) return;
-          if (carousel.matches(':hover') || carousel.contains(document.activeElement)) return;
+          if (shouldPauseForHover() || shouldPauseForFocus()) return;
           if (timer) window.clearTimeout(timer);
           resetProgress();
           timer = window.setTimeout(() => {
@@ -560,7 +567,7 @@ const websiteSchema = {
         const userGo = (nextIndex) => {
           stopAuto();
           render(nextIndex, true);
-          if (!userPaused && !reduceMotion.matches && !carousel.matches(':hover') && !carousel.contains(document.activeElement)) scheduleAuto();
+          if (!userPaused && !reduceMotion.matches && !shouldPauseForHover() && !shouldPauseForFocus()) scheduleAuto();
         };
 
         rotationToggle?.addEventListener('click', () => {
@@ -581,13 +588,23 @@ const websiteSchema = {
         prevButtons.forEach((button) => bindMove(button, -1));
         nextButtons.forEach((button) => bindMove(button, 1));
         dots.forEach((dot, i) => dot.addEventListener('click', () => userGo(i)));
-        carousel.addEventListener('mouseenter', stopAuto);
-        carousel.addEventListener('mouseleave', () => { if (!userPaused) scheduleAuto(); });
-        carousel.addEventListener('focusin', stopAuto);
+
+        // Direct path for swipe so the capture-phase click swallower does not block it.
+        carousel.addEventListener('carousel-go', (event) => {
+          const delta = Number(event.detail);
+          if (!Number.isFinite(delta)) return;
+          userGo(index + delta);
+        });
+
+        carousel.addEventListener('mouseenter', () => { if (finePointerHover.matches) stopAuto(); });
+        carousel.addEventListener('mouseleave', () => { if (!userPaused && finePointerHover.matches) scheduleAuto(); });
+        carousel.addEventListener('focusin', (event) => {
+          if (event.target && event.target.matches && event.target.matches(':focus-visible')) stopAuto();
+        });
         carousel.addEventListener('focusout', () => {
           window.setTimeout(() => {
             if (userPaused || reduceMotion.matches) return;
-            if (!carousel.contains(document.activeElement)) scheduleAuto();
+            if (!shouldPauseForFocus()) scheduleAuto();
           }, 0);
         });
         carousel.addEventListener('keydown', (event) => {
@@ -596,7 +613,7 @@ const websiteSchema = {
         });
         document.addEventListener('visibilitychange', () => {
           if (document.hidden) stopAuto();
-          else if (!userPaused && !carousel.contains(document.activeElement) && !carousel.matches(':hover')) scheduleAuto();
+          else if (!userPaused && !shouldPauseForFocus() && !shouldPauseForHover()) scheduleAuto();
         });
         reduceMotion.addEventListener?.('change', () => {
           if (reduceMotion.matches || userPaused) stopAuto();

@@ -168,6 +168,9 @@ const englishPath = `/projects/${slug}/`;
   <section class="case-hero case-hero-featured wrap">
     <div class="case-title-block">
       <p class="eyebrow">{project.eyebrow}</p>
+      {slug === 'crashscope' && (
+        <img class="case-icon" src={`${baseURL}shots/crashscope-icon.webp`} alt="CrashScope app icon" width="56" height="56" />
+      )}
       <h1>{project.title}</h1>
       <p class="case-copy">{project.description}</p>
       <div class="case-actions">

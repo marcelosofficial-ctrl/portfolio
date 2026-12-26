@@ -42,6 +42,13 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <div><p class="eyebrow">The problem</p><h2>A crash message is not a diagnosis.</h2></div>
     <div class="case-long-copy">
       <p>I started CrashScope after repeatedly dealing with game, GPU and workload failures where Windows had useful evidence, but it was scattered across hardware state, application events, Windows Error Reporting and reboot history.</p>
+      <div class="scattered-evidence mono" aria-hidden="true">
+        <span>hardware state</span>
+        <span>application events</span>
+        <span>Windows Error Reporting</span>
+        <span>reboot history</span>
+        <b>→ one incident timeline</b>
+      </div>
       <p>The useful question is rarely “did something crash?” It is “what changed around the incident, what evidence did Windows record, and which conclusions are actually supported?” CrashScope preserves sessions, incidents and nearby evidence without turning correlation into a fake root-cause claim.</p>
       <p>The product is aimed at gamers, PC enthusiasts, hardware testers and local-AI users who want useful diagnostics without another heavyweight monitoring workload or a cloud account in the failure path.</p>
     </div>
