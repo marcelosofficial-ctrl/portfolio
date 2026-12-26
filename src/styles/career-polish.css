@@ -234,3 +234,54 @@ main:has(.identity-hero) .carousel-rotation-toggle:focus-visible {
   color: #8b9498;
   font-weight: 500;
 }
+
+/* A real app icon, kept small so it does not pretend to be a screenshot. */
+.case-icon {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 0 14px;
+  border-radius: 14px;
+}
+
+/* Bars restate numbers already printed beside them. The scale is labelled in the caption. */
+.measured-bars {
+  margin-top: 22px;
+  display: grid;
+  gap: 10px;
+}
+.measured-bars > p {
+  margin: 0 0 2px;
+  max-width: 62ch;
+  color: #8f989c;
+  font-size: .84rem;
+  line-height: 1.5;
+}
+.measure-row {
+  display: grid;
+  grid-template-columns: minmax(9.5rem, 14rem) minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .75rem;
+  font-variant-numeric: slashed-zero tabular-nums;
+}
+.measure-row > span { color: #8b9498; font-weight: 500; }
+.measure-row > b { font-weight: 600; }
+.measure-track {
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, .08);
+  overflow: hidden;
+}
+.measure-track i {
+  display: block;
+  height: 100%;
+  width: var(--w);
+  border-radius: inherit;
+  background: linear-gradient(90deg, #7f9840, #d6ff57);
+}
+@media (max-width: 700px) {
+  .measure-row { grid-template-columns: 1fr auto; }
+  .measure-track { grid-column: 1 / -1; }
+}

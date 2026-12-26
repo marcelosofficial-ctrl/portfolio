@@ -2,13 +2,15 @@
 
 Written 2026-12-25, about 21:50 America/Recife (UTC-3), by CHOOM. For any future Grok, ChatGPT, Claude, or other assistant. The repository is the source of truth, not an old chat.
 
-## #1 PRIORITY — Real captures are on CrashScope, VektorDeck, and MinimalClock. RevDev stays gated.
+## #1 PRIORITY — Text pages now have diagrams that only repeat their own facts.
 
-CrashScope overview, the VektorDeck dashboard, and the MinimalClock desktop capture are on the English and Japanese pages. The VektorDeck stand-in panel is gone. Numbers in those captures are labeled as one moment, not a performance promise.
+CrashScope’s evidence section has three bars for the working-set numbers already in the table (91.71 MB, 95.36 MB, 4.96 MB). The scale is labelled 0–100 MB. The app icon sits by the title at 56px. It is not a second screenshot.
 
-Do not add `shots/revdev-dashboard.webp` to the RevDev case study. That page still says screenshots wait for the acceptance pass and sanitizing. The capture shows local paths and queue internals.
+ConfigTrace, GapTrace, and ExactArtifact each have a four-step flow copied from the paragraphs already on that page. GapTrace uses plus signs between DNS, TCP, and HTTP because the page says those probes run together, not in a line.
 
-Next visuals: diagrams that only restate text already on a page, or another capture that is already public and not behind a publication gate. Do not invent screenshots or metrics.
+`reseller.webp` and `reelshelf.webp` are 256px icons, not product screenshots. Do not use them as UI captures. ReelShelf is only a redirect to EasyFlix. RevDev’s dashboard stays unpublished on that case study.
+
+Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Do not invent metrics.
 
 ## #1 PRIORITY — Owner brief 2026-12-25 21:59 UTC-3: carousel + visual richness
 

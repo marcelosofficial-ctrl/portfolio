@@ -33,6 +33,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
   <section class="case-section wrap">
     <div class="case-section-heading"><p class="eyebrow">Engineering surface</p><h2>Small scope, explicit guarantees.</h2></div>
+    <div class="architecture-flow" aria-label="How a file or folder becomes a verification result">
+      <div class="arch-node arch-input"><span class="mono">01</span><strong>File or folder</strong><small>the artifact as it is</small></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node"><span class="mono">02</span><strong>Streaming SHA-256</strong><small>memory stays flat</small></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node"><span class="mono">03</span><strong>Sorted manifest</strong><small>unchanged content stays stable</small></div>
+      <div class="arch-arrow">→</div>
+      <div class="arch-node arch-output"><span class="mono">04</span><strong>Mismatch</strong><small>added, removed, or modified</small></div>
+    </div>
     <div class="model-grid">
       <article><span class="mono model-index">01</span><h3>Streaming hashes</h3><p>Files are hashed as streams so memory use does not scale with artifact size.</p></article>
       <article><span class="mono model-index">02</span><h3>Deterministic manifests</h3><p>Directory entries are normalized and sorted so repeated snapshots of unchanged content remain stable.</p></article>
