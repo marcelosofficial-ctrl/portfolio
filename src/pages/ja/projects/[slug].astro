@@ -345,6 +345,14 @@ const englishPath = `/projects/${slug}/`;
       <div><span>stack</span><b>{project.stack}</b></div>
       <div><span>access</span><b>{project.access}</b></div>
     </div>
+    {slug === 'rainmeter-clock' && (
+      <div class="measured-bars" aria-label="英語版と同じworking set">
+        <div class="bar-row"><span>基準</span><div class="bar" style="--w:89.02%"><i></i></div><b>57.86 MB</b></div>
+        <div class="bar-row"><span>秒なし</span><div class="bar" style="--w:92.35%"><i></i></div><b>60.03 MB</b></div>
+        <div class="bar-row"><span>秒あり</span><div class="bar" style="--w:92.63%"><i></i></div><b>60.21 MB</b></div>
+        <small>英語版と同じ測定です。目盛りは 0〜65 MB。新しい測定ではありません。</small>
+      </div>
+    )}
   </section>
 
   <section class="case-section wrap">

@@ -31,4 +31,4 @@ No private LinkedIn data was committed. LinkedIn itself was not accessed or edit
 
 1. Fetch live `main`. If newer than `54e6604`, re-read before changing anything.
 2. Owner pastes the 5-minute kit and uploads the assets. Gaps remain owner-only.
-3. Continue website polish only if a real visual or accessibility gap remains.
+3. Continue website polish only if a real visual or accessibility gap remains. ConfigTrace has bars for 4.96 / 4.99 / 0.91 MB on a labelled 0–6 MB scale. Japanese MinimalClock repeats the English working-set bars (57.86 / 60.03 / 60.21 MB, scale 0–65 MB). Do not redo those. Do not invent metrics.
