@@ -187,7 +187,12 @@ const englishPath = `/projects/${slug}/`;
   </section>
 
   <section class="case-media-section wrap" aria-label="プロジェクトの実画面・証拠">
-    {slug === 'easyflix' ? (
+    {slug === 'crashscope' ? (
+      <figure class="product-shot product-shot-wide">
+        <img src={`${baseURL}shots/crashscope-overview.webp`} alt="CrashScopeの実際の概要画面。ライブ指標と現在のワークロード" width="2560" height="1440" loading="eager" decoding="async" />
+        <figcaption><span class="mono">OVERVIEW</span><p>実際のCrashScope概要画面。ライブ指標、現在のワークロード、ローカルなエージェント状態。設定の変化は証拠であり、原因の断定ではありません。</p></figcaption>
+      </figure>
+    ) : slug === 'easyflix' ? (
       <div class="easyflix-case-media-grid">
         <figure class="case-media-card">
           <img src={`${baseURL}easyflix/home.webp`} alt="EasyFlixの実際のホーム画面" width="2047" height="1151" loading="eager" decoding="async" />
