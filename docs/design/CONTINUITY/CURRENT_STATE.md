@@ -1,13 +1,13 @@
 # Current state — career-brand project
 
-**Checkpoint date:** 2026-12-26 ~01:10 UTC-3  
-**Current status:** Live main is `6d73c46`. Optical rhythm and mobile spacing (`55bcb1c`). JA CrashScope evidence pipeline (`71b18b1`). Bento proof grids EN/JA. LinkedIn v2 overhaul is live (owner confirmed). Print stylesheet added this pass. Preservation remains `6c42fcf`. Do not invent facts.
+**Checkpoint date:** 2026-12-26 ~01:20 UTC-3  
+**Current status:** Live main is `b5ec235` plus a regenerated software-résumé PDF. The PDF is 2 pages and matches the HTML proof line. Preservation remains `6c42fcf`. Do not invent facts.
 
 ## Repositories and branches
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | 6d73c46 |
+| Live website | marcelosofficial-ctrl/portfolio | main | b5ec235 plus résumé PDF |
 | Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 |
 
 ## Completed

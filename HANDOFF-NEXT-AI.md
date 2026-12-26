@@ -21,7 +21,7 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `54d7cfb` (software-résumé proof line is live). English and Japanese software résumés repeat 266/266, 219/219, VektorDeck 1.0.0, and RevDev not released. Those facts were already in the bullets. The downloadable PDF was not regenerated. Resume chooser captions are `#8b9498`. Primary buttons ease through a middle stop. Do not redo.
+- Live head: `b5ec235`, then the software-résumé PDF. The downloadable file `public/resume/Marcelo_Ellwanger_Software_QA_Resume.pdf` was regenerated from the HTML page. It is still 2 pages. It includes the proof line and production links under `/portfolio/`. Do not redo that file unless the HTML résumé changes.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -33,5 +33,5 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `54d7cfb`, re-read before changing anything.
+1. Fetch live `main`. If newer than `b5ec235`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
