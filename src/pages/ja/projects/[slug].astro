@@ -230,6 +230,50 @@ const englishPath = `/projects/${slug}/`;
 
   <section class="case-section wrap">
     <div class="case-section-heading"><p class="eyebrow">Architecture</p><h2>境界を明確にして、何を証明できるかを残す。</h2><p>{project.architecture}</p></div>
+    {slug === 'easyflix' && (
+      <div class="architecture-flow" aria-label="ローカルファイルが画面になるまで">
+        <div class="arch-node arch-input"><span class="mono">01</span><strong>ファイル</strong><small>最終的な真実</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">02</span><strong>発見</strong><small>複数ドライブ</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">03</span><strong>状態</strong><small>ローカルSQLite</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node arch-output"><span class="mono">04</span><strong>画面</strong><small>視聴状態つきWPF</small></div>
+      </div>
+    )}
+    {slug === 'configtrace' && (
+      <div class="architecture-flow" aria-label="設定変更がジャーナルになるまで">
+        <div class="arch-node arch-input"><span class="mono">01</span><strong>スナップショット</strong><small>決定論的な記録</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">02</span><strong>差分</strong><small>意味のある値の変化</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">03</span><strong>リダクション</strong><small>privacy-aware</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node arch-output"><span class="mono">04</span><strong>JSONL</strong><small>ジャーナル</small></div>
+      </div>
+    )}
+    {slug === 'gaptrace' && (
+      <div class="architecture-flow" aria-label="並行プローブのあとで分類">
+        <div class="arch-node arch-input"><span class="mono">同時</span><strong>DNS</strong><small>名前解決</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">同時</span><strong>TCP</strong><small>到達性</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">同時</span><strong>HTTP</strong><small>アプリ層</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node arch-output"><span class="mono">その後</span><strong>分類</strong><small>短い通信断</small></div>
+      </div>
+    )}
+    {slug === 'exactartifact' && (
+      <div class="architecture-flow" aria-label="成果物が差分報告になるまで">
+        <div class="arch-node arch-input"><span class="mono">01</span><strong>ファイル</strong><small>またはフォルダ</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">02</span><strong>SHA-256</strong><small>ストリームで計算</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">03</span><strong>マニフェスト</strong><small>決定論的</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node arch-output"><span class="mono">04</span><strong>差分</strong><small>正確な報告</small></div>
+      </div>
+    )}
     <div class="architecture-note mono"><span>STATE</span><p>{project.status}</p></div>
   </section>
 

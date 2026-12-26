@@ -16,7 +16,7 @@ Diagrams that only repeat existing page facts (`c3f06f1e`):
 
 `reseller.webp` and `reelshelf.webp` are 256px icons, not product screenshots. Do not use them as UI captures. ReelShelf is only a redirect to EasyFlix. RevDev’s dashboard stays unpublished on that case study.
 
-Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Do not invent metrics. Do not redo the above.
+Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Japanese EasyFlix, ConfigTrace, GapTrace, and ExactArtifact pages now show the same kind of four-step path, using words already on those pages. Do not invent metrics. Do not redo the above.
 
 ## Where you are
 
