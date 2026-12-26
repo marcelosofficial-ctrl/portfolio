@@ -559,10 +559,19 @@ main .button.primary:hover {
   outline: 1.5px solid #d6ff57;
   outline-offset: 3px;
 }
+
+/* Side gutters so arrows never cover slide text, screenshots, or stats.
+   14px inset + 44px arrow + ≥18px gap = 76px. */
+@media (min-width: 821px) {
+  main:has(.identity-hero) .project-carousel-slide {
+    padding-left: 76px !important;
+    padding-right: 76px !important;
+  }
+}
+
+/* On phones, hide floating side arrows. Bottom bar + swipe remain. */
 @media (max-width: 820px) {
-  .carousel-side { width: 44px; height: 44px; }
-  .carousel-side-prev { left: 8px; }
-  .carousel-side-next { right: 8px; }
+  .carousel-side { display: none; }
 }
 
 
