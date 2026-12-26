@@ -633,3 +633,13 @@ a.bento-card:focus-visible { outline: 1px solid var(--accent); outline-offset: 3
 .about-factline a, .about-card a, .contact-panel a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px; }
 .about-factline a:hover, .about-card a:hover, .contact-panel a:hover { color: #edf0ec; }
 .about-factline a:focus-visible, .about-card a:focus-visible, .contact-panel a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+/* Five proof numbers: 3 on the first row, 2 on the second, instead of one leftover cell. */
+@media (min-width: 981px) {
+  main:has(.identity-hero) .identity-proof { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  main:has(.identity-hero) .identity-proof > div { grid-column: span 2; border-right: 1px solid var(--line-soft); }
+  main:has(.identity-hero) .identity-proof > div:nth-child(n+4) { grid-column: span 3; }
+  main:has(.identity-hero) .identity-proof > div:nth-child(-n+3) { border-bottom: 1px solid var(--line-soft); }
+  main:has(.identity-hero) .identity-proof > div:nth-child(3),
+  main:has(.identity-hero) .identity-proof > div:nth-child(5) { border-right: 0; }
+  main:has(.identity-hero) .identity-proof > div:nth-child(4) { padding-left: 0; }
+}
