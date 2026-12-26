@@ -232,3 +232,22 @@ Based in Japan. Open to remote and global collaboration.
 - Do not invent language names or proficiency levels.
 - Do not invent BCIT program details beyond electrical studies/training.
 - Do not combine the 2023–2025 roles into one fake employer.
+
+
+## 20. Skills evidence map
+
+Use this when a recruiter asks for proof. Each skill is tied to a public project.
+
+| Skill | Proof |
+|---|---|
+| C# / .NET | CrashScope (WPF/WebView2, 266/266 tests, 1.2.0 released) and EasyFlix (WPF/.NET 10, 219 tests, 1.4.0 released) |
+| Python | VektorDeck (FastAPI, public source 1.0.0) and Retro Game Vision (field-tested decision pipeline) |
+| Test automation | CrashScope 266/266 automated .NET tests; EasyFlix 219 automated tests |
+| Windows diagnostics | CrashScope: Event Log + WER evidence, privacy-safe support bundles |
+| React / TypeScript | CrashScope WebView2 shell and VektorDeck frontend |
+| SQLite | CrashScope, EasyFlix, and VektorDeck persistence |
+| Computer vision | Retro Game Vision: provenance-first photo-to-decision pipeline |
+| Git / GitHub Actions | Public repos with CI on CrashScope, EasyFlix, and VektorDeck |
+| Technical troubleshooting | 4,000+ electrical trade hours plus CrashScope diagnostics |
+
+Do not claim a skill that is not in this map or on the site.
