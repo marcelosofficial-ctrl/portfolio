@@ -460,3 +460,40 @@ main .project-snapshot {
   .proof-card:active { transform: none; }
 }
 
+/* Unit 49: readable primary buttons + centered nav underline */
+
+/* Primary buttons: solid readable fill by default, lime on hover.
+   Fixes case-study download buttons that had dark text on a ~4% green background. */
+.button.primary,
+.case-actions .button.primary,
+main .button.primary {
+  background: linear-gradient(180deg, #f4f3ee, #e6e4dc);
+  color: #0a0c0d;
+  border-color: transparent;
+}
+.button.primary:hover,
+.case-actions .button.primary:hover,
+main .button.primary:hover {
+  background: linear-gradient(180deg, #eaff9a, #d6ff57);
+  color: #0a0c0d;
+  border-color: transparent;
+}
+
+/* Nav underline: full width of the word, centered under it.
+   Previously right:34% left it short and shifted left of the text. */
+.site-header nav > a::after {
+  left: 0;
+  right: 0;
+  width: auto;
+  transform: none;
+  opacity: 0;
+  bottom: 2px;
+}
+.site-header nav > a:hover::after,
+.site-header nav > a[aria-current="page"]::after {
+  left: 0;
+  right: 0;
+  width: auto;
+  opacity: .9;
+}
+
