@@ -98,6 +98,15 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <div class="arch-node arch-output"><span class="mono">PROVIDERS / UI</span><strong>Desktop + ConfigTrace + dashboard</strong><small>native shell + optional context evidence + local presentation</small></div>
     </div>
     <div class="architecture-note mono"><span>RULE</span><p>The dashboard and native Desktop shell consume telemetry already produced by the central Agent. Closing the shell unloads WebView2 while the Agent can continue running; ConfigTrace remains workload-scoped and optional.</p></div>
+    <div class="pipeline-diagram mono" aria-label="Diagnostic evidence path">
+      <div class="pipe-step"><span>01</span><strong>Event Log + WER</strong><small>Windows evidence</small></div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step"><span>02</span><strong>Privacy-safe redaction</strong><small>sensitive keys removed</small></div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step"><span>03</span><strong>Local SQLite evidence</strong><small>sessions + incidents</small></div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step"><span>04</span><strong>Support bundle</strong><small>proportional conclusion</small></div>
+    </div>
   </section>
 
   <section class="case-section wrap">
