@@ -229,6 +229,26 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
         <img src={`${baseURL}shots/minimalclock-desktop.webp`} alt="Windowsデスクトップ右上のMinimalClock" width="2560" height="1440" loading="lazy" decoding="async" />
         <figcaption><span class="mono">DESKTOP</span><p>実際のデスクトップに置いたMinimalClock。壁紙は時計そのものではありません。</p></figcaption>
       </figure>
+    ) : slug === 'reseller-ai' ? (
+      <div class="revdev-visual">
+        <figure class="revdev-icon-frame">
+          <img src={`${baseURL}shots/reseller.webp`} alt="Retro Game Vision アイコン" width="96" height="96" loading="eager" />
+          <figcaption class="mono">ICON · フィールドパイプライン</figcaption>
+        </figure>
+        <div class="revdev-providers">
+          <p class="eyebrow">識別 → 価格 → 判断</p>
+          <div class="pipeline-diagram">
+            <div class="pipe-step"><strong>店頭写真</strong><small>不変の証拠</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>同一性</strong><small>プラットフォーム・版</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>市場</strong><small>適合する比較</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>判断</strong><small>BUY / RESEARCH / SKIP</small></div>
+          </div>
+          <p class="mono case-scan">公開GUIリリースなし。判断は証拠に辿れる。</p>
+        </div>
+      </div>
     ) : slug === 'revdev' ? (
       <div class="revdev-visual">
         <figure class="revdev-icon-frame">
