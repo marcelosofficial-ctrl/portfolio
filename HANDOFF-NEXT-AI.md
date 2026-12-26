@@ -55,3 +55,7 @@ Live head: `e02f9d0` — EN and JA pages open with the existing reseller icon an
 ## ConfigTrace / ExactArtifact / GapTrace diagrams (2026-12-26)
 
 Live head: `1a02fac` — EN and JA pages open with small designed pipeline diagrams that restate existing facts. No invented screenshots or metrics.
+
+## Résumé screen polish (2026-12-26)
+
+Live head: `d03a9b8` — Software/QA résumé (EN+JA) has a screen-only icon strip under the proof line. Hidden in print. No new facts.
