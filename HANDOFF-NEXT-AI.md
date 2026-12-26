@@ -51,3 +51,7 @@ Live head: `65b6f55` — EN and JA RevDev pages open with the real icon and a fi
 ## Retro Game Vision visual anchor (2026-12-26)
 
 Live head: `e02f9d0` — EN and JA pages open with the existing reseller icon and an identify → price → decide diagram. No invented GUI screenshot. Facts unchanged.
+
+## ConfigTrace / ExactArtifact / GapTrace diagrams (2026-12-26)
+
+Live head: `1a02fac` — EN and JA pages open with small designed pipeline diagrams that restate existing facts. No invented screenshots or metrics.
