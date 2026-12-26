@@ -35,3 +35,11 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 1. Fetch live `main`. If newer than `7f4bc5c`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
+
+## Carousel arrow gutters (2026-12-26)
+
+Live head: `b0a0ba4` — side arrows no longer overlap slide content.
+- ≥821px: `.project-carousel-slide` gets 76px side padding (14 + 44 + ≥18 gap).
+- ≤820px: floating side arrows hidden; bottom prev/next, dots, PAUSE, and swipe remain.
+- EN = JA (shared CSS). Arrow look, focus, aria, keyboard, and auto-rotation unchanged.
+- `npm run build:verify` NOT RUN in this environment (Node 20 only; Astro requires ≥22.23.4).
