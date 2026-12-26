@@ -630,6 +630,6 @@ main .button.primary:hover {
 .identity-proof a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
 a.bento-card { color: inherit; text-decoration: none; }
 a.bento-card:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
-.about-factline a, .about-card a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px; }
-.about-factline a:hover, .about-card a:hover { color: #edf0ec; }
-.about-factline a:focus-visible, .about-card a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+.about-factline a, .about-card a, .contact-panel a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.about-factline a:hover, .about-card a:hover, .contact-panel a:hover { color: #edf0ec; }
+.about-factline a:focus-visible, .about-card a:focus-visible, .contact-panel a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
