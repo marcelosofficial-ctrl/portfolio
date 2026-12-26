@@ -620,3 +620,4 @@ main .button.primary:hover {
   a { color: #000; text-decoration: underline; }
   .case-section { break-inside: avoid; }
 }
+.case-scan { margin: .8rem 0 0; font-size: .7rem; letter-spacing: .12em; color: #8b9498; text-transform: uppercase; }
