@@ -283,3 +283,10 @@ This uses only facts from the live site. Do not add a current employer or a job 
 10. Optional: paste the current-status line and the contact line into About or the intro.
 
 After pasting, check that the LinkedIn profile matches the live site. Do not invent titles, dates, or credentials.
+
+
+## 23. Visual QA status (2026-12-25)
+
+Unit 49 (live): primary buttons are readable by default; nav underline sits under each word.
+Unit 50 (this run): secondary buttons have explicit light text and a visible border; focus rings confirmed on buttons.
+Owner visual check of CrashScope download button and top nav underlines is the remaining confirmation.
