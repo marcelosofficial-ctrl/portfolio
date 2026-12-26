@@ -21,6 +21,8 @@ JA CrashScope has the icon. EN CrashScope has the evidence chip row.
 
 Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Do not invent metrics.
 
+MinimalClock now has working-set bars for 57.86 / 60.03 / 60.21 MB. The scale is labelled 0–65 MB. RevDev’s English page has a three-step path (surface → Dev Relay → state outside the chat) and still has no screenshot. Bar captions are `#8b9498`. Do not redo this.
+
 ## Where you are
 
 - Public repo: `marcelosofficial-ctrl/portfolio`

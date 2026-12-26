@@ -575,5 +575,9 @@ main .button.primary:hover {
 .measured-bars .bar-row { display: grid; grid-template-columns: 140px 1fr 70px; gap: 12px; align-items: center; font-size: .78rem; }
 .measured-bars .bar { height: 6px; background: #1c2224; border-radius: 99px; overflow: hidden; }
 .measured-bars .bar i { display: block; height: 100%; width: var(--w, 0); background: #d6ff57; }
-.measured-bars small { color: #6d7672; font-size: .68rem; }
+.measured-bars small { color: #8b9498; font-weight: 500; font-size: .75rem; line-height: 1.45; }
+@media (max-width: 700px) {
+  .measured-bars .bar-row { grid-template-columns: 1fr auto; }
+  .measured-bars .bar { grid-column: 1 / -1; }
+}
 
