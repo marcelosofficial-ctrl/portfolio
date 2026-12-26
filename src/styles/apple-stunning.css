@@ -404,3 +404,14 @@ main .project-snapshot {
   }
 }
 
+/* Unit 44: project card press and clearer focus */
+.project-grid > .project:active { transform: scale(.985); }
+.project-grid > .project:focus-visible {
+  outline: 1px solid #d6ff57;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-grid > .project:active { transform: none; }
+}
+
