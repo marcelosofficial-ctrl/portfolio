@@ -63,3 +63,7 @@ Live head: `d03a9b8` — Software/QA résumé (EN+JA) has a screen-only icon str
 ## Contact path cues (2026-12-26)
 
 Live head: `55e6de4` — EN and JA Contact path cards show a small existing project icon. Facts and links unchanged.
+
+## EasyFlix high-res + hero (2026-12-26)
+
+Live head: `8b24b83` — home.webp and library.webp are now 3838×2158 WebP from verified Drive originals. Declared dimensions and JA captions match. Hero is a framed Home showcase + chip strip. Details unchanged (no high-res original). build:verify NOT RUN (Node 20 only).
