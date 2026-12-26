@@ -21,7 +21,7 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `25046ca` (About page proof is linked). The 266/266, 219 and 1.0.0 cards open the same pages as the homepage. The current-work line and the 4,000-hour fact do the same. Japanese uses the Japanese pages. Do not redo.
+- Live head: `0577ddb`, then résumé project titles are links. They open the case study that already explains that project. RevDev opens the “not released” part. Printed résumés keep the same words and do not append the URL. The downloadable software PDF was not rebuilt. Do not redo.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -33,5 +33,5 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `25046ca`, re-read before changing anything.
+1. Fetch live `main`. If newer than `0577ddb`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.

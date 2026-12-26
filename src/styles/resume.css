@@ -541,4 +541,19 @@
     word-break: normal !important;
     text-align: left !important;
   }
+  html body main#main-content .resume-page .resume-section article strong a {
+    color: #111 !important;
+    text-decoration: none !important;
+  }
+}
+
+.resume-section article strong a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .16em;
+}
+.resume-section article strong a:hover { color: #edf6d4; }
+.resume-section article strong a:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
 }
