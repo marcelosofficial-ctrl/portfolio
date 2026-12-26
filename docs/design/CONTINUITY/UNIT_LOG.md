@@ -54,5 +54,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 48 | Case-study and proof card press | LIVE — main 0a22cbb | UNIT_48_CASE_STUDY_PROOF_PRESS_2026-12-25.md |
 | 49 | Readable primary buttons and centered nav underline | LIVE — main 7a37682 | UNIT_49_BUTTON_NAV_UNDERLINE_2026-12-25.md |
 | 50 | Readable secondary buttons and focus safety | LIVE — main 6801f56 | UNIT_50_SECONDARY_BUTTONS_2026-12-25.md |
+| 51 | Language toggle and résumé toolbar focus | LIVE — main 6827fa7 | UNIT_51_FOCUS_RINGS_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.

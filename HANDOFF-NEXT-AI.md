@@ -7,8 +7,7 @@ Written 2026-12-25, about 21:50 America/Recife (UTC-3), by CHOOM. For any future
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head when this note was written: `31546eb2526e3c418274f5dea4a428599717fa35` — docs: record Unit 50 and visual QA status (2026-12-26 00:49 UTC = 21:49 UTC-3).
-- Code commit just before that note: `6801f56ea2d3a20e526c1608653921d87ae04aa6` — polish: readable secondary buttons and focus safety (Unit 50).
+- Live head when this note was last updated: see newest commit. Unit 51 code is `6827fa7` — a11y: focus rings on language toggle and resume toolbar.
 - Existing continuity file: `docs/design/CONTINUITY/START_HERE.md` on `main`. It already names `main` at `6801f56` and Units 26–50. If live `main` moved after this note, the live head wins.
 - Older design branch `design/career-brand-refresh-2026-12-24` tip `b8a0eb94edb30594aaff50733b17e927a0d49589` is historical. Current polish is landing on `main`. Do not restart work from the old design branch.
 
