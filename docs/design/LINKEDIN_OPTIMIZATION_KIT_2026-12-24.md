@@ -140,3 +140,8 @@ The supplied profile URL could not be opened via public lookup. Search surfaced 
 - Project proof inventory: https://github.com/marcelosofficial-ctrl/portfolio/blob/design/career-brand-refresh-2026-12-24/docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md
 
 **Owner boundary:** This is a review-ready package. LinkedIn itself has not been accessed, edited, saved or published.
+
+---
+
+**Updated 2026-12-25:** The full 5-minute copy-paste overhaul (synced to live site and GitHub) is in `docs/design/LINKEDIN_5MIN_OVERHAUL_2026-12-25.md`. Assets are in `docs/design/linkedin-assets/`.
+
