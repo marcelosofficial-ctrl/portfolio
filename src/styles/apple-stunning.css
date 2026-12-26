@@ -497,3 +497,21 @@ main .button.primary:hover {
   opacity: .9;
 }
 
+/* Unit 50: secondary button contrast + focus safety */
+.button:not(.primary),
+.case-actions .button:not(.primary) {
+  color: #e8ebe8;
+  background: linear-gradient(180deg, rgba(255,255,255,.05), transparent 50%), rgba(20, 24, 26, .85);
+  border-color: rgba(255,255,255,.16);
+}
+.button:not(.primary):hover,
+.case-actions .button:not(.primary):hover {
+  color: #f4f6f4;
+  border-color: rgba(214,255,87,.45);
+}
+.button:focus-visible,
+.case-actions .button:focus-visible {
+  outline: 1.5px solid #d6ff57;
+  outline-offset: 3px;
+}
+
