@@ -388,3 +388,19 @@ main .project-snapshot {
 .resume-download:active { transform: scale(.98); }
 .carousel-dot:focus-visible { outline: 1px solid #d6ff57; outline-offset: 3px; }
 
+/* Unit 43: brand press + reduced-motion for recent press states */
+.brand:active { transform: scale(.98); }
+.brand:focus-visible { outline: 1px solid #d6ff57; outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header nav a:active,
+  .language-toggle:active,
+  .brand:active,
+  .resume-toolbar a:active,
+  .resume-toolbar button:active,
+  .resume-download:active,
+  .footer a:active {
+    transform: none;
+  }
+}
+
