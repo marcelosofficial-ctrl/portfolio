@@ -267,3 +267,19 @@ Open to remote and global roles. Happy to share more detail on any of the projec
 ```
 
 This uses only facts from the live site. Do not add a current employer or a job title that is not on the site.
+
+
+## 22. Recommended application order
+
+1. Upload the cover PNG (docs/design/linkedin-cover-2026-12-25.png).
+2. Paste the headline.
+3. Paste the About (full version).
+4. Add the Featured items (portfolio, CrashScope, EasyFlix, VektorDeck) with the captions from section 15.
+5. Add the Projects (CrashScope, EasyFlix, VektorDeck, Retro Game Vision, RevDev) with the blurbs from section 14.
+6. Add Skills in the order from section 6.
+7. Leave Experience dates and official employer names blank until you have them. Do not invent them.
+8. Add Education only as far as the kit supports (BCIT electrical studies/training). Do not invent program details.
+9. Do not add Languages until you confirm the exact languages and levels.
+10. Optional: paste the current-status line and the contact line into About or the intro.
+
+After pasting, check that the LinkedIn profile matches the live site. Do not invent titles, dates, or credentials.
