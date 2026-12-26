@@ -24,6 +24,24 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
+  <section class="case-section wrap case-media-section" aria-label="GapTrace visual">
+    <div class="revdev-visual">
+      <div class="revdev-providers">
+        <p class="eyebrow">PROBE → RECORD → CLASSIFY</p>
+        <div class="pipeline-diagram">
+          <div class="pipe-step"><strong>DNS</strong><small>resolve</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>TCP</strong><small>reach</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>HTTP</strong><small>respond</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>CSV evidence</strong><small>micro-outage</small></div>
+        </div>
+        <p class="mono case-scan">Short gaps that ordinary “is the internet working?” tests miss.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="case-section wrap">
     <div class="bento-proof" aria-label="GapTrace proof at a glance">
       <article class="bento-card bento-focal">

@@ -24,6 +24,24 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
+  <section class="case-section wrap case-media-section" aria-label="ConfigTrace visual">
+    <div class="revdev-visual">
+      <div class="revdev-providers">
+        <p class="eyebrow">SNAPSHOT → DIFF → JOURNAL</p>
+        <div class="pipeline-diagram">
+          <div class="pipe-step"><strong>Snapshot</strong><small>deterministic</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Field diff</strong><small>semantic</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Redaction</strong><small>sensitive keys</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>JSONL journal</strong><small>event-driven</small></div>
+        </div>
+        <p class="mono case-scan">Standalone evidence provider. Off by default. Process-isolated.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="case-section wrap">
     <div class="bento-proof" aria-label="ConfigTrace proof at a glance">
       <article class="bento-card bento-focal">

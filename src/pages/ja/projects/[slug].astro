@@ -249,6 +249,54 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
           <p class="mono case-scan">公開GUIリリースなし。判断は証拠に辿れる。</p>
         </div>
       </div>
+    ) : slug === 'configtrace' ? (
+      <div class="revdev-visual">
+        <div class="revdev-providers">
+          <p class="eyebrow">スナップショット → 差分 → ジャーナル</p>
+          <div class="pipeline-diagram">
+            <div class="pipe-step"><strong>スナップショット</strong><small>決定論的</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>フィールド差分</strong><small>意味のある</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>リダクション</strong><small>機密キー</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>JSONL</strong><small>イベント駆動</small></div>
+          </div>
+          <p class="mono case-scan">独立した証拠プロバイダー。デフォルトオフ。プロセス分離。</p>
+        </div>
+      </div>
+    ) : slug === 'exactartifact' ? (
+      <div class="revdev-visual">
+        <div class="revdev-providers">
+          <p class="eyebrow">ハッシュ → マニフェスト → 一致</p>
+          <div class="pipeline-diagram">
+            <div class="pipe-step"><strong>ストリーム</strong><small>SHA-256</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>マニフェスト</strong><small>決定論的</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>比較</strong><small>正確な不一致</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>報告</strong><small>CLI + WPF</small></div>
+          </div>
+          <p class="mono case-scan">これは本当にテストした成果物か。</p>
+        </div>
+      </div>
+    ) : slug === 'gaptrace' ? (
+      <div class="revdev-visual">
+        <div class="revdev-providers">
+          <p class="eyebrow">プローブ → 記録 → 分類</p>
+          <div class="pipeline-diagram">
+            <div class="pipe-step"><strong>DNS</strong><small>解決</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>TCP</strong><small>到達</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>HTTP</strong><small>応答</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>CSV証拠</strong><small>瞬断</small></div>
+          </div>
+          <p class="mono case-scan">通常の接続確認では見逃す短いギャップ。</p>
+        </div>
+      </div>
     ) : slug === 'revdev' ? (
       <div class="revdev-visual">
         <figure class="revdev-icon-frame">

@@ -24,6 +24,24 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
+  <section class="case-section wrap case-media-section" aria-label="ExactArtifact visual">
+    <div class="revdev-visual">
+      <div class="revdev-providers">
+        <p class="eyebrow">HASH → MANIFEST → MATCH</p>
+        <div class="pipeline-diagram">
+          <div class="pipe-step"><strong>Stream</strong><small>SHA-256</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Manifest</strong><small>deterministic</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Compare</strong><small>exact mismatch</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Report</strong><small>CLI + WPF</small></div>
+        </div>
+        <p class="mono case-scan">Is this exactly the artifact I tested?</p>
+      </div>
+    </div>
+  </section>
+
   <section class="case-section wrap">
     <div class="bento-proof" aria-label="ExactArtifact proof at a glance">
       <article class="bento-card bento-focal">
