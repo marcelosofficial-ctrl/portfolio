@@ -625,3 +625,6 @@ main .button.primary:hover {
 .case-scan a:hover { color: #edf0ec; }
 .case-scan a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
 #problem, #architecture, #evidence, #workflow, #boundary, #shipped { scroll-margin-top: 88px; }
+.identity-proof a { color: inherit; text-decoration: none; display: block; }
+.identity-proof a:hover strong { color: var(--accent); }
+.identity-proof a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }

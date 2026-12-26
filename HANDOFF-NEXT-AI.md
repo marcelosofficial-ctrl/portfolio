@@ -21,7 +21,7 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `afdd5ff` (path labels are jump links). Each word goes to a section already on that page. RevDev’s last word still says Not released. The landing spot sits below the header. Do not redo.
+- Live head: `0ae6db0`, then the homepage proof numbers are links. 266/266 and 219 jump to the evidence sections. 1.3 opens CrashScope. 1.0 opens VektorDeck. 4,000+ opens the support résumé. Japanese uses the Japanese pages. Do not redo.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -33,5 +33,5 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `afdd5ff`, re-read before changing anything.
+1. Fetch live `main`. If newer than `0ae6db0`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
