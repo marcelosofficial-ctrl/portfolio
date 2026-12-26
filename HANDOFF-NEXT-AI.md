@@ -1,10 +1,15 @@
 # HANDOFF FOR THE NEXT AI — Website Polish
 
-Written 2026-12-25, about 21:50 America/Recife (UTC-3), by CHOOM. Updated 2026-12-25 ~23:00 UTC-3. For any future Grok, ChatGPT, Claude, or other assistant. The repository is the source of truth, not an old chat.
+Written 2026-12-25, about 21:50 America/Recife (UTC-3), by CHOOM. Updated 2026-12-25 ~23:25 UTC-3. For any future Grok, ChatGPT, Claude, or other assistant. The repository is the source of truth, not an old chat.
 
-## #1 PRIORITY — DONE (carousel + captures + diagrams)
+## #1 PRIORITY — DONE (carousel + captures + diagrams + resume/swipe)
 
-Carousel auto-rotation, bottom arrows/dots/PAUSE/keyboard, and real middle-left/middle-right side arrows are restored on EN and JA (`d3f94e7b`). Live verification in this session: auto-rotation advances slides, side arrows exist, JA toggle and sides present.
+Carousel auto-rotation, bottom arrows/dots/PAUSE/keyboard, and real middle-left/middle-right side arrows are restored on EN and JA (`d3f94e7b`).
+
+**Bug A and Bug B fixed in `0707fe9`:**
+- Auto-rotation now resumes after pointer clicks on arrows or dots. Hover pause only when `(hover: hover) and (pointer: fine)`. Focus pause only for `:focus-visible`. Sticky touch hover no longer kills the timer.
+- Touch swipe now dispatches a `carousel-go` CustomEvent handled by the controller, so the capture-phase click swallower no longer blocks slide changes.
+- Side arrows are 44×44 on desktop and mobile.
 
 Real product captures are shown:
 - CrashScope overview (`74a70986`)
@@ -14,18 +19,20 @@ Diagrams that only repeat existing page facts (`c3f06f1e`):
 - CrashScope: three bars for working-set numbers already in the table (91.71 MB, 95.36 MB, 4.96 MB). Scale labelled 0–100 MB. App icon by title.
 - ConfigTrace, GapTrace, ExactArtifact: four-step flows copied from their own text.
 
+JA CrashScope now shows the same app icon by the title. EN CrashScope problem section has a small chip row that restates the four evidence sources already named in the paragraph (hardware state, application events, Windows Error Reporting, reboot history) converging on one incident timeline.
+
 `reseller.webp` and `reelshelf.webp` are 256px icons, not product screenshots. Do not use them as UI captures. ReelShelf is only a redirect to EasyFlix. RevDev’s dashboard stays unpublished on that case study.
 
-Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Japanese pages for EasyFlix, ConfigTrace, GapTrace, ExactArtifact, CrashScope, VektorDeck, RevDev, the retro pipeline, and MinimalClock now show a short path using words already on those pages. Do not invent metrics. Do not redo the above.
+Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Do not invent metrics. Do not redo the above.
 
-Desktop menu: inactive Work/About/Résumé/Contact words were `#737c80` (about 4.52:1). They are now `#8b9498` (about 6.23:1). The current page stays `#edf0ec` with a full-width underline. Buttons use `white-space: nowrap`. Measured at 390px: no sideways scroll and no wrapped button labels. Primary buttons stay the light fill. This was measured, not an owner sign-off.
+Desktop menu: inactive Work/About/Résumé/Contact words are `#8b9498`. Buttons use `white-space: nowrap`. Primary buttons stay the light fill. This was measured, not an owner sign-off.
 
 ## Where you are
 
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `c3f06f1e` (diagrams). Continuity files updated in later commits.
+- Live head: `0707fe9` (carousel resume + swipe + JA icon + EN chips).
 - Existing continuity: `docs/design/CONTINUITY/START_HERE.md` and `CURRENT_STATE.md` on `main`.
 - Older design branch `design/career-brand-refresh-2026-12-24` tip `b8a0eb94edb30594aaff50733b17e927a0d49589` is historical. Current polish is landing on `main`. Do not restart work from the old design branch.
 
@@ -55,8 +62,8 @@ LinkedIn archive: first installment email is login-gated, expires ~21:07 UTC-3 o
 
 ## Exact next steps
 
-1. Fetch live `main`. If it is newer than the last diagram commit, read the newest commits and this file before changing anything.
+1. Fetch live `main`. If it is newer than `0707fe9`, read the newest commits and this file before changing anything.
 2. Confirm `preservation/production-2026-12-24` is still `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
-3. Continue small verified polish units on `main` only if a real visual or accessibility gap remains. Button and nav measurement on 2026-12-25 ~23:20 UTC-3: primary buttons keep the light fill, secondary buttons stay readable, inactive desktop nav is `#8b9498`, current-page underline spans the word, and buttons do not wrap at 390px. Owner visual look is still welcome. Do not redo that pass unless a new page fails.
+3. Continue small verified polish units on `main` only if a real visual or accessibility gap remains. Owner visual check still open for buttons and underlines.
 4. Keep the LinkedIn kit current, but leave owner gaps marked until the owner or a sanitized export confirms them.
 5. Commit a short checkpoint after each unit: what changed, SHA, what is next.
