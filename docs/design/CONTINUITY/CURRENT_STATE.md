@@ -7,7 +7,7 @@
 
 | Purpose | Repository | Branch | Expected ref |
 |---|---|---|---|
-| Live website | marcelosofficial-ctrl/portfolio | main | b5ec235 plus résumé PDF |
+| Live website | marcelosofficial-ctrl/portfolio | main | 2b33f88 |
 | Frozen source snapshot | marcelosofficial-ctrl/portfolio | preservation/production-2026-12-24 | 6c42fcf4e03fc57c50c2e5ad89bef642b9289c95 |
 
 ## Completed
