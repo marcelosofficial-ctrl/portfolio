@@ -229,6 +229,28 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
         <img src={`${baseURL}shots/minimalclock-desktop.webp`} alt="Windowsデスクトップ右上のMinimalClock" width="2560" height="1440" loading="lazy" decoding="async" />
         <figcaption><span class="mono">DESKTOP</span><p>実際のデスクトップに置いたMinimalClock。壁紙は時計そのものではありません。</p></figcaption>
       </figure>
+    ) : slug === 'revdev' ? (
+      <div class="revdev-visual">
+        <figure class="revdev-icon-frame">
+          <img src={`${baseURL}shots/revdev-icon.webp`} alt="RevDevアイコン" width="96" height="96" loading="eager" />
+          <figcaption class="mono">ICON · コントロールサーフェス</figcaption>
+        </figure>
+        <div class="revdev-providers">
+          <p class="eyebrow">5製品 · 1つの操作面</p>
+          <div class="pipeline-diagram">
+            <div class="pipe-step"><strong>ExactArtifact</strong><small>整合性</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>GapTrace</strong><small>ネットワーク</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>VektorDeck</strong><small>ローカルAI</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>CrashScope</strong><small>診断</small></div>
+            <span class="pipe-arrow">→</span>
+            <div class="pipe-step"><strong>EasyFlix</strong><small>メディア</small></div>
+          </div>
+          <p class="mono case-scan">UIは状態を示す。Dev Relayがguardedな作業を実行。公開リリースなし。</p>
+        </div>
+      </div>
     ) : (
       <div class="case-media-card case-evidence-console mono" aria-label="設計・検証状態">
         <div><span>PROJECT</span><b>{project.title}</b></div>
