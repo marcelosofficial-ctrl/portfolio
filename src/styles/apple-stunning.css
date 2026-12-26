@@ -433,3 +433,14 @@ main .project-snapshot {
   outline-offset: 2px;
 }
 
+/* Unit 47: carousel arrow press and clearer focus */
+.carousel-arrow:active { transform: scale(.96); }
+.carousel-arrow:focus-visible {
+  outline: 1px solid #d6ff57;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-arrow:active { transform: none; }
+}
+
