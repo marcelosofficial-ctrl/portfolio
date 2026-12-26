@@ -581,3 +581,13 @@ main .button.primary:hover {
   .measured-bars .bar { grid-column: 1 / -1; }
 }
 
+
+.bento-proof { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 12px; margin: 1.5rem 0; }
+.bento-card { background: #0e1214; border: 1px solid rgba(255,255,255,.08); border-radius: 16px; padding: 1.1rem 1rem; display: flex; flex-direction: column; gap: 6px; transition: transform .25s cubic-bezier(.23,1,.32,1), border-color .25s ease; }
+.bento-card:hover { transform: translateY(-2px); border-color: rgba(214,255,87,.35); }
+.bento-focal { grid-column: span 1; }
+.bento-card strong { font-size: 1.35rem; letter-spacing: -.02em; }
+.bento-card small { color: #8b9498; font-size: .72rem; }
+@media (max-width: 820px) { .bento-proof { grid-template-columns: 1fr 1fr; } .bento-focal { grid-column: span 2; } }
+@media (prefers-reduced-motion: reduce) { .bento-card { transition: none; } .bento-card:hover { transform: none; } }
+
