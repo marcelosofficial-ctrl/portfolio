@@ -4,6 +4,8 @@ The GitHub repository is the persistent source of truth. Do not depend on an old
 
 ## 1. Live refs first
 
+Fetch live `main` before any change. Last known head: `6d73c46` (2026-12-26). Preservation remains `6c42fcf`.
+
 Repository: https://github.com/marcelosofficial-ctrl/portfolio
 
 - Production: `main` at `c3f06f1e` (Apple-stunning live + Units 26–51 + carousel restored + real captures + diagrams that restate existing facts + paste-ready LinkedIn kit)

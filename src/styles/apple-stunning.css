@@ -612,3 +612,11 @@ main .button.primary:hover {
 @media (prefers-reduced-motion: reduce) {
   .bento-card:active { transform: none; }
 }
+
+/* Print / copy ergonomics */
+@media print {
+  .site-header, .site-footer, .carousel-controls, .skip-link, .language-toggle { display: none !important; }
+  body { background: #fff; color: #111; }
+  a { color: #000; text-decoration: underline; }
+  .case-section { break-inside: avoid; }
+}
