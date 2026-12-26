@@ -23,7 +23,7 @@ Carousel, captures, diagrams, scroll reveals and fact-only bars are on main as p
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `6767ea4` (About proof row is live). English and Japanese About show 266/266, 219 tests, and VektorDeck 1.0.0 before the story. Those numbers were already in the achievements. Do not redo that row.
+- Live head: `7e3b340`, then the Contact proof row. English and Japanese Contact repeat the panel: CrashScope 1.2.0 released / 1.3 in development, EasyFlix 1.4.0 released, RevDev active. Do not add test counts here. They are not on this page. Do not redo the row.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
