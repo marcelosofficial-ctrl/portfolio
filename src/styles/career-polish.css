@@ -235,6 +235,21 @@ main:has(.identity-hero) .carousel-rotation-toggle:focus-visible {
   font-weight: 500;
 }
 
+/* Button labels stay on one line. The pages already fit at phone width. */
+.button {
+  white-space: nowrap;
+}
+
+/* Inactive menu words were only just readable. Current page stays brighter. */
+@media (min-width: 821px) {
+  .site-header nav a:not([aria-current="page"]) {
+    color: #8b9498;
+  }
+  .site-header nav a[aria-current="page"] {
+    color: #edf0ec;
+  }
+}
+
 /* A real app icon, kept small so it does not pretend to be a screenshot. */
 .case-icon {
   display: block;

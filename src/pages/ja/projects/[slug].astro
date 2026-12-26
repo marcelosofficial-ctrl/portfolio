@@ -274,6 +274,63 @@ const englishPath = `/projects/${slug}/`;
         <div class="arch-node arch-output"><span class="mono">04</span><strong>差分</strong><small>正確な報告</small></div>
       </div>
     )}
+    {slug === 'crashscope' && (
+      <div class="architecture-flow" aria-label="CrashScopeを構成するもの">
+        <div class="arch-node"><span class="mono">UI</span><strong>シェル</strong><small>WPF / WebView2</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">記録</span><strong>インシデント</strong><small>永続</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">収集</span><strong>Event Log</strong><small>WER</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">計測</span><strong>テレメトリ</strong><small>ハードウェア</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">共有</span><strong>バンドル</strong><small>プライバシーを考慮</small></div>
+      </div>
+    )}
+    {slug === 'vektordeck' && (
+      <div class="architecture-flow" aria-label="VektorDeckの分離">
+        <div class="arch-node arch-input"><span class="mono">01</span><strong>UI</strong><small>React / TypeScript</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">02</span><strong>API</strong><small>loopback のみ</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">03</span><strong>サービス</strong><small>Python</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node arch-output"><span class="mono">04</span><strong>記録</strong><small>SQLite とログ</small></div>
+      </div>
+    )}
+    {slug === 'revdev' && (
+      <div class="architecture-flow" aria-label="操作面と実行の分離">
+        <div class="arch-node arch-input"><span class="mono">UI</span><strong>操作面</strong><small>実行権限はない</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node"><span class="mono">実行</span><strong>Dev Relay</strong><small>guarded execution</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node arch-output"><span class="mono">外</span><strong>再開できる状態</strong><small>Git と exact results</small></div>
+      </div>
+    )}
+    {slug === 'reseller-ai' && (
+      <div class="architecture-flow" aria-label="写真から判断まで">
+        <div class="arch-node arch-input"><span class="mono">01</span><strong>写真</strong><small>店頭</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">02</span><strong>現物</strong><small>状態</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">03</span><strong>識別</strong><small>情報</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">04</span><strong>市場</strong><small>証拠</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node arch-output"><span class="mono">05</span><strong>判断</strong><small>BUY / RESEARCH / SKIP</small></div>
+      </div>
+    )}
+    {slug === 'rainmeter-clock' && (
+      <div class="architecture-flow" aria-label="MinimalClockの範囲">
+        <div class="arch-node"><span class="mono">01</span><strong>文字</strong><small>タイポグラフィ</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">02</span><strong>設定</strong><small>最小限</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node"><span class="mono">03</span><strong>性能</strong><small>実測</small></div>
+        <div class="arch-arrow">+</div>
+        <div class="arch-node arch-output"><span class="mono">04</span><strong>配布</strong><small>パッケージ</small></div>
+      </div>
+    )}
     <div class="architecture-note mono"><span>STATE</span><p>{project.status}</p></div>
   </section>
 

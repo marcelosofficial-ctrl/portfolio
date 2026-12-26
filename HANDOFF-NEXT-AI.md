@@ -16,7 +16,9 @@ Diagrams that only repeat existing page facts (`c3f06f1e`):
 
 `reseller.webp` and `reelshelf.webp` are 256px icons, not product screenshots. Do not use them as UI captures. ReelShelf is only a redirect to EasyFlix. RevDev’s dashboard stays unpublished on that case study.
 
-Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Japanese EasyFlix, ConfigTrace, GapTrace, and ExactArtifact pages now show the same kind of four-step path, using words already on those pages. Do not invent metrics. Do not redo the above.
+Next: another visual that restates existing page text, or a capture that is already public and not behind a publication gate. Japanese pages for EasyFlix, ConfigTrace, GapTrace, ExactArtifact, CrashScope, VektorDeck, RevDev, the retro pipeline, and MinimalClock now show a short path using words already on those pages. Do not invent metrics. Do not redo the above.
+
+Desktop menu: inactive Work/About/Résumé/Contact words were `#737c80` (about 4.52:1). They are now `#8b9498` (about 6.23:1). The current page stays `#edf0ec` with a full-width underline. Buttons use `white-space: nowrap`. Measured at 390px: no sideways scroll and no wrapped button labels. Primary buttons stay the light fill. This was measured, not an owner sign-off.
 
 ## Where you are
 
@@ -55,6 +57,6 @@ LinkedIn archive: first installment email is login-gated, expires ~21:07 UTC-3 o
 
 1. Fetch live `main`. If it is newer than the last diagram commit, read the newest commits and this file before changing anything.
 2. Confirm `preservation/production-2026-12-24` is still `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
-3. Continue small verified polish units on `main` only if a real visual or accessibility gap remains. Owner visual check still open: primary and secondary buttons on CrashScope, EasyFlix, and the homepage, plus the Work/About/Résumé/Contact underlines.
+3. Continue small verified polish units on `main` only if a real visual or accessibility gap remains. Button and nav measurement on 2026-12-25 ~23:20 UTC-3: primary buttons keep the light fill, secondary buttons stay readable, inactive desktop nav is `#8b9498`, current-page underline spans the word, and buttons do not wrap at 390px. Owner visual look is still welcome. Do not redo that pass unless a new page fails.
 4. Keep the LinkedIn kit current, but leave owner gaps marked until the owner or a sanitized export confirms them.
 5. Commit a short checkpoint after each unit: what changed, SHA, what is next.
