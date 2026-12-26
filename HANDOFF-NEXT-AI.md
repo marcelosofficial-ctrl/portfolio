@@ -59,3 +59,7 @@ Live head: `1a02fac` — EN and JA pages open with small designed pipeline diagr
 ## Résumé screen polish (2026-12-26)
 
 Live head: `d03a9b8` — Software/QA résumé (EN+JA) has a screen-only icon strip under the proof line. Hidden in print. No new facts.
+
+## Contact path cues (2026-12-26)
+
+Live head: `55e6de4` — EN and JA Contact path cards show a small existing project icon. Facts and links unchanged.
