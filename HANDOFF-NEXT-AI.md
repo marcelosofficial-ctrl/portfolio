@@ -47,3 +47,7 @@ Live head: `b0a0ba4` — side arrows no longer overlap slide content.
 ## RevDev visual anchor (2026-12-26)
 
 Live head: `65b6f55` — EN and JA RevDev pages open with the real icon and a five-provider diagram. No `shots/revdev-dashboard.webp`. Facts unchanged.
+
+## Retro Game Vision visual anchor (2026-12-26)
+
+Live head: `e02f9d0` — EN and JA pages open with the existing reseller icon and an identify → price → decide diagram. No invented GUI screenshot. Facts unchanged.
