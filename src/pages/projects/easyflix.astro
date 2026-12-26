@@ -9,7 +9,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <h1>EasyFlix <em>1.4</em></h1>
       <p class="case-copy">A polished Windows media library that turns legally acquired movie, TV and anime files into a streaming-style experience while keeping the filesystem authoritative and the original media untouched.</p>
       <div class="case-actions"><a class="button" href="#workflow">Explore the product</a><a class="button" href="https://github.com/marcelosofficial-ctrl/EasyFlix" target="_blank" rel="noreferrer">View source</a><a class="button primary" href="https://github.com/marcelosofficial-ctrl/EasyFlix/releases/download/v1.4.0/EasyFlix-Setup-1.4.0.exe" target="_blank" rel="noreferrer">Download 1.4.0</a></div>
-      <p class="mono case-scan" aria-label="Page path">Problem · Architecture · Proof</p>
+      <p class="mono case-scan" aria-label="Page path"><a href="#problem">Problem</a> · <a href="#workflow">Architecture</a> · <a href="#evidence">Proof</a></p>
       <p class="case-copy">The installer is not code-signed, so Windows may show a SmartScreen warning. SHA-256 checksums are on the release page.</p>
     </div>
     <div class="case-status-panel mono" aria-label="EasyFlix 1.4 project status">
@@ -48,7 +48,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </div>
   </section>
 
-  <section class="case-section wrap case-intro-grid">
+  <section class="case-section wrap case-intro-grid" id="problem">
     <div><p class="eyebrow">The idea</p><h2>A personal media library that feels like a product.</h2></div>
     <div class="case-long-copy">
       <p>My media collection already lived across several drives. I did not want another system that required reorganizing everything into a proprietary folder structure just to get a clean interface.</p>
@@ -123,7 +123,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </div>
   </section>
 
-  <section class="case-section wrap">
+  <section class="case-section wrap" id="evidence">
     <div class="case-section-heading"><p class="eyebrow">Engineering evidence</p><h2>A polished interface backed by release discipline.</h2><p>EasyFlix 1.4.0 is publicly released under MIT from a privacy-sanitized clean-history source snapshot. The release passed the full 219-test suite and Release build, and the installer/portable artifacts were re-downloaded from GitHub and hash-verified after publication.</p></div>
     <div class="rules-table">
       <div class="rule-row"><span>TEST SUITE</span><strong>219 / 219 automated .NET tests</strong><b>PASS</b></div>

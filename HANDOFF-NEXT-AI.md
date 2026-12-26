@@ -21,7 +21,7 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `ec28aef` (general and support résumé proof lines are live). They only repeat numbers already on those pages. The software PDF was not changed. CSP from `bf2dd3d` is live. Do not redo the lines.
+- Live head: `a0dbd61`, then the path labels are links. Each word jumps to a section already on that page. RevDev’s last word still says Not released and jumps to that boundary. Do not redo.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -33,5 +33,5 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `ec28aef`, re-read before changing anything.
+1. Fetch live `main`. If newer than `a0dbd61`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.

@@ -11,7 +11,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <a class="button primary" href="https://github.com/marcelosofficial-ctrl/ConfigTrace/releases/download/v1.0.1/ConfigTrace-1.0.1-win-x64.zip" target="_blank" rel="noreferrer">Download 1.0.1 ↗</a>
         <a class="button" href="https://github.com/marcelosofficial-ctrl/ConfigTrace" target="_blank" rel="noreferrer">Open repository ↗</a>
       </div>
-      <p class="mono case-scan" aria-label="Page path">Boundary · Journal · Measured</p>
+      <p class="mono case-scan" aria-label="Page path"><a href="#problem">Boundary</a> · <a href="#architecture">Journal</a> · <a href="#evidence">Measured</a></p>
     </div>
 
     <div class="case-status-panel mono" aria-label="ConfigTrace release and resource snapshot">
@@ -49,7 +49,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <section class="case-section wrap case-intro-grid">
+  <section class="case-section wrap case-intro-grid" id="problem">
     <div><p class="eyebrow">The design choice</p><h2>Keep the evidence provider independent from the product consuming it.</h2></div>
     <div class="case-long-copy">
       <p>ConfigTrace is useful on its own, and CrashScope 1.2 includes ConfigTrace 1.0.1 as its optional external configuration-evidence provider. The integration boundary is process isolation plus schema-versioned JSON/JSONL contracts rather than a direct Rust/C# ABI.</p>
@@ -57,7 +57,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <section class="case-section wrap">
+  <section class="case-section wrap" id="architecture">
     <div class="case-section-heading"><p class="eyebrow">Semantic evidence</p><h2>Record meaningful state changes, not raw filesystem noise.</h2></div>
     <div class="architecture-flow" aria-label="How a configuration change becomes a journal record">
       <div class="arch-node arch-input"><span class="mono">01</span><strong>Snapshot</strong><small>SHA-256 and a stable path</small></div>
@@ -76,7 +76,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <section class="case-section wrap">
+  <section class="case-section wrap" id="evidence">
     <div class="field-grid">
       <div class="case-section-heading"><p class="eyebrow">Validated integration overhead</p><h2>Small enough to stay a sidecar.</h2><p>These figures come from CrashScope 1.1's final active provider validation sample, not a universal performance claim.</p></div>
       <div class="field-console mono">

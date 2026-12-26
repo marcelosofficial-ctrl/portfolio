@@ -621,3 +621,7 @@ main .button.primary:hover {
   .case-section { break-inside: avoid; }
 }
 .case-scan { margin: .8rem 0 0; font-size: .75rem; font-weight: 500; letter-spacing: .12em; color: #8b9498; text-transform: uppercase; }
+.case-scan a { color: inherit; text-decoration: none; }
+.case-scan a:hover { color: #edf0ec; }
+.case-scan a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+#problem, #architecture, #evidence, #workflow, #boundary, #shipped { scroll-margin-top: 88px; }

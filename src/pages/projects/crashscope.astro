@@ -14,7 +14,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         <a class="button" href="https://github.com/marcelosofficial-ctrl/CrashScope" target="_blank" rel="noreferrer">View source ↗</a>
         <a class="button" href="#evidence">Validation evidence ↓</a>
       </div>
-      <p class="mono case-scan" aria-label="Page path">Problem · Architecture · Proof</p>
+      <p class="mono case-scan" aria-label="Page path"><a href="#problem">Problem</a> · <a href="#architecture">Architecture</a> · <a href="#evidence">Proof</a></p>
       <p class="case-copy">The installer is not code-signed, so Windows may show a SmartScreen warning. SHA-256 checksums are listed below and on the release page.</p>
     </div>
     <div class="case-status-panel mono" aria-label="CrashScope release status">
@@ -64,7 +64,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </div>
   </section>
 
-  <section class="case-section wrap case-intro-grid">
+  <section class="case-section wrap case-intro-grid" id="problem">
     <div><p class="eyebrow">The problem</p><h2>A crash message is not a diagnosis.</h2></div>
     <div class="case-long-copy">
       <p>I started CrashScope after repeatedly dealing with game, GPU and workload failures where Windows had useful evidence, but it was scattered across hardware state, application events, Windows Error Reporting and reboot history.</p>

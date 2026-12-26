@@ -11,7 +11,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <a class="button primary" href="https://github.com/marcelosofficial-ctrl/ExactArtifact" target="_blank" rel="noreferrer">Open repository ↗</a>
         <a class="button" href="https://github.com/marcelosofficial-ctrl/ExactArtifact/releases/download/v1.0.0/ExactArtifact-1.0.0-win-x64.zip" target="_blank" rel="noreferrer">Download 1.0.0 ↗</a>
       </div>
-      <p class="mono case-scan" aria-label="Page path">Problem · Manifest · 22/22</p>
+      <p class="mono case-scan" aria-label="Page path"><a href="#problem">Problem</a> · <a href="#architecture">Manifest</a> · <a href="#evidence">22/22</a></p>
     </div>
 
     <div class="case-status-panel mono" aria-label="ExactArtifact release snapshot">
@@ -49,7 +49,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <section class="case-section wrap case-intro-grid">
+  <section class="case-section wrap case-intro-grid" id="problem">
     <div><p class="eyebrow">The problem</p><h2>Artifact identity should be evidence, not a filename.</h2></div>
     <div class="case-long-copy">
       <p>Installers, model files, archives and build outputs can keep the same name while their contents change. ExactArtifact gives those handoffs a deterministic integrity layer through streamed hashes and manifests.</p>
@@ -57,7 +57,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <section class="case-section wrap">
+  <section class="case-section wrap" id="architecture">
     <div class="case-section-heading"><p class="eyebrow">Engineering surface</p><h2>Small scope, explicit guarantees.</h2></div>
     <div class="architecture-flow" aria-label="How a file or folder becomes a verification result">
       <div class="arch-node arch-input"><span class="mono">01</span><strong>File or folder</strong><small>the artifact as it is</small></div>
@@ -76,7 +76,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <section class="case-section wrap">
+  <section class="case-section wrap" id="evidence">
     <div class="field-grid">
       <div class="case-section-heading"><p class="eyebrow">Release evidence</p><h2>The packaged artifact is part of the test surface.</h2><p>The 1.0 candidate was rebuilt, tested, packaged, hashed and then smoke-tested from the release archive rather than assuming a successful source build was enough.</p></div>
       <div class="field-console mono" aria-label="ExactArtifact release evidence">

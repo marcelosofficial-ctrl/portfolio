@@ -9,7 +9,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <h1>MinimalClock</h1>
       <p class="case-copy">A small desktop utility I wanted for my own Windows setup that became an exercise in finishing a focused tool properly: restrained architecture, persistent settings, measurable performance, validation and release packaging.</p>
       <div class="case-actions"><a class="button primary" href="https://github.com/marcelosofficial-ctrl/MinimalClock/releases/download/1.0.0/MinimalClock_1.0.0.rmskin" target="_blank" rel="noreferrer">Download 1.0.0 ↗</a><a class="button" href="https://github.com/marcelosofficial-ctrl/MinimalClock" target="_blank" rel="noreferrer">Open repository ↗</a><a class="button" href="#evidence">See measured overhead ↓</a></div>
-      <p class="mono case-scan" aria-label="Page path">Design · Measured · Shipped</p>
+      <p class="mono case-scan" aria-label="Page path"><a href="#problem">Design</a> · <a href="#evidence">Measured</a> · <a href="#shipped">Shipped</a></p>
     </div>
 
     <div class="case-status-panel clock-status-panel mono" aria-label="MinimalClock release and performance snapshot">
@@ -60,7 +60,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </figure>
   </section>
 
-  <section class="case-section wrap case-intro-grid">
+  <section class="case-section wrap case-intro-grid" id="problem">
     <div><p class="eyebrow">The design choice</p><h2>Use the smallest runtime that solves the job.</h2></div>
     <div class="case-long-copy">
       <p>The desktop version only needs local time, text rendering and a small settings surface. Rainmeter already provides those capabilities, so embedding a browser runtime or desktop framework would add memory use and complexity without improving the core job.</p>
@@ -99,7 +99,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </div>
   </section>
 
-  <section class="case-section case-closing wrap">
+  <section class="case-section case-closing wrap" id="shipped">
     <p class="eyebrow">Shipped utility</p>
     <h2>A tiny project that still has architecture, benchmarks, CI and a release path.</h2>
     <p>The point of MinimalClock is not complexity. It shows that even a one-purpose desktop tool can be finished with measurable non-functional requirements and a clean technical boundary.</p>

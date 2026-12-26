@@ -158,6 +158,18 @@ export function getStaticPaths() {
 const slug = Astro.params.slug as string;
 const project = projects[slug];
 const englishPath = `/projects/${slug}/`;
+const scanParts: Record<string, [string, string, string]> = {
+  crashscope: ['課題', '構造', '266/266'],
+  easyflix: ['課題', '手順', '219'],
+  vektordeck: ['課題', '構造', 'CI 63'],
+  revdev: ['課題', '構造', '未公開'],
+  'reseller-ai': ['課題', '構造', 'フィールド件数'],
+  configtrace: ['境界', '記録', '測定'],
+  gaptrace: ['課題', 'プローブ', '測定'],
+  exactartifact: ['課題', '照合', '22'],
+  'rainmeter-clock': ['設計', '測定', '公開']
+};
+const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
 ---
 <BaseLayout
   locale="ja"
@@ -178,17 +190,7 @@ const englishPath = `/projects/${slug}/`;
         <a class="button" href={englishPath} lang="en" hreflang="en">English case study ↗</a>
         <a class="button" href="/ja/#work">プロジェクト一覧 ↑</a>
       </div>
-      <p class="mono case-scan" aria-label="ページの道筋">{
-        slug === 'crashscope' ? '課題 · 構造 · 266/266' :
-        slug === 'easyflix' ? '課題 · 手順 · 219' :
-        slug === 'vektordeck' ? '課題 · 構造 · CI 63' :
-        slug === 'revdev' ? '課題 · 構造 · 未公開' :
-        slug === 'reseller-ai' ? '課題 · 構造 · フィールド件数' :
-        slug === 'configtrace' ? '境界 · 記録 · 測定' :
-        slug === 'gaptrace' ? '課題 · プローブ · 測定' :
-        slug === 'exactartifact' ? '課題 · 照合 · 22' :
-        '設計 · 測定 · 公開'
-      }</p>
+      <p class="mono case-scan" aria-label="ページの道筋"><a href="#problem">{scan[0]}</a> · <a href="#architecture">{scan[1]}</a> · <a href="#evidence">{scan[2]}</a></p>
       {project.note && (<p class="case-copy">{project.note}</p>)}
     </div>
     <div class="case-status-panel mono" aria-label={`${project.title} プロジェクト状態`}>
@@ -352,12 +354,12 @@ const englishPath = `/projects/${slug}/`;
     </section>
   )}
 
-  <section class="case-section wrap case-intro-grid">
+  <section class="case-section wrap case-intro-grid" id="problem">
     <div><p class="eyebrow">課題</p><h2>実際の問題を、検証可能なシステムにする。</h2></div>
     <div class="case-long-copy"><p>{project.problem}</p><p>{project.description}</p></div>
   </section>
 
-  <section class="case-section wrap">
+  <section class="case-section wrap" id="architecture">
     <div class="case-section-heading"><p class="eyebrow">Architecture</p><h2>境界を明確にして、何を証明できるかを残す。</h2><p>{project.architecture}</p></div>
     {slug === 'easyflix' && (
       <div class="architecture-flow" aria-label="ローカルファイルが画面になるまで">
@@ -474,7 +476,7 @@ const englishPath = `/projects/${slug}/`;
     <div class="architecture-note mono"><span>STATE</span><p>{project.status}</p></div>
   </section>
 
-  <section class="case-section wrap">
+  <section class="case-section wrap" id="evidence">
     <div class="case-section-heading"><p class="eyebrow">Evidence</p><h2>「まだ証明できない」ことも状態として残す。</h2><p>{project.evidence}</p></div>
     <div class="field-console mono">
       <div><span>project</span><b>{project.title}</b></div>
