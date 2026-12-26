@@ -515,3 +515,16 @@ main .button.primary:hover {
   outline-offset: 3px;
 }
 
+/* Unit 51: language toggle and resume toolbar focus */
+.language-toggle:focus-visible {
+  outline: 1.5px solid #d6ff57;
+  outline-offset: 4px;
+  border-radius: 999px;
+}
+.resume-toolbar a:focus-visible,
+.resume-toolbar button:focus-visible,
+.resume-download:focus-visible {
+  outline: 1.5px solid #d6ff57;
+  outline-offset: 3px;
+}
+
