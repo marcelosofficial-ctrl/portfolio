@@ -598,3 +598,17 @@ main .button.primary:hover {
 .pipe-step small { color: #8b9498; font-size: .7rem; }
 .pipe-arrow { color: #d6ff57; font-size: 1.1rem; }
 
+
+/* Optical rhythm — case pages */
+.case-long-copy p { line-height: 1.68; max-width: 68ch; }
+.case-section-heading h2 { letter-spacing: -0.025em; line-height: 1.12; }
+.bento-card:active { transform: scale(0.985); }
+@media (max-width: 720px) {
+  .case-section { padding-top: 56px; padding-bottom: 56px; }
+  .case-long-copy p { line-height: 1.72; }
+  .bento-card strong { font-size: 1.2rem; }
+  .pipeline-diagram { gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bento-card:active { transform: none; }
+}
