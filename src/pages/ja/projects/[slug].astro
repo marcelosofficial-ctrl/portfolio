@@ -393,17 +393,28 @@ const englishPath = `/projects/${slug}/`;
       </div>
     )}
     {slug === 'crashscope' && (
-      <div class="architecture-flow" aria-label="CrashScopeを構成するもの">
-        <div class="arch-node"><span class="mono">UI</span><strong>シェル</strong><small>WPF / WebView2</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">記録</span><strong>インシデント</strong><small>永続</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">収集</span><strong>Event Log</strong><small>WER</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">計測</span><strong>テレメトリ</strong><small>ハードウェア</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">共有</span><strong>バンドル</strong><small>プライバシーを考慮</small></div>
-      </div>
+      <>
+        <div class="architecture-flow" aria-label="CrashScopeを構成するもの">
+          <div class="arch-node"><span class="mono">UI</span><strong>シェル</strong><small>WPF / WebView2</small></div>
+          <div class="arch-arrow">+</div>
+          <div class="arch-node"><span class="mono">記録</span><strong>インシデント</strong><small>永続</small></div>
+          <div class="arch-arrow">+</div>
+          <div class="arch-node"><span class="mono">収集</span><strong>Event Log</strong><small>WER</small></div>
+          <div class="arch-arrow">+</div>
+          <div class="arch-node"><span class="mono">計測</span><strong>テレメトリ</strong><small>ハードウェア</small></div>
+          <div class="arch-arrow">+</div>
+          <div class="arch-node"><span class="mono">共有</span><strong>バンドル</strong><small>プライバシーを考慮</small></div>
+        </div>
+        <div class="pipeline-diagram mono" aria-label="診断証拠の流れ">
+          <div class="pipe-step"><span>01</span><strong>Event Log + WER</strong><small>Windowsの証拠</small></div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step"><span>02</span><strong>プライバシーを考慮した編集</strong><small>機微なキーを除去</small></div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step"><span>03</span><strong>ローカルSQLite証拠</strong><small>セッションとインシデント</small></div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step"><span>04</span><strong>サポートバンドル</strong><small>証拠に比例した結論</small></div>
+        </div>
+      </>
     )}
     {slug === 'vektordeck' && (
       <div class="architecture-flow" aria-label="VektorDeckの分離">
