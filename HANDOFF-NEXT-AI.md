@@ -23,7 +23,7 @@ Carousel, captures, diagrams, scroll reveals and fact-only bars are on main as p
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `7e3b340`, then the Contact proof row. English and Japanese Contact repeat the panel: CrashScope 1.2.0 released / 1.3 in development, EasyFlix 1.4.0 released, RevDev active. Do not add test counts here. They are not on this page. Do not redo the row.
+- Live head: `78c931c` (Contact proof row). English and Japanese Contact repeat the panel: CrashScope 1.2.0 released / 1.3 in development, EasyFlix 1.4.0 released, RevDev active. Do not add test counts here. They are not on this page. Do not redo the row.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -35,6 +35,6 @@ Carousel, captures, diagrams, scroll reveals and fact-only bars are on main as p
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `6767ea4`, re-read before changing anything.
+1. Fetch live `main`. If newer than `78c931c`, re-read before changing anything.
 2. Owner pastes the LinkedIn kit and uploads the assets. Gaps remain owner-only.
 3. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots. Japanese pages for the four smaller tools, the retro pipeline, and RevDev now have the same four-card proof row. English RevDev and the retro case study have it too. RevDev still says it is not released. The retro cards repeat the field counts already in the status panel and say the public demo is runnable. Do not redo those cards.
