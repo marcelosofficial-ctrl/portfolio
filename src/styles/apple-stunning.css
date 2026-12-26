@@ -423,3 +423,13 @@ main .project-snapshot {
   .contact a:active { opacity: 1; }
 }
 
+/* Unit 46: restore focus on carousel pause and refine skip link */
+.carousel-rotation-toggle:focus-visible {
+  outline: 1px solid #d6ff57;
+  outline-offset: 3px;
+}
+.skip-link:focus {
+  outline: 2px solid #0a0c0d;
+  outline-offset: 2px;
+}
+
