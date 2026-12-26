@@ -415,3 +415,11 @@ main .project-snapshot {
   .project-grid > .project:active { transform: none; }
 }
 
+/* Unit 45: contact link press and focus */
+.contact a:focus-visible { outline: 1px solid #d6ff57; outline-offset: 4px; }
+.contact a:active { opacity: .7; }
+
+@media (prefers-reduced-motion: reduce) {
+  .contact a:active { opacity: 1; }
+}
+
