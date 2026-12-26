@@ -2,6 +2,14 @@
 
 Written 2026-12-25, about 21:50 America/Recife (UTC-3), by CHOOM. For any future Grok, ChatGPT, Claude, or other assistant. The repository is the source of truth, not an old chat.
 
+## #1 PRIORITY — Owner brief 2026-12-25 21:59 UTC-3: carousel + visual richness
+
+Read **`docs/design/OWNER_BRIEF_CAROUSEL_AND_VISUALS_2026-12-25.md`** before any other polish. Added by CHOOM on 2026-12-25 ~22:10 UTC-3, after Unit 51 (`6827fa7`, note `46eda1e`).
+
+- Carousel auto-rotation is broken because the controller in `src/layouts/BaseLayout.astro` was lost: `fab1af8` deleted the 949-line layout and `1b657a2` restored a 469-line older copy without the controller (last good copy: `b4fafb9`). Bottom arrows, dots, PAUSE, keyboard and timer are unwired on EN and JA.
+- The right-middle arrow is the decorative `.carousel-peek::after` chevron (`src/styles/apple-motion.css` ~602–604 / ~655–659, `pointer-events: none`), so clicks fall through to the slide `<a>` and open the project. Replace it with real semi-transparent middle-left and middle-right prev/next buttons.
+- Then add real visuals to text-heavy project pages, starting with CrashScope (`src/pages/projects/crashscope.astro`, 0 images today), following `docs/design/APPLE_INSPIRED_WEBSITE_MASTER_BRIEF.md` and the vendored taste/emil skills.
+
 ## Where you are
 
 - Public repo: `marcelosofficial-ctrl/portfolio`
@@ -47,6 +55,6 @@ LinkedIn archive status as of about 21:40 UTC-3 on 2026-12-25: the first install
 1. Fetch live `main`. If it is newer than `31546eb2`, read the newest commits and unit notes before changing anything.
 2. Read `docs/design/CONTINUITY/START_HERE.md` and this file.
 3. Confirm `preservation/production-2026-12-24` is still `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
-4. Continue small verified polish units on `main` only if a real visual or accessibility gap remains. Owner visual check still open: primary and secondary buttons on CrashScope, EasyFlix, and the homepage, plus the Work/About/Résumé/Contact underlines.
+4. After the #1 priority above: continue small verified polish units on `main` only if a real visual or accessibility gap remains. Owner visual check still open: primary and secondary buttons on CrashScope, EasyFlix, and the homepage, plus the Work/About/Résumé/Contact underlines.
 5. Keep the LinkedIn kit current, but leave owner gaps marked until the owner or a sanitized export confirms them.
 6. Commit a short checkpoint after each unit: what changed, SHA, what is next.
