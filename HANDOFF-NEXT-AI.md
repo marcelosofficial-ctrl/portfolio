@@ -37,4 +37,4 @@ Carousel, captures, diagrams, scroll reveals and fact-only bars are on main as p
 
 1. Fetch live `main`. If newer than `0348b18`, re-read before changing anything.
 2. Owner pastes the LinkedIn kit and uploads the assets. Gaps remain owner-only.
-3. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
+3. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots. Japanese pages for the four smaller tools, the retro pipeline, and RevDev now have the same four-card proof row. English RevDev and the retro case study have it too. RevDev still says it is not released. The retro cards repeat the field counts already in the status panel and say the public demo is runnable. Do not redo those cards.

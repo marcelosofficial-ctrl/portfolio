@@ -226,7 +226,7 @@ const englishPath = `/projects/${slug}/`;
     )}
   </section>
 
-  {(slug === 'crashscope' || slug === 'easyflix' || slug === 'vektordeck') && (
+  {(slug === 'crashscope' || slug === 'easyflix' || slug === 'vektordeck' || slug === 'configtrace' || slug === 'gaptrace' || slug === 'exactartifact' || slug === 'rainmeter-clock' || slug === 'reseller-ai' || slug === 'revdev') && (
     <section class="case-section wrap">
       <div class="bento-proof" aria-label="公開済みの数値">
         {slug === 'crashscope' && (
@@ -263,6 +263,78 @@ const englishPath = `/projects/${slug}/`;
             <article class="bento-card"><span class="mono">CI</span><strong>63</strong><small>テスト合格</small></article>
             <article class="bento-card"><span class="mono">スタック</span><strong>FastAPI</strong><small>React · TypeScript</small></article>
             <article class="bento-card"><span class="mono">モデル</span><strong>ローカル</strong><small>ループバック</small></article>
+          </>
+        )}
+        {slug === 'configtrace' && (
+          <>
+            <article class="bento-card bento-focal">
+              <span class="mono">リリース</span>
+              <h3>1.0.1 · Rust</h3>
+              <p>決定論的スナップショット、意味のある差分、リダクション、JSONL。平均ワーキングセット 4.96 MB。測定CPU 0%。</p>
+            </article>
+            <article class="bento-card"><span class="mono">メモリ</span><strong>4.96 MB</strong><small>平均ワーキングセット</small></article>
+            <article class="bento-card"><span class="mono">CPU</span><strong>0%</strong><small>測定平均</small></article>
+            <article class="bento-card"><span class="mono">状態</span><strong>1.0.1</strong><small>公開済み</small></article>
+          </>
+        )}
+        {slug === 'gaptrace' && (
+          <>
+            <article class="bento-card bento-focal">
+              <span class="mono">リリース</span>
+              <h3>1.0.0 · Go</h3>
+              <p>DNS、TCP、HTTP を同時に記録。ピークワーキングセット 16.2 MB。検証CPU 0.016 秒。</p>
+            </article>
+            <article class="bento-card"><span class="mono">メモリ</span><strong>16.2 MB</strong><small>ピーク</small></article>
+            <article class="bento-card"><span class="mono">CPU</span><strong>0.016 s</strong><small>検証ラン</small></article>
+            <article class="bento-card"><span class="mono">プローブ</span><strong>DNS</strong><small>TCP · HTTP · 同時</small></article>
+          </>
+        )}
+        {slug === 'exactartifact' && (
+          <>
+            <article class="bento-card bento-focal">
+              <span class="mono">リリース</span>
+              <h3>1.0.0 · C# / .NET</h3>
+              <p>22 自動テストを通過。ストリーミング SHA-256。CLI と WPF。</p>
+            </article>
+            <article class="bento-card"><span class="mono">テスト</span><strong>22</strong><small>通過</small></article>
+            <article class="bento-card"><span class="mono">ハッシュ</span><strong>SHA-256</strong><small>ストリーミング</small></article>
+            <article class="bento-card"><span class="mono">画面</span><strong>WPF</strong><small>CLI もあり</small></article>
+          </>
+        )}
+        {slug === 'rainmeter-clock' && (
+          <>
+            <article class="bento-card bento-focal">
+              <span class="mono">リリース</span>
+              <h3>1.0.0 · Rainmeter</h3>
+              <p>秒なしの CPU 0.0086%。追加ワーキングセットは約 2.17〜2.35 MB。ネットワーク計測なし。</p>
+            </article>
+            <article class="bento-card"><span class="mono">CPU</span><strong>0.0086%</strong><small>秒なし</small></article>
+            <article class="bento-card"><span class="mono">メモリ</span><strong>2.17 MB</strong><small>〜 2.35 MB 追加</small></article>
+            <article class="bento-card"><span class="mono">通信</span><strong>なし</strong><small>ネットワーク計測なし</small></article>
+          </>
+        )}
+        {slug === 'reseller-ai' && (
+          <>
+            <article class="bento-card bento-focal">
+              <span class="mono">フィールド</span>
+              <h3>検証済み · GUI なし</h3>
+              <p>公開 GUI はありません。フィールド側の件数は、正規アイテム 750+、現物観測 1,000+、市場観測 1,800+。</p>
+            </article>
+            <article class="bento-card"><span class="mono">アイテム</span><strong>750+</strong><small>正規</small></article>
+            <article class="bento-card"><span class="mono">現物</span><strong>1,000+</strong><small>観測</small></article>
+            <article class="bento-card"><span class="mono">市場</span><strong>1,800+</strong><small>観測</small></article>
+          </>
+        )}
+        {slug === 'revdev' && (
+          <>
+            <article class="bento-card bento-focal">
+              <span class="mono">状態</span>
+              <h3>開発中 · 公開なし</h3>
+              <p>受け入れは未完了です。公開リリースはありません。画面は操作面、実行は Dev Relay です。</p>
+            </article>
+            <article class="bento-card"><span class="mono">画面</span><strong>.NET 8</strong><small>WPF</small></article>
+            <article class="bento-card"><span class="mono">実行</span><strong>Dev Relay</strong><small>guarded</small></article>
+            <article class="bento-card"><span class="mono">公開</span><strong>なし</strong><small>受け入れ未完了</small></article>
           </>
         )}
       </div>
