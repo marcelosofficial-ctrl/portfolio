@@ -12,14 +12,16 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <p class="mono case-scan" aria-label="Page path"><a href="#problem">Problem</a> · <a href="#workflow">Architecture</a> · <a href="#evidence">Proof</a></p>
       <p class="case-copy">The installer is not code-signed, so Windows may show a SmartScreen warning. SHA-256 checksums are on the release page.</p>
     </div>
-    <div class="case-status-panel mono" aria-label="EasyFlix 1.4 project status">
-      <div class="case-status-head"><span>PROJECT / STATE</span><b>1.4.0 RELEASED</b></div>
-      <div class="case-status-row"><span>Platform</span><strong>WPF · .NET 10</strong></div>
-      <div class="case-status-row"><span>Model</span><strong>LOCAL-FIRST</strong></div>
-      <div class="case-status-row"><span>Tests</span><strong>219 / 219 PASS</strong></div>
-      <div class="case-status-row"><span>Build</span><strong>0 WARNINGS · 0 ERRORS</strong></div>
-      <div class="case-status-row"><span>Artifact</span><strong>SINGLE-FILE WIN-X64</strong></div>
-      <div class="case-status-foot"><span class="status-dot">PUBLIC RELEASED · MIT RELEASE LIVE</span></div>
+        <figure class="easyflix-hero-showcase">
+      <img src={baseURL + 'easyflix/home.webp'} alt="EasyFlix Home — real high-resolution capture" width="3838" height="2158" loading="eager" decoding="async" />
+      <figcaption class="mono">HOME · 3838×2158</figcaption>
+    </figure>
+    <div class="easyflix-chip-strip mono" aria-label="EasyFlix 1.4 status">
+      <span>1.4.0 RELEASED</span>
+      <span>WPF · .NET 10</span>
+      <span>219/219 TESTS</span>
+      <span>LOCAL-FIRST</span>
+      <span>0 WARNINGS</span>
     </div>
   </section>
 
