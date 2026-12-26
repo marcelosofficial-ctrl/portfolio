@@ -677,3 +677,19 @@ a.bento-card:focus-visible { outline: 1px solid var(--accent); outline-offset: 3
   .revdev-icon-frame { justify-self: center; }
 }
 
+
+/* Screen-only résumé polish */
+.screen-only { display: flex; }
+@media print { .screen-only { display: none !important; } }
+.resume-icon-strip {
+  gap: 8px;
+  margin: .6rem 0 1rem;
+  align-items: center;
+}
+.resume-icon-strip img {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  opacity: .9;
+}
+
