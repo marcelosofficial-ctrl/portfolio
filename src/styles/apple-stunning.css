@@ -444,3 +444,19 @@ main .project-snapshot {
   .carousel-arrow:active { transform: none; }
 }
 
+/* Unit 48: case-study link and proof card press */
+.case-study a:active,
+.proof-card:active {
+  transform: scale(.985);
+}
+.case-study a:focus-visible,
+.proof-card:focus-visible {
+  outline: 1px solid #d6ff57;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-study a:active,
+  .proof-card:active { transform: none; }
+}
+
