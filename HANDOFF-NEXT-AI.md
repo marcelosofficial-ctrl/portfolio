@@ -67,3 +67,7 @@ Live head: `55e6de4` — EN and JA Contact path cards show a small existing proj
 ## EasyFlix high-res + hero (2026-12-26)
 
 Live head: `8b24b83` — home.webp and library.webp are now 3838×2158 WebP from verified Drive originals. Declared dimensions and JA captions match. Hero is a framed Home showcase + chip strip. Details unchanged (no high-res original). build:verify NOT RUN (Node 20 only).
+
+## Phase 2 Liquid Glass + audit log (2026-12-26)
+
+Live head: `e7b71a3` — EasyFlix showcase uses Liquid Glass (with fallbacks). Audit log started at docs/design/PHASE2_SITEWIDE_AUDIT_2026-12-26.md. Full site-wide screenshot pass and other hero judgments still open.
