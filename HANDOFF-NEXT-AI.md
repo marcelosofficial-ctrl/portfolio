@@ -2,6 +2,12 @@
 
 Written 2026-12-25, about 21:50 America/Recife (UTC-3), by CHOOM. For any future Grok, ChatGPT, Claude, or other assistant. The repository is the source of truth, not an old chat.
 
+## #1 PRIORITY — Carousel restored. Next is CrashScope visuals.
+
+The carousel controller is back on both homepages, and the middle arrows are real buttons. Verified locally: side next/prev, bottom next, dots, PAUSE, Japanese next, and auto-rotation from CrashScope to EasyFlix in about 7 seconds. The side arrows do not open the project. The old decorative chevron is hidden.
+
+Next: the visual-richness pass in `docs/design/OWNER_BRIEF_CAROUSEL_AND_VISUALS_2026-12-25.md`, starting with a real CrashScope screenshot in the case-study hero. Do not invent screenshots or metrics.
+
 ## #1 PRIORITY — Owner brief 2026-12-25 21:59 UTC-3: carousel + visual richness
 
 Read **`docs/design/OWNER_BRIEF_CAROUSEL_AND_VISUALS_2026-12-25.md`** before any other polish. Added by CHOOM on 2026-12-25 ~22:10 UTC-3, after Unit 51 (`6827fa7`, note `46eda1e`).
