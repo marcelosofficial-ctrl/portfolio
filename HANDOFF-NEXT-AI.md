@@ -21,7 +21,7 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `a703529`, then the homepage proof row is balanced. On a wide screen the five numbers sit as three, then two. Phones stay two columns. Do not redo.
+- Live head: `7f4bc5c` (homepage proof row is balanced). On a wide screen the five numbers sit as three, then two. Phones stay two columns. Do not redo.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -33,5 +33,5 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `a703529`, re-read before changing anything.
+1. Fetch live `main`. If newer than `7f4bc5c`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
