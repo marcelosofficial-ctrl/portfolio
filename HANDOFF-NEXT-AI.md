@@ -21,7 +21,7 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `c3e6290` (homepage proof numbers are links). 266/266 and 219 jump to the evidence sections. 1.3 opens CrashScope. 1.0 opens VektorDeck. 4,000+ opens the support résumé. Japanese uses the Japanese pages. Do not redo.
+- Live head: `ca3cde8`, then the About page proof is linked too. The 266/266, 219 and 1.0.0 cards open the same pages as the homepage. The current-work line and the 4,000-hour fact do the same. Japanese uses the Japanese pages. Do not redo.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -33,5 +33,5 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `c3e6290`, re-read before changing anything.
+1. Fetch live `main`. If newer than `ca3cde8`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
