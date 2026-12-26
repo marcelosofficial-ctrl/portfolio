@@ -6,7 +6,7 @@ The GitHub repository is the persistent source of truth. Do not depend on an old
 
 Repository: https://github.com/marcelosofficial-ctrl/portfolio
 
-- Production: `main` at `358928b` (Apple-stunning live + Units 26–46 + extended paste-ready LinkedIn kit)
+- Production: `main` at `97ee042` (Apple-stunning live + Units 26–47 + extended paste-ready LinkedIn kit)
 - Frozen source snapshot: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`
 - Design notes branch: `design/career-brand-refresh-2026-12-24` (merged to main as 10c255f; deploy 51852505764 succeeded)
 
@@ -17,7 +17,7 @@ Production `main` at `0dcc4c8a91c141cc79503d7e95937dd424c6b0dc`.
 
 Website polish is LIVE. Contrast fixes, slashed zeros, hanging English quotes, restored focus rings, status chips, hiring lines and synced 2-page résumé PDF are all deployed.
 
-Apple-stunning layer (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking, 60fps compositor motion, scroll progress line) is live on main. Reduced-transparency fallback is in place. Skip-to-content link added in 533a8ec (hidden until keyboard focus). Unit 33 adds smooth in-page scroll (reduced-motion keeps instant), display-type legibility, and a header glass settle. Unit 34 styles the real mobile menu button and expands the language toggle hit area. Unit 35 locks scroll and dims the page when the mobile menu is open. Unit 36 closes the menu on outside click and moves focus into the first link. Unit 37 adds a current-page marker and press state. Unit 38 adds a short entrance animation. Unit 39 adds a soft sheet shadow and a clearer focus ring. Unit 40 adds a press state and a clearer focus ring. Unit 41 adds a press state and a clearer active language. Unit 42 adds press and focus for footer, résumé toolbar, and carousel dots. Unit 43 adds brand press/focus and reduced-motion coverage for recent press states. A paste-ready LinkedIn kit is in `docs/design/LINKEDIN_PASTE_READY_2026-12-25.md` (now with Projects, short About, and Featured captions). Unit 44 adds project-card press and a clearer focus outline. Unit 45 adds contact-link press and focus. Unit 46 restores a lime focus ring on the carousel pause control and refines the skip-link focus. The LinkedIn kit now also has a skills evidence map.
+Apple-stunning layer (selective Liquid Glass on header + mobile nav, tactile buttons, optical tracking, 60fps compositor motion, scroll progress line) is live on main. Reduced-transparency fallback is in place. Skip-to-content link added in 533a8ec (hidden until keyboard focus). Unit 33 adds smooth in-page scroll (reduced-motion keeps instant), display-type legibility, and a header glass settle. Unit 34 styles the real mobile menu button and expands the language toggle hit area. Unit 35 locks scroll and dims the page when the mobile menu is open. Unit 36 closes the menu on outside click and moves focus into the first link. Unit 37 adds a current-page marker and press state. Unit 38 adds a short entrance animation. Unit 39 adds a soft sheet shadow and a clearer focus ring. Unit 40 adds a press state and a clearer focus ring. Unit 41 adds a press state and a clearer active language. Unit 42 adds press and focus for footer, résumé toolbar, and carousel dots. Unit 43 adds brand press/focus and reduced-motion coverage for recent press states. A paste-ready LinkedIn kit is in `docs/design/LINKEDIN_PASTE_READY_2026-12-25.md` (now with Projects, short About, and Featured captions). Unit 44 adds project-card press and a clearer focus outline. Unit 45 adds contact-link press and focus. Unit 46 restores a lime focus ring on the carousel pause control and refines the skip-link focus. Unit 47 adds press and focus for the carousel arrows. The LinkedIn kit now also has a recruiter first-message template.
 
 LinkedIn was never edited by this project. Materials are ready in the LinkedIn kit for the owner to apply.
 
@@ -40,4 +40,4 @@ Owner applies the paste-ready LinkedIn kit (`docs/design/LINKEDIN_PASTE_READY_20
 ## 6. Durable memory
 
 - Design brief, cross-platform spec, proof inventory, unit reports and continuity docs under `docs/design/`.
-- Latest visual polish is on live main (apple-stunning.css, Units 26–46). Paste-ready LinkedIn kit is `docs/design/LINKEDIN_PASTE_READY_2026-12-25.md`.
+- Latest visual polish is on live main (apple-stunning.css, Units 26–47). Paste-ready LinkedIn kit is `docs/design/LINKEDIN_PASTE_READY_2026-12-25.md`.
