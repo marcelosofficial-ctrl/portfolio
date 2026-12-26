@@ -47,5 +47,6 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 41 | Press and clearer active state for language toggle | LIVE — main 28f7cc7 | UNIT_41_LANGUAGE_TOGGLE_PRESS_2026-12-25.md |
 | 42 | Press and focus for footer, resume toolbar, and carousel dots | LIVE — main 6949b5a | UNIT_42_FOOTER_RESUME_CAROUSEL_2026-12-25.md |
 | 43 | Brand press/focus and reduced-motion for recent press states | LIVE — main b5aad0e | UNIT_43_BRAND_PRESS_REDUCED_MOTION_2026-12-25.md |
+| 44 | Project card press and clearer focus | LIVE — main 53f9d98 | UNIT_44_PROJECT_CARD_PRESS_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
