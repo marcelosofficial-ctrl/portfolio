@@ -178,6 +178,17 @@ const englishPath = `/projects/${slug}/`;
         <a class="button" href={englishPath} lang="en" hreflang="en">English case study ↗</a>
         <a class="button" href="/ja/#work">プロジェクト一覧 ↑</a>
       </div>
+      <p class="mono case-scan" aria-label="ページの道筋">{
+        slug === 'crashscope' ? '課題 · 構造 · 266/266' :
+        slug === 'easyflix' ? '課題 · 手順 · 219' :
+        slug === 'vektordeck' ? '課題 · 構造 · CI 63' :
+        slug === 'revdev' ? '課題 · 構造 · 未公開' :
+        slug === 'reseller-ai' ? '課題 · 構造 · フィールド件数' :
+        slug === 'configtrace' ? '境界 · 記録 · 測定' :
+        slug === 'gaptrace' ? '課題 · プローブ · 測定' :
+        slug === 'exactartifact' ? '課題 · 照合 · 22' :
+        '設計 · 測定 · 公開'
+      }</p>
       {project.note && (<p class="case-copy">{project.note}</p>)}
     </div>
     <div class="case-status-panel mono" aria-label={`${project.title} プロジェクト状態`}>

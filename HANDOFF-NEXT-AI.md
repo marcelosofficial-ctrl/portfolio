@@ -21,7 +21,7 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 - Public repo: `marcelosofficial-ctrl/portfolio`
 - Live site: https://marcelosofficial-ctrl.github.io/portfolio/
 - Live branch: `main`
-- Live head: `2b33f88` (software-résumé PDF is live). The downloadable file is 2 pages, includes the proof line, and its links point at the live `/portfolio/` site. Do not redo that file unless the HTML résumé changes.
+- Live head: `f29ef76`, then case-page path labels. Flagships already say Problem · Architecture · Proof. The other English case studies now name their own path (for example RevDev says Not released, ExactArtifact says 22/22). Japanese case studies have the same kind of line. The label is `#8b9498` at weight 500. Do not redo.
 - Preservation: `preservation/production-2026-12-24` at `6c42fcf4e03fc57c50c2e5ad89bef642b9289c95`.
 
 ## Guardrails
@@ -33,5 +33,5 @@ Carousel, captures, diagrams, scroll reveals, fact-only bars and bento grids are
 
 ## Exact next steps
 
-1. Fetch live `main`. If newer than `2b33f88`, re-read before changing anything.
+1. Fetch live `main`. If newer than `f29ef76`, re-read before changing anything.
 2. Continue website polish only if a real visual or accessibility gap remains. Do not invent metrics or screenshots.
