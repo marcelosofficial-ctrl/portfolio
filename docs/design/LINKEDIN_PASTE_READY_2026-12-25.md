@@ -133,3 +133,68 @@ Upload `docs/design/unit-7-linkedin-kit/cover/linkedin-cover-1584x396.png`. Pale
 When a fresh LinkedIn PDF arrives, reconcile this kit against `docs/design/LINKEDIN_VERIFIED_EXPORT_FACTS_2026-12-25.md` on the design branch.
 
 **Owner boundary:** Materials only. LinkedIn was not accessed or edited.
+
+
+## 12. Short About (for the intro card)
+
+```
+I turn real-world friction into software that earns trust. Software Engineering · QA / Automation · Technical Systems. Based in Japan. Open to remote and global roles.
+```
+
+## 13. Projects (paste under Projects, not Experience)
+
+### CrashScope
+**Description:**
+```
+Local-first Windows crash diagnostics. Native WPF/WebView2 desktop shell, persistent incidents, Event Log + WER evidence, and privacy-safe support bundles. Public 1.2.0 release (266/266 automated .NET tests). 1.3 is the current development line.
+```
+**URL:** https://marcelosofficial-ctrl.github.io/portfolio/projects/crashscope/
+
+### EasyFlix
+**Description:**
+```
+Local-first media library for legally acquired movies, TV and anime. Read-only multi-drive discovery, offline/removable-drive state, and playback continuity. Public 1.4.0 release under MIT (219 automated tests).
+```
+**URL:** https://marcelosofficial-ctrl.github.io/portfolio/projects/easyflix/
+
+### VektorDeck
+**Description:**
+```
+Local-first AI workstation manager. GGUF Model Intelligence, safe runtime ownership, hardware telemetry, and explainable Smart Launch recommendations. Public source release 1.0.0 under MIT. No packaged installer.
+```
+**URL:** https://marcelosofficial-ctrl.github.io/portfolio/projects/vektordeck/
+
+### Retro Game Vision
+**Description:**
+```
+Computer-vision-assisted field tooling for identifying, pricing and deciding on retro-game inventory. Provenance-first persistence and evidence lineage. Field-tested; public safe-core is the synthetic demo, not the private field system.
+```
+**URL:** https://github.com/marcelosofficial-ctrl/Retro-Game-Vision-Pipeline
+
+### RevDev
+**Description:**
+```
+Native Windows control surface for durable multi-project AI-assisted development. Guarded execution, persistent project continuity. Active development, acceptance pending, no public release yet.
+```
+**URL:** (gap — no public case-study page yet; do not invent a link)
+
+## 14. Featured descriptions (optional captions)
+
+- Portfolio: Case studies, résumé and contact for software engineering, QA / automation and technical systems roles.
+- Software / QA résumé: Direct hiring document for software engineering, QA / automation and technical systems roles.
+- CrashScope: Local-first Windows crash diagnostics. Public 1.2.0; 1.3 in development.
+- EasyFlix: Local media library. Public 1.4.0 under MIT.
+- VektorDeck: Local AI workstation manager. Public source 1.0.0 under MIT.
+- Retro Game Vision: Public safe-core of a computer-vision decision pipeline.
+
+## 15. Apply checklist
+
+- [ ] Headline pasted
+- [ ] About pasted (full version)
+- [ ] Short About used if the intro card needs a one-liner
+- [ ] Cover image uploaded and cropped on desktop and mobile
+- [ ] Featured added in order
+- [ ] Three skills pinned
+- [ ] Projects added (not as Experience)
+- [ ] Experience added only after gaps are filled
+- [ ] Languages and credentials added only when confirmed
