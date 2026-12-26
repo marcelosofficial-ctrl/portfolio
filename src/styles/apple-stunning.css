@@ -693,3 +693,6 @@ a.bento-card:focus-visible { outline: 1px solid var(--accent); outline-offset: 3
   opacity: .9;
 }
 
+
+.path-cue { width: 24px; height: 24px; border-radius: 6px; margin-bottom: .4rem; opacity: .85; }
+
