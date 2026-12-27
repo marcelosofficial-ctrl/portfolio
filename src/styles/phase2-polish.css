@@ -1,0 +1,43 @@
+/* phase2-polish.css — additive Phase 2 overrides only.
+   Imported after apple-stunning.css. Safe to remove. Never edit apple-stunning.css for new polish. */
+
+@media (max-width: 820px) {
+  small,
+  .eyebrow,
+  .kicker,
+  .meta,
+  .label,
+  .about-profile-panel::before,
+  .footer::before,
+  .carousel-small-meta,
+  .small-project-motif small {
+    font-size: max(0.72rem, 11.5px) !important;
+    line-height: 1.35;
+  }
+  small,
+  .muted,
+  .meta,
+  .project-tier-head > p,
+  .about-card span {
+    color: #a8b0b4 !important;
+  }
+  .project,
+  .bento-card,
+  .carousel-small-card {
+    padding: 1rem 1.05rem;
+  }
+  .button:active,
+  .project:active,
+  .bento-card:active,
+  .carousel-small-card:active {
+    transform: scale(0.98);
+    transition-duration: 0.08s;
+  }
+}
+@media (min-width: 821px) {
+  .project:focus-visible,
+  .bento-card:focus-visible {
+    outline: 1.5px solid #d6ff57;
+    outline-offset: 3px;
+  }
+}
