@@ -622,6 +622,52 @@ main .button.primary:hover {
   .bento-card:active { transform: none; }
 }
 
+/* EasyFlix hero showcase — Liquid Glass frame + chip strip */
+.easyflix-hero-showcase {
+  position: relative;
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(20px) saturate(150%) brightness(1.04);
+  -webkit-backdrop-filter: blur(20px) saturate(150%) brightness(1.04);
+  background: rgba(11,13,14,.28);
+  border: 1px solid rgba(255,255,255,.18);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 24px 60px -20px rgba(0,0,0,.5);
+}
+.easyflix-hero-showcase img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.easyflix-chip-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.easyflix-chip-strip span {
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  background: rgba(11,13,14,.32);
+  border: 1px solid rgba(255,255,255,.16);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: .72rem;
+}
+@supports not (backdrop-filter: blur(1px)) {
+  .easyflix-hero-showcase,
+  .easyflix-chip-strip span { background: rgba(11,13,14,.72); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .easyflix-hero-showcase,
+  .easyflix-chip-strip span {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: rgba(11,13,14,.78);
+  }
+}
+
 /* Phase 2: hero visual for projects with designed anchors (RevDev etc.) */
 .case-hero .hero-visual,
 .case-hero .revdev-visual {
