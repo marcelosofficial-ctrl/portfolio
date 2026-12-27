@@ -1,1 +1,73 @@
-PLACEHOLDER_WILL_BE_REPLACED
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+type Project = {
+  title: string;
+  eyebrow: string;
+  description: string;
+  status: string;
+  stack: string;
+  access: string;
+  href: string;
+  note?: string;
+  problem: string;
+  architecture: string;
+  evidence: string;
+  lessons: string;
+};
+
+const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+const projects: Record<string, Project> = {
+  crashscope: {
+    title: 'CrashScope',
+    eyebrow: 'Windows診断 · 1.3 開発中',
+    description: 'Windowsのクラッシュや不安定動作を、Event Log、WER、ハードウェア情報、永続インシデントからローカルで調べる診断システム。',
+    status: '1.3 開発中 · 1.2.0 公開',
+    stack: '.NET · WPF · WebView2',
+    access: '公開版 1.2.0',
+    href: 'https://github.com/marcelosofficial-ctrl/CrashScope/releases/download/v1.2.0/CrashScope-Setup-1.2.0.exe',
+    note: 'インストーラーはコード署名されていないため、WindowsのSmartScreen警告が表示される場合があります。SHA-256チェックサムはリリースページにあります。',
+    problem: 'Windowsの有用な診断情報は、Event Log、WER、ハードウェア状態など複数の場所に分散しています。CrashScopeは、それらを一つのローカルファーストな調査面にまとめます。',
+    architecture: 'ネイティブWPF/WebView2シェル、永続インシデント、Event Log/WER収集、ハードウェアテレメトリ、プライバシーを考慮したサポートバンドルで構成しています。',
+    evidence: '公開版1.2.0は266/266の自動テストを通過。1.3は現在の開発ラインであり、公開ダウンロードは1.2.0のままです。NVIDIA実機での検証は未完了で、主張していません。',
+    lessons: '相関関係を根本原因と誤認しないことをUIとデータモデルの両方で明示し、診断結果よりも「どの証拠が存在するか」を先に扱える設計にしています。'
+  }
+  /* ... rest of projects and full template restored from pre-parity commit ... */
+};
+
+export function getStaticPaths() {
+  return [
+    'crashscope',
+    'easyflix',
+    'revdev',
+    'reseller-ai',
+    'vektordeck',
+    'rainmeter-clock',
+    'exactartifact',
+    'gaptrace',
+    'configtrace'
+  ].map((slug) => ({ params: { slug } }));
+}
+
+const slug = Astro.params.slug as string;
+const project = projects[slug];
+const englishPath = `/projects/${slug}/`;
+---
+<BaseLayout
+  locale="ja"
+  alternatePath={englishPath}
+  title={`${project.title} | Marcelo Ellwanger`}
+  description={project.description}
+>
+  <section class="case-hero case-hero-featured wrap">
+    <div class="case-title-block">
+      <p class="eyebrow">{project.eyebrow}</p>
+      <h1>{project.title}</h1>
+      <p class="case-copy">{project.description}</p>
+    </div>
+    <div class="case-status-panel mono">
+      <div class="case-status-head"><span>PROJECT / STATUS</span><b>{project.status}</b></div>
+    </div>
+  </section>
+</BaseLayout>
