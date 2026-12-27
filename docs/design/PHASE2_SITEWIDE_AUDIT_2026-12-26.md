@@ -14,14 +14,13 @@ Started after owner directive. Single writer on `portfolio` `main`. Labels: VERI
 
 ## Hero upgrades
 
-- EN: RevDev, ConfigTrace, ExactArtifact, GapTrace, VektorDeck, MinimalClock heroes elevated with existing assets/diagrams.
+- EN: RevDev, ConfigTrace, ExactArtifact, GapTrace, VektorDeck, MinimalClock, Retro Game Vision, CrashScope heroes elevated with existing assets/diagrams.
 - JA: hero parity added as a small additive insert for RevDev / ConfigTrace / ExactArtifact / GapTrace. Commit `3996ee5`.
 
 ## Remaining
 
-- Elevate remaining dry EN heroes: reseller-ai (visual already in media), crashscope.
 - Full 1440/390 EN+JA visual audit after these deploys.
 - Optional verify-dist pixel guard.
 - build:verify on Node 22.
 
-Next action: elevate reseller-ai and crashscope heroes using existing assets.
+Next action: full visual audit of elevated heroes after Pages deploy.
