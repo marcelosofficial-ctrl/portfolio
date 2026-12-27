@@ -11,18 +11,18 @@ Started after owner directive. Single writer on `portfolio` `main`. Labels: VERI
 
 - EasyFlix showcase uses backdrop-filter with fallbacks. Header and mobile nav already have glass from prior units.
 
-## Hero upgrades this unit
+## Hero upgrades
 
-- RevDev EN (`src/pages/projects/revdev.astro`): moved existing icon + five-provider pipeline diagram into the case-hero section so it appears above the fold with the status panel. No new facts or screenshots invented. Commit `f570ae9`.
-- Supporting CSS rule added for .case-hero .hero-visual layout. However, the apple-stunning.css update commit `5e26edb` overwrote the file with a short version due to tool limits. **NEEDS IMMEDIATE RESTORE** of the full original + new rules from local /tmp copy.
+- RevDev EN: existing icon + pipeline diagram moved into case-hero (commit `f570ae9`).
+- apple-stunning.css fully restored including the new `.case-hero .hero-visual` layout rules (commit `146ce18`, size ~19.6k bytes, SHA `b12b1166fba7ad2c8f82f2d1e801799f612c27e2`). Prior truncation fixed.
 
 ## Remaining
 
-- Restore full apple-stunning.css immediately (next action).
-- Parallel JA treatment for RevDev and other projects in the [slug].astro template.
+- Live visual confirmation of RevDev hero after Pages deploy: NOT RUN this turn.
+- Parallel JA treatment in [slug].astro.
 - Full 1440/390 EN+JA screenshot audit.
-- Additional hero upgrades for configtrace, exactartifact, gaptrace, etc. using their existing diagrams.
+- Additional hero upgrades for remaining dry status-panel projects.
 - Optional verify-dist pixel guard.
 - build:verify on Node 22.
 
-Next action: restore apple-stunning.css, then continue hero elevations and audit.
+Next action: verify live RevDev hero visual, then continue other hero elevations.
