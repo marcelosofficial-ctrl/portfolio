@@ -50,12 +50,23 @@ Shipped in `src/styles/apple-stunning.css` (commit `a2b2778`):
 - Commit: `db853dcc298523d3ca3370acd64834a52859ab06`.
 - Prevention: all new additive polish lives in dedicated `src/styles/phase2-polish.css` (imported after apple-stunning.css). Large CSS files are never rewritten from generated text blobs.
 
-## BaseLayout.astro recovery (2026-12-27) — VERIFIED in source
+## BaseLayout.astro recovery (2026-12-27) — VERIFIED
 
-- Truncated/regressed `src/layouts/BaseLayout.astro` (missing carousel controller, IntersectionObserver reveal, menu Escape/outside-click/focus, site-footer, tabindex) restored from verified blob at `a2b2778dc248464f2881b1f9c1b8c59a68b021ba` (original 29934 bytes / 650 lines, blob `4e33f9664d809bb53a6da2bc5c9f853dbd007b18`).
-- Exactly one line added: `import '../styles/phase2-polish.css';` immediately after the apple-stunning.css import.
-- Commit: `79d722188895cce2726579eb804c5775170d48df`. Key features (carousel, reveal, menu handling, site-footer, tabindex="-1") confirmed present in the restored file.
-- apple-stunning.css left untouched.
+- Restored on live main at commit `be39a429cf79ad09c1478768ef821a1acb4d8845`.
+- Exact size: 29 972 bytes. Blob: `1534211ceabe4438663c6dbc73da67f920bc3b90`.
+- Content: verbatim a2b2778 + single added line `import '../styles/phase2-polish.css';`.
+- apple-stunning.css remains byte-identical (21 961 bytes, blob `57287f70`).
+
+## Live 1440/390 EN+JA audit after BaseLayout restore (2026-12-27) — VERIFIED
+
+Checked live Pages (last-modified 2026-12-27 17:36 GMT) at emulated 1440×900 and 390×844:
+- `/`, `/about/`, `/projects/crashscope/`, `/projects/reseller-ai/`, `/projects/revdev/`
+- `/ja/`, `/ja/about/`, `/ja/projects/crashscope/`, `/ja/projects/reseller-ai/`
+
+Results:
+- Horizontal overflow: none on any page at either viewport.
+- Mobile typography floor active: small/meta labels compute to 11.52 px on 390 px (Phase 2 floor).
+- No layout regression observed after the BaseLayout restore.
 
 ## Phase 2b additive polish (phase2-polish.css)
 
@@ -68,7 +79,7 @@ Shipped in `src/styles/apple-stunning.css` (commit `a2b2778`):
 
 ## Remaining
 
-- Live Pages deploy of the BaseLayout restore + phase2-polish: pending verification after Actions completes.
-- Optional Node 22 build:verify.
+- Optional Node 22 `npm run build:verify`.
+- Further Phase 2 polish only through small additive edits in `phase2-polish.css` (never rewrite BaseLayout.astro or apple-stunning.css via create_or_update_file for files > ~25 KB).
 
-Next action: verify live deploy of BaseLayout restore at 390px/1440px (EN + /ja/), then continue Phase 2 only through the small additive phase2-polish.css.
+Next action: optional Node 22 build:verify, or continue additive polish in phase2-polish.css only.
