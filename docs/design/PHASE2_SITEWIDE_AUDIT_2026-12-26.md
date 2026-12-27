@@ -45,25 +45,30 @@ Shipped in `src/styles/apple-stunning.css` (commit `a2b2778`):
 
 ## URGENT RECOVERY (2026-12-27) — VERIFIED
 
-- Truncated `src/styles/apple-stunning.css` on main (commits 8fcee34..2228c37) restored verbatim from verified blob at `a2b2778dc248464f2881b1f9c1b8c59a68b021ba`.
+- Truncated `src/styles/apple-stunning.css` on main restored verbatim from verified blob at `a2b2778dc248464f2881b1f9c1b8c59a68b021ba`.
 - Restored blob SHA: `57287f70bf18e6be078b35d61b03b26e6ed44df6`, size 21961 bytes (exact match).
 - Commit: `db853dcc298523d3ca3370acd64834a52859ab06`.
-- Prevention: all new additive polish now lives in dedicated `src/styles/phase2-polish.css` (imported after apple-stunning.css in BaseLayout.astro). Large CSS files are never rewritten from generated text blobs.
+- Prevention: all new additive polish lives in dedicated `src/styles/phase2-polish.css` (imported after apple-stunning.css). Large CSS files are never rewritten from generated text blobs.
+
+## BaseLayout.astro recovery (2026-12-27) — VERIFIED in source
+
+- Truncated/regressed `src/layouts/BaseLayout.astro` (missing carousel controller, IntersectionObserver reveal, menu Escape/outside-click/focus, site-footer, tabindex) restored from verified blob at `a2b2778dc248464f2881b1f9c1b8c59a68b021ba` (original 29934 bytes / 650 lines, blob `4e33f9664d809bb53a6da2bc5c9f853dbd007b18`).
+- Exactly one line added: `import '../styles/phase2-polish.css';` immediately after the apple-stunning.css import.
+- Commit: `79d722188895cce2726579eb804c5775170d48df`. Key features (carousel, reveal, menu handling, site-footer, tabindex="-1") confirmed present in the restored file.
+- apple-stunning.css left untouched.
 
 ## Phase 2b additive polish (phase2-polish.css)
 
-- Stronger mobile typography floor (`max(0.72rem, 11.5px)`), muted contrast `#a8b0b4`, slightly richer card padding, and consistent press-scale feedback.
-- Commit: `3bad8a222923c6c8d145ba30db1f2a2bec2a7474` (stylesheet) + BaseLayout import in `c13f4dcee47b3d8a2f69bf5496b55ecb594334d3`.
+- Stronger mobile typography floor, muted contrast, richer card padding, and consistent press-scale feedback.
+- Commit: `3bad8a222923c6c8d145ba30db1f2a2bec2a7474`.
 
 ## verify-dist pixel/layout guard
 
-- Present: `scripts/verify-dist.mjs` + `scripts/verify-artifacts.mjs`.
-- Wired in package.json.
-- Full run: NOT RUN here (Node 20.20.2; Astro 7 requires ≥22.23.4 for build).
+- Present and wired. Full run: NOT RUN here (Node 20.20.2; Astro 7 requires ≥22.23.4).
 
 ## Remaining
 
-- Live Pages deploy of the restore + phase2-polish: pending verification after Actions completes.
+- Live Pages deploy of the BaseLayout restore + phase2-polish: pending verification after Actions completes.
 - Optional Node 22 build:verify.
 
-Next action: verify live deploy of restore + phase2-polish at 390px (EN + /ja/), then optional Node 22 build:verify.
+Next action: verify live deploy of BaseLayout restore at 390px/1440px (EN + /ja/), then continue Phase 2 only through the small additive phase2-polish.css.
