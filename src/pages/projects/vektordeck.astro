@@ -23,6 +23,23 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <div class="case-status-row"><span>Primary runtime</span><strong>llama.cpp</strong></div>
       <div class="case-status-foot"><span class="status-dot">SOURCE AVAILABLE / LOCAL PRODUCT</span></div>
     </div>
+    <div class="hero-visual">
+      <figure class="revdev-icon-frame">
+        <img src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck dashboard" width="96" height="96" loading="eager" />
+      </figure>
+      <div class="revdev-providers">
+        <p class="eyebrow">Local AI workstation</p>
+        <div class="pipeline-diagram">
+          <div class="pipe-step"><strong>GGUF</strong><small>models</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Runtime</strong><small>ownership</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Telemetry</strong><small>RAM/VRAM</small></div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><strong>Bench</strong><small>evidence</small></div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="case-section wrap">
