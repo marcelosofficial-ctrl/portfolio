@@ -18,16 +18,16 @@ Started after owner directive. Single writer on `portfolio` `main`. Labels: VERI
 
 ## JA hero parity
 
-- Attempted to add existing pipeline diagrams into the JA case-hero for RevDev / ConfigTrace / ExactArtifact / GapTrace.
-- Content-size limit in the GitHub contents API path caused truncated writes. Current JA `[slug].astro` is incomplete and needs a full restore from pre-parity commit `9d2a4f0` before the hero insert can be safely applied.
-- Status: BLOCKED on full file restore.
+- Truncated stub was written earlier due to content-size limits. **Restored byte-for-byte** from clean commit `9d2a4f0`. Size 40160, SHA `9f194160602e119c29df8e84a6c473802848dd63`. Commit `9bd721ed`. Build-breaking stub removed.
+- JA hero parity (additive insert of existing diagrams into case-hero) still pending and must be done as a small edit on the full file.
 
 ## Remaining
 
-- Restore full `src/pages/ja/projects/[slug].astro` from `9d2a4f0`, then re-apply hero parity.
+- JA hero parity as a small additive edit on the restored full file.
 - Elevate remaining dry EN heroes: reseller-ai, crashscope, vektordeck, rainmeter-clock.
-- Full 1440/390 EN+JA visual audit after CSS + JA deploy.
+- Restore missing `.revdev-visual` layout rule from `00bf630` if not already present.
+- Full 1440/390 EN+JA visual audit.
 - Optional verify-dist pixel guard.
 - build:verify on Node 22.
 
-Next action: restore full JA template from pre-parity commit, then add hero visuals.
+Next action: confirm Pages deploy is green after this restore, then do JA hero parity as a small additive edit.
