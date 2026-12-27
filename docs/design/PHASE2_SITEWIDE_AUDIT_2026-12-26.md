@@ -7,26 +7,22 @@ Started after owner directive. Single writer on `portfolio` `main`. Labels: VERI
 - Live Pages read-back and retina checks completed earlier. Details.webp display constrained for sharpness.
 - `npm run build:verify` (Node 22): NOT RUN (sandbox Node 20).
 
-## Liquid Glass
+## Liquid Glass + CSS restore
 
 - EasyFlix showcase uses backdrop-filter with fallbacks. Header and mobile nav already have glass from prior units.
+- **QA catch fixed:** apple-stunning.css fully restored from `00bf630` tail (EasyFlix Liquid Glass rules that were dropped) plus Phase 2 hero-visual rules. Commit `7bc7b19`, SHA `8999d17163a24afd1f852288eb57ebf9954cd99b`. Size now includes the missing `.easyflix-hero-showcase img { width: 100%; height: auto; }` and glass rules. Live overflow should resolve on next Pages deploy.
 
 ## Hero upgrades
 
-- RevDev EN: existing icon + pipeline diagram moved into case-hero (commit `f570ae9`).
-- apple-stunning.css restored with hero-visual rules (commit `146ce18`).
-- ConfigTrace EN: existing SNAPSHOT → DIFF → JOURNAL pipeline moved into case-hero (commit `b966e60`).
-- ExactArtifact EN: existing HASH → MANIFEST → MATCH pipeline moved into case-hero (commit `570934e`).
-- GapTrace EN: existing PROBE → RECORD → CLASSIFY pipeline moved into case-hero (commit `91652af`).
-- No new facts or screenshots invented in any of these upgrades.
+- RevDev, ConfigTrace, ExactArtifact, GapTrace EN heroes elevated with existing designed pipeline diagrams (no invented content).
 
 ## Remaining
 
-- Live visual confirmation of elevated heroes after Pages deploy: NOT RUN.
-- Parallel JA treatment in [slug].astro for elevated heroes.
-- Full 1440/390 EN+JA screenshot audit.
-- Additional hero upgrades for remaining dry status-panel projects (reseller-ai, crashscope, vektordeck, rainmeter-clock).
+- Live confirmation of EasyFlix hero size/overflow after this CSS deploy: NOT RUN.
+- JA hero parity for elevated projects in [slug].astro.
+- Elevate remaining dry heroes: reseller-ai, crashscope, vektordeck, rainmeter-clock.
+- Full 1440/390 EN+JA visual audit.
 - Optional verify-dist pixel guard.
 - build:verify on Node 22.
 
-Next action: elevate remaining dry heroes or begin structured visual/UX audit notes for highest-visibility pages.
+Next action: confirm live EasyFlix hero after deploy, then JA parity and remaining heroes.
