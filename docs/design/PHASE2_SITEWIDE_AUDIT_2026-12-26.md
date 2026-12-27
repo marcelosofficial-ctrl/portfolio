@@ -59,7 +59,7 @@ Shipped in `src/styles/apple-stunning.css` (commit `a2b2778`):
 
 ## Live 1440/390 EN+JA audit after BaseLayout restore (2026-12-27) — VERIFIED
 
-Checked live Pages (last-modified 2026-12-27 17:36 GMT) at emulated 1440×900 and 390×844:
+Checked live Pages at emulated 1440×900 and 390×844:
 - `/`, `/about/`, `/projects/crashscope/`, `/projects/reseller-ai/`, `/projects/revdev/`
 - `/ja/`, `/ja/about/`, `/ja/projects/crashscope/`, `/ja/projects/reseller-ai/`
 
@@ -72,6 +72,8 @@ Results:
 
 - Stronger mobile typography floor, muted contrast, richer card padding, and consistent press-scale feedback.
 - Commit: `3bad8a222923c6c8d145ba30db1f2a2bec2a7474`.
+- Additional small additive: tighter optical tracking on large mobile headings (`letter-spacing: -0.028em`). Commit: `7e1138c509e165ed8d70c312fc51239924368073`.
+- Live verification: heading tracking computes to ~-2.78 px at 390 px; floor remains 11.52 px; no overflow.
 
 ## verify-dist pixel/layout guard
 
