@@ -622,38 +622,77 @@ main .button.primary:hover {
   .bento-card:active { transform: none; }
 }
 
-/* EasyFlix hero showcase — Liquid Glass frame + chip strip */
+/* Print / copy ergonomics */
+@media print {
+  .site-header, .site-footer, .carousel-controls, .skip-link, .language-toggle { display: none !important; }
+  body { background: #fff; color: #111; }
+  a { color: #000; text-decoration: underline; }
+  .case-section { break-inside: avoid; }
+}
+.case-scan { margin: .8rem 0 0; font-size: .75rem; font-weight: 500; letter-spacing: .12em; color: #8b9498; text-transform: uppercase; }
+.case-scan a { color: inherit; text-decoration: none; }
+.case-scan a:hover { color: #edf0ec; }
+.case-scan a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+#problem, #architecture, #evidence, #workflow, #boundary, #shipped { scroll-margin-top: 88px; }
+.identity-proof a { color: inherit; text-decoration: none; display: block; }
+.identity-proof a:hover strong { color: var(--accent); }
+.identity-proof a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+a.bento-card { color: inherit; text-decoration: none; }
+a.bento-card:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+.about-factline a, .about-card a, .contact-panel a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.about-factline a:hover, .about-card a:hover, .contact-panel a:hover { color: #edf0ec; }
+.about-factline a:focus-visible, .about-card a:focus-visible, .contact-panel a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+/* Five proof numbers: 3 on the first row, 2 on the second, instead of one leftover cell. */
+@media (min-width: 981px) {
+  main:has(.identity-hero) .identity-proof { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  main:has(.identity-hero) .identity-proof > div { grid-column: span 2; border-right: 1px solid var(--line-soft); }
+  main:has(.identity-hero) .identity-proof > div:nth-child(n+4) { grid-column: span 3; }
+  main:has(.identity-hero) .identity-proof > div:nth-child(-n+3) { border-bottom: 1px solid var(--line-soft); }
+  main:has(.identity-hero) .identity-proof > div:nth-child(3),
+  main:has(.identity-hero) .identity-proof > div:nth-child(5) { border-right: 0; }
+  main:has(.identity-hero) .identity-proof > div:nth-child(4) { padding-left: 0; }
+}
+
+/* EasyFlix hero showcase */
 .easyflix-hero-showcase {
-  position: relative;
   margin: 0;
-  border-radius: 20px;
+  border-radius: 18px;
   overflow: hidden;
-  backdrop-filter: blur(20px) saturate(150%) brightness(1.04);
-  -webkit-backdrop-filter: blur(20px) saturate(150%) brightness(1.04);
-  background: rgba(11,13,14,.28);
-  border: 1px solid rgba(255,255,255,.18);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 24px 60px -20px rgba(0,0,0,.5);
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 24px 60px -20px rgba(0,0,0,.55);
+  background: rgba(11,13,14,.4);
 }
-.easyflix-hero-showcase img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
+.easyflix-hero-showcase img { width: 100%; height: auto; display: block; }
+.easyflix-hero-showcase figcaption { padding: .5rem .8rem; font-size: .7rem; color: #8b9498; }
 .easyflix-chip-strip {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 16px;
+  margin-top: .8rem;
+}
+.easyflix-chip-strip span {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(11,13,14,.5);
+  font-size: .68rem;
+  letter-spacing: .04em;
+}
+
+/* Liquid Glass — EasyFlix hero showcase frame */
+.easyflix-hero-showcase {
+  backdrop-filter: blur(18px) saturate(150%) brightness(1.04);
+  -webkit-backdrop-filter: blur(18px) saturate(150%) brightness(1.04);
+  background: rgba(11,13,14,.28);
+  border: 1px solid rgba(255,255,255,.18);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 24px 60px -20px rgba(0,0,0,.5);
 }
 .easyflix-chip-strip span {
   backdrop-filter: blur(12px) saturate(140%);
   -webkit-backdrop-filter: blur(12px) saturate(140%);
   background: rgba(11,13,14,.32);
-  border: 1px solid rgba(255,255,255,.16);
+  border-color: rgba(255,255,255,.16);
   box-shadow: inset 0 1px 0 rgba(255,255,255,.12);
-  border-radius: 999px;
-  padding: 6px 12px;
-  font-size: .72rem;
 }
 @supports not (backdrop-filter: blur(1px)) {
   .easyflix-hero-showcase,
