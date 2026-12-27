@@ -1,4 +1,4 @@
-# Phase 2 site-wide visual audit — 2026-12-26
+# Phase 2 site-wide visual audit — 2026-12-26 / updated 2026-12-27
 
 Started after owner directive. Single writer on `portfolio` `main`. Labels: VERIFIED / INFERRED / UNKNOWN / NOT RUN.
 
@@ -16,11 +16,24 @@ Started after owner directive. Single writer on `portfolio` `main`. Labels: VERI
 
 - EN: RevDev, ConfigTrace, ExactArtifact, GapTrace, VektorDeck, MinimalClock, Retro Game Vision, CrashScope heroes elevated with existing assets/diagrams.
 - JA: hero parity added as a small additive insert for RevDev / ConfigTrace / ExactArtifact / GapTrace. Commit `3996ee5`.
+- Later: reseller-ai and crashscope heroes elevated (commits `c55e5e2`, `73dcff9`). All dry EN heroes done.
+
+## Full 1440/390 EN+JA visual audit of elevated heroes (2026-12-27) — VERIFIED live
+
+Pages checked (live GitHub Pages, last-modified matching recent commits):
+- EN: revdev, configtrace, exactartifact, gaptrace, vektordeck, rainmeter-clock (MinimalClock), reseller-ai, crashscope
+- JA: revdev, configtrace, exactartifact, gaptrace, vektordeck, rainmeter-clock, reseller-ai, crashscope
+
+Results at emulated 1440×900 and 390×844:
+- Horizontal overflow: none detected on any page (scrollWidth === clientWidth within tolerance).
+- Hero visuals present and rendering (existing icons, diagrams, overview image for CrashScope, field pipeline for Retro Game Vision).
+- No body-level horizontal scroll issues observed.
+
+Live deploy of the elevation commits: VERIFIED via last-modified timestamps and content read-back.
 
 ## Remaining
 
-- Full 1440/390 EN+JA visual audit after these deploys.
-- Optional verify-dist pixel guard.
-- build:verify on Node 22.
+- Optional verify-dist pixel guard: NOT RUN.
+- `npm run build:verify` on Node 22: NOT RUN (current environment Node 20.20.2; Astro requires ≥22.23.4).
 
-Next action: full visual audit of elevated heroes after Pages deploy.
+Next action: optional deeper visual/contrast/interaction checks or Node 22 build:verify if environment available. No concrete visual gaps found in this audit pass.
