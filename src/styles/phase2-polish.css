@@ -33,6 +33,13 @@
     transform: scale(0.98);
     transition-duration: 0.08s;
   }
+  /* Tighter optical tracking on large mobile headings */
+  main h1,
+  main .identity-name,
+  main .case-hero h1,
+  main .section-head h2 {
+    letter-spacing: -0.028em;
+  }
 }
 @media (min-width: 821px) {
   .project:focus-visible,
