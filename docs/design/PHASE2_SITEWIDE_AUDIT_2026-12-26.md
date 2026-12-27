@@ -13,17 +13,20 @@ Started after owner directive. Single writer on `portfolio` `main`. Labels: VERI
 
 ## Hero upgrades
 
-- RevDev EN: existing icon + pipeline diagram moved into case-hero (commit `f570ae9`). Live structure confirmed (visual inside hero, grid display).
-- apple-stunning.css restored with hero-visual rules (commit `146ce18`, SHA `b12b1166fba7ad2c8f82f2d1e801799f612c27e2`).
-- ConfigTrace EN: existing SNAPSHOT → DIFF → JOURNAL pipeline moved into case-hero (commit `b966e60`). No new facts invented.
+- RevDev EN: existing icon + pipeline diagram moved into case-hero (commit `f570ae9`).
+- apple-stunning.css restored with hero-visual rules (commit `146ce18`).
+- ConfigTrace EN: existing SNAPSHOT → DIFF → JOURNAL pipeline moved into case-hero (commit `b966e60`).
+- ExactArtifact EN: existing HASH → MANIFEST → MATCH pipeline moved into case-hero (commit `570934e`).
+- GapTrace EN: existing PROBE → RECORD → CLASSIFY pipeline moved into case-hero (commit `91652af`).
+- No new facts or screenshots invented in any of these upgrades.
 
 ## Remaining
 
-- Live visual confirmation of ConfigTrace and RevDev heroes after Pages deploy: NOT RUN.
+- Live visual confirmation of elevated heroes after Pages deploy: NOT RUN.
 - Parallel JA treatment in [slug].astro for elevated heroes.
 - Full 1440/390 EN+JA screenshot audit.
-- Additional hero upgrades for remaining dry status-panel projects (exactartifact, gaptrace, reseller-ai, etc.).
+- Additional hero upgrades for remaining dry status-panel projects (reseller-ai, crashscope, vektordeck, rainmeter-clock).
 - Optional verify-dist pixel guard.
 - build:verify on Node 22.
 
-Next action: elevate one more hero (exactartifact or gaptrace), then begin structured visual audit notes.
+Next action: elevate remaining dry heroes or begin structured visual/UX audit notes for highest-visibility pages.
