@@ -413,149 +413,239 @@ const websiteSchema = {
         <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
         {hasLocalizedPair && (
           <a class="language-toggle" href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget} aria-label={languageAria}>
-            <span class={isJapanese ? '' : 'is-active'}>ENG</span>
-            <span class={isJapanese ? 'is-active' : ''}>日本語</span>
+            <span class={!isJapanese ? 'is-active' : undefined}>ENG</span>
+            <span class={isJapanese ? 'is-active' : undefined}>日本語</span>
             <i aria-hidden="true"></i>
           </a>
         )}
       </nav>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label={labels.openMenu}>
         <span class="menu-toggle-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">{labels.menu}</span>
       </button>
     </header>
     <div class="mobile-nav" id="mobile-nav" hidden>
-      <nav aria-label={isJapanese ? 'メインナビゲーション' : 'Main navigation'}>
+      <nav aria-label={isJapanese ? 'モバイルナビゲーション' : 'Mobile navigation'}>
         <a href={navHrefs.work} aria-current={workCurrent ? 'page' : undefined}>{labels.work}</a>
         <a href={navHrefs.about} aria-current={aboutCurrent ? 'page' : undefined}>{labels.about}</a>
         <a href={navHrefs.resume} aria-current={resumeCurrent ? 'page' : undefined}>{labels.resume}</a>
         <a href={navHrefs.contact} aria-current={contactCurrent ? 'page' : undefined}>{labels.contact}</a>
-        {hasLocalizedPair && (
-          <a href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget}>{isJapanese ? 'English' : '日本語'}</a>
-        )}
+        {hasLocalizedPair && <a href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget}>{languageAria}</a>}
       </nav>
     </div>
     <main id="main-content" tabindex="-1">
       <slot />
     </main>
     <footer class="site-footer">
-      <div class="site-footer-inner">
-        <p>{labels.footer}</p>
-        <div class="site-footer-links">
-          <a href={isJapanese ? '/ja/' : '/'}>{labels.work}</a>
-          <a href={isJapanese ? '/ja/about/' : '/about/'}>{labels.about}</a>
-          <a href={isJapanese ? '/ja/resume/software/' : '/resume/software/'}>{labels.resume}</a>
-          <a href={isJapanese ? '/ja/contact/' : '/contact/'}>{labels.contact}</a>
-          <a href="https://github.com/marcelosofficial-ctrl" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/marcelo-ellwanger-10657a435/" target="_blank" rel="noreferrer">LinkedIn</a>
-        </div>
-      </div>
+      <p>{labels.footer}</p>
+      <p class="footer-meta">
+        <a href="https://github.com/marcelosofficial-ctrl" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/marcelo-ellwanger-10657a435/" rel="me">LinkedIn</a>
+      </p>
     </footer>
     <script is:inline>
-      const toggle = document.querySelector('.menu-toggle');
+      const menuToggle = document.querySelector('.menu-toggle');
       const mobileNav = document.querySelector('.mobile-nav');
-      if (toggle && mobileNav) {
-        const openMenu = () => {
-          toggle.setAttribute('aria-expanded', 'true');
-          toggle.setAttribute('aria-label', labels.closeMenu || 'Close navigation');
-          mobileNav.hidden = false;
-          document.body.classList.add('nav-open');
-          const firstLink = mobileNav.querySelector('a');
-          if (firstLink) firstLink.focus();
-        };
-        const closeMenu = () => {
-          toggle.setAttribute('aria-expanded', 'false');
-          toggle.setAttribute('aria-label', labels.openMenu || 'Open navigation');
-          mobileNav.hidden = true;
-          document.body.classList.remove('nav-open');
-          toggle.focus();
-        };
-        toggle.addEventListener('click', () => {
-          const open = toggle.getAttribute('aria-expanded') === 'true';
-          if (open) closeMenu(); else openMenu();
+      const openLabel = menuToggle?.getAttribute('aria-label') || '';
+      const closeLabel = document.documentElement.lang === 'ja' ? 'ナビゲーションを閉じる' : 'Close navigation';
+      const setMenu = (open) => {
+        if (!menuToggle || !mobileNav) return;
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? closeLabel : openLabel);
+        mobileNav.hidden = !open;
+        document.body.classList.toggle('nav-open', open);
+        if (open) {
+          const first = mobileNav.querySelector('a');
+          first?.focus();
+        } else if (document.activeElement && mobileNav.contains(document.activeElement)) {
+          menuToggle.focus();
+        }
+      };
+      menuToggle?.addEventListener('click', () => {
+        setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
+      });
+      mobileNav?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => setMenu(false));
+      });
+      document.addEventListener('click', (event) => {
+        if (!mobileNav || mobileNav.hidden) return;
+        const target = event.target;
+        if (target instanceof Node && !mobileNav.contains(target) && !menuToggle?.contains(target)) {
+          setMenu(false);
+        }
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') setMenu(false);
+      });
+      document.querySelectorAll('[data-language-target]').forEach((link) => {
+        link.addEventListener('click', () => {
+          try { localStorage.setItem('marcelo-language', link.getAttribute('data-language-target') || ''); } catch (_) {}
         });
-        document.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') closeMenu();
-        });
-        document.addEventListener('click', (e) => {
-          if (toggle.getAttribute('aria-expanded') === 'true' && !mobileNav.contains(e.target) && !toggle.contains(e.target)) closeMenu();
-        });
-      }
-    </script>
-    <script is:inline>
-      // Homepage carousel controller (data-carousel)
-      const carousels = document.querySelectorAll('[data-carousel]');
-      carousels.forEach((carousel) => {
-        const slides = carousel.querySelectorAll('[data-slide]');
-        const dots = carousel.querySelectorAll('[data-carousel-dot]');
-        const prev = carousel.querySelector('[data-carousel-prev]');
-        const next = carousel.querySelector('[data-carousel-next]');
-        const toggle = carousel.querySelector('[data-carousel-toggle]');
-        const progress = carousel.querySelector('[data-carousel-progress]');
-        const live = carousel.querySelector('[data-carousel-live]');
-        let index = 0;
-        let timer = null;
-        let paused = false;
-        const duration = 7000;
-        const go = (to) => {
-          index = (to + slides.length) % slides.length;
-          slides.forEach((s, i) => {
-            s.classList.toggle('is-active', i === index);
-            s.setAttribute('aria-hidden', i === index ? 'false' : 'true');
-            s.tabIndex = i === index ? 0 : -1;
-          });
-          dots.forEach((d, i) => {
-            d.classList.toggle('is-active', i === index);
-            d.setAttribute('aria-pressed', i === index ? 'true' : 'false');
-          });
-          if (live) live.textContent = slides[index].querySelector('h2')?.textContent || '';
-          if (progress) progress.style.transform = 'scaleX(0)';
-          if (!paused) start();
-        };
-        const start = () => {
-          clearInterval(timer);
-          if (progress) {
-            progress.style.transition = 'none';
-            progress.style.transform = 'scaleX(0)';
-            requestAnimationFrame(() => {
-              progress.style.transition = `transform ${duration}ms linear`;
-              progress.style.transform = 'scaleX(1)';
-            });
-          }
-          timer = setInterval(() => go(index + 1), duration);
-        };
-        const stop = () => { clearInterval(timer); paused = true; if (progress) progress.style.transition = 'none'; };
-        if (prev) prev.addEventListener('click', (e) => { e.preventDefault(); go(index - 1); });
-        if (next) next.addEventListener('click', (e) => { e.preventDefault(); go(index + 1); });
-        dots.forEach((d, i) => d.addEventListener('click', (e) => { e.preventDefault(); go(i); }));
-        if (toggle) toggle.addEventListener('click', () => {
-          paused = !paused;
-          toggle.textContent = paused ? 'PLAY' : 'PAUSE';
-          toggle.setAttribute('aria-label', paused ? 'Start automatic slide rotation' : 'Stop automatic slide rotation');
-          if (paused) stop(); else start();
-        });
-        // Swipe
-        let startX = 0;
-        carousel.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, {passive: true});
-        carousel.addEventListener('touchend', (e) => {
-          const dx = e.changedTouches[0].clientX - startX;
-          if (Math.abs(dx) > 40) go(dx > 0 ? index - 1 : index + 1);
-        });
-        go(0);
       });
     </script>
     <script is:inline>
-      // Scroll reveal
-      if ('IntersectionObserver' in window) {
+      const carousel = document.querySelector('[data-carousel]');
+      if (carousel) {
+        const slides = Array.from(carousel.querySelectorAll('[data-slide]'));
+        const dots = Array.from(carousel.querySelectorAll('[data-carousel-dot]'));
+        const prevButtons = Array.from(carousel.querySelectorAll('[data-carousel-prev]'));
+        const nextButtons = Array.from(carousel.querySelectorAll('[data-carousel-next]'));
+        const rotationToggle = carousel.querySelector('[data-carousel-toggle]');
+        const progressBar = carousel.querySelector('[data-carousel-progress]');
+        const liveRegion = carousel.querySelector('[data-carousel-live]');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const intervalMs = 6500;
+        const playLabel = document.documentElement.lang === 'ja' ? '自動切り替えを開始' : 'Start automatic slide rotation';
+        const pauseLabel = document.documentElement.lang === 'ja' ? '自動切り替えを停止' : 'Stop automatic slide rotation';
+        let index = Math.max(0, slides.findIndex((slide) => slide.classList.contains('is-active')));
+        let timer = 0;
+        let userPaused = false;
+
+        const resetProgress = () => {
+          if (!progressBar) return;
+          progressBar.style.transition = 'none';
+          progressBar.style.width = '0%';
+          if (reduceMotion.matches || userPaused) return;
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              progressBar.style.transition = 'width ' + intervalMs + 'ms linear';
+              progressBar.style.width = '100%';
+            });
+          });
+        };
+
+        const stopAuto = () => {
+          if (timer) window.clearTimeout(timer);
+          timer = 0;
+          if (progressBar) {
+            progressBar.style.transition = 'none';
+            progressBar.style.width = '0%';
+          }
+        };
+
+        const updateRotationToggle = () => {
+          if (!rotationToggle) return;
+          rotationToggle.setAttribute('aria-label', userPaused ? playLabel : pauseLabel);
+          rotationToggle.textContent = userPaused ? 'PLAY' : 'PAUSE';
+        };
+
+        const finePointerHover = window.matchMedia('(hover: hover) and (pointer: fine)');
+        const shouldPauseForHover = () => finePointerHover.matches && carousel.matches(':hover');
+        const shouldPauseForFocus = () => {
+          const active = document.activeElement;
+          return active && carousel.contains(active) && active.matches(':focus-visible');
+        };
+
+        const scheduleAuto = () => {
+          if (reduceMotion.matches || userPaused || document.hidden || slides.length < 2) return;
+          if (shouldPauseForHover() || shouldPauseForFocus()) return;
+          if (timer) window.clearTimeout(timer);
+          resetProgress();
+          timer = window.setTimeout(() => {
+            render(index + 1, false);
+            scheduleAuto();
+          }, intervalMs);
+        };
+
+        const render = (nextIndex, announce) => {
+          index = (nextIndex + slides.length) % slides.length;
+          slides.forEach((slide, i) => {
+            const active = i === index;
+            slide.classList.toggle('is-active', active);
+            slide.setAttribute('aria-hidden', String(!active));
+            slide.querySelectorAll('a, button').forEach((el) => { el.tabIndex = active ? 0 : -1; });
+          });
+          dots.forEach((dot, i) => {
+            const active = i === index;
+            dot.classList.toggle('is-active', active);
+            dot.setAttribute('aria-pressed', String(active));
+          });
+          resetProgress();
+          if (announce && liveRegion) {
+            const title = slides[index]?.querySelector('h2, h3')?.textContent?.replace(/\s+/g, ' ').trim() || ('Slide ' + (index + 1));
+            liveRegion.textContent = 'Slide ' + (index + 1) + ' of ' + slides.length + ': ' + title;
+          }
+        };
+
+        const userGo = (nextIndex) => {
+          stopAuto();
+          render(nextIndex, true);
+          if (!userPaused && !reduceMotion.matches && !shouldPauseForHover() && !shouldPauseForFocus()) scheduleAuto();
+        };
+
+        rotationToggle?.addEventListener('click', () => {
+          userPaused = !userPaused;
+          if (userPaused) stopAuto();
+          else scheduleAuto();
+          updateRotationToggle();
+        });
+
+        const bindMove = (button, delta) => {
+          button.addEventListener('pointerdown', (event) => event.stopPropagation());
+          button.addEventListener('click', (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            userGo(index + delta);
+          });
+        };
+        prevButtons.forEach((button) => bindMove(button, -1));
+        nextButtons.forEach((button) => bindMove(button, 1));
+        dots.forEach((dot, i) => dot.addEventListener('click', () => userGo(i)));
+
+        // Direct path for swipe so the capture-phase click swallower does not block it.
+        carousel.addEventListener('carousel-go', (event) => {
+          const delta = Number(event.detail);
+          if (!Number.isFinite(delta)) return;
+          userGo(index + delta);
+        });
+
+        carousel.addEventListener('mouseenter', () => { if (finePointerHover.matches) stopAuto(); });
+        carousel.addEventListener('mouseleave', () => { if (!userPaused && finePointerHover.matches) scheduleAuto(); });
+        carousel.addEventListener('focusin', (event) => {
+          if (event.target && event.target.matches && event.target.matches(':focus-visible')) stopAuto();
+        });
+        carousel.addEventListener('focusout', () => {
+          window.setTimeout(() => {
+            if (userPaused || reduceMotion.matches) return;
+            if (!shouldPauseForFocus()) scheduleAuto();
+          }, 0);
+        });
+        carousel.addEventListener('keydown', (event) => {
+          if (event.key === 'ArrowLeft') { event.preventDefault(); userGo(index - 1); }
+          if (event.key === 'ArrowRight') { event.preventDefault(); userGo(index + 1); }
+        });
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) stopAuto();
+          else if (!userPaused && !shouldPauseForFocus() && !shouldPauseForHover()) scheduleAuto();
+        });
+        reduceMotion.addEventListener?.('change', () => {
+          if (reduceMotion.matches || userPaused) stopAuto();
+          else scheduleAuto();
+        });
+
+        updateRotationToggle();
+        render(index, false);
+        scheduleAuto();
+      }
+    </script>
+    <script is:inline>
+      /* Gentle scroll reveals. Adds .reveal-ready / .reveal-in only when motion is allowed. */
+      (() => {
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+        if (reduce.matches) return;
+        const targets = document.querySelectorAll('main .case-section, main .case-hero, main .project, main .about-story-grid > *, main .principle-grid > *');
+        if (!targets.length || !('IntersectionObserver' in window)) return;
+        targets.forEach((el) => el.classList.add('reveal-ready'));
         const io = new IntersectionObserver((entries) => {
-          entries.forEach((e) => {
-            if (e.isIntersecting) {
-              e.target.classList.add('reveal-in');
-              io.unobserve(e.target);
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('reveal-in');
+              io.unobserve(entry.target);
             }
           });
-        }, {threshold: 0.12});
-        document.querySelectorAll('.reveal-ready').forEach((el) => io.observe(el));
-      }
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        targets.forEach((el) => io.observe(el));
+      })();
     </script>
   </body>
 </html>
