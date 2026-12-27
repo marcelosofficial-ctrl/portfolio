@@ -200,6 +200,73 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
       <div class="case-status-row"><span>LANGUAGE</span><strong>日本語 / English</strong></div>
       <div class="case-status-foot"><span class="status-dot">SOURCE OF TRUTH / PROJECT PAGE</span></div>
     </div>
+    {(slug === 'revdev' || slug === 'configtrace' || slug === 'exactartifact' || slug === 'gaptrace') && (
+      <div class="hero-visual">
+        {slug === 'revdev' && (
+          <>
+            <figure class="revdev-icon-frame">
+              <img src={`${baseURL}shots/revdev-icon.webp`} alt="RevDevアイコン" width="96" height="96" loading="eager" />
+            </figure>
+            <div class="revdev-providers">
+              <p class="eyebrow">5製品 · 1つの操作面</p>
+              <div class="pipeline-diagram">
+                <div class="pipe-step"><strong>ExactArtifact</strong><small>整合性</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>GapTrace</strong><small>ネットワーク</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>VektorDeck</strong><small>ローカルAI</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>CrashScope</strong><small>診断</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>EasyFlix</strong><small>メディア</small></div>
+              </div>
+            </div>
+          </>
+        )}
+        {slug === 'configtrace' && (
+          <div class="revdev-providers">
+            <p class="eyebrow">スナップショット → 差分 → ジャーナル</p>
+            <div class="pipeline-diagram">
+              <div class="pipe-step"><strong>スナップショット</strong><small>決定論的</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>フィールド差分</strong><small>意味のある</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>リダクション</strong><small>機密キー</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>JSONL</strong><small>イベント駆動</small></div>
+            </div>
+          </div>
+        )}
+        {slug === 'exactartifact' && (
+          <div class="revdev-providers">
+            <p class="eyebrow">ハッシュ → マニフェスト → 照合</p>
+            <div class="pipeline-diagram">
+              <div class="pipe-step"><strong>ストリーム</strong><small>SHA-256</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>マニフェスト</strong><small>決定論的</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>比較</strong><small>正確な不一致</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>報告</strong><small>CLI + WPF</small></div>
+            </div>
+          </div>
+        )}
+        {slug === 'gaptrace' && (
+          <div class="revdev-providers">
+            <p class="eyebrow">プローブ → 記録 → 分類</p>
+            <div class="pipeline-diagram">
+              <div class="pipe-step"><strong>DNS</strong><small>解決</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>TCP</strong><small>到達</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>HTTP</strong><small>応答</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>CSV証拠</strong><small>瞬断</small></div>
+            </div>
+          </div>
+        )}
+      </div>
+    )}
   </section>
 
   <section class="case-media-section wrap" aria-label="プロジェクトの実画面・証拠">
@@ -249,352 +316,6 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
           <p class="mono case-scan">公開GUIリリースなし。判断は証拠に辿れる。</p>
         </div>
       </div>
-    ) : slug === 'configtrace' ? (
-      <div class="revdev-visual">
-        <div class="revdev-providers">
-          <p class="eyebrow">スナップショット → 差分 → ジャーナル</p>
-          <div class="pipeline-diagram">
-            <div class="pipe-step"><strong>スナップショット</strong><small>決定論的</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>フィールド差分</strong><small>意味のある</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>リダクション</strong><small>機密キー</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>JSONL</strong><small>イベント駆動</small></div>
-          </div>
-          <p class="mono case-scan">独立した証拠プロバイダー。デフォルトオフ。プロセス分離。</p>
-        </div>
-      </div>
-    ) : slug === 'exactartifact' ? (
-      <div class="revdev-visual">
-        <div class="revdev-providers">
-          <p class="eyebrow">ハッシュ → マニフェスト → 一致</p>
-          <div class="pipeline-diagram">
-            <div class="pipe-step"><strong>ストリーム</strong><small>SHA-256</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>マニフェスト</strong><small>決定論的</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>比較</strong><small>正確な不一致</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>報告</strong><small>CLI + WPF</small></div>
-          </div>
-          <p class="mono case-scan">これは本当にテストした成果物か。</p>
-        </div>
-      </div>
-    ) : slug === 'gaptrace' ? (
-      <div class="revdev-visual">
-        <div class="revdev-providers">
-          <p class="eyebrow">プローブ → 記録 → 分類</p>
-          <div class="pipeline-diagram">
-            <div class="pipe-step"><strong>DNS</strong><small>解決</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>TCP</strong><small>到達</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>HTTP</strong><small>応答</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>CSV証拠</strong><small>瞬断</small></div>
-          </div>
-          <p class="mono case-scan">通常の接続確認では見逃す短いギャップ。</p>
-        </div>
-      </div>
-    ) : slug === 'revdev' ? (
-      <div class="revdev-visual">
-        <figure class="revdev-icon-frame">
-          <img src={`${baseURL}shots/revdev-icon.webp`} alt="RevDevアイコン" width="96" height="96" loading="eager" />
-          <figcaption class="mono">ICON · コントロールサーフェス</figcaption>
-        </figure>
-        <div class="revdev-providers">
-          <p class="eyebrow">5製品 · 1つの操作面</p>
-          <div class="pipeline-diagram">
-            <div class="pipe-step"><strong>ExactArtifact</strong><small>整合性</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>GapTrace</strong><small>ネットワーク</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>VektorDeck</strong><small>ローカルAI</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>CrashScope</strong><small>診断</small></div>
-            <span class="pipe-arrow">→</span>
-            <div class="pipe-step"><strong>EasyFlix</strong><small>メディア</small></div>
-          </div>
-          <p class="mono case-scan">UIは状態を示す。Dev Relayがguardedな作業を実行。公開リリースなし。</p>
-        </div>
-      </div>
-    ) : (
-      <div class="case-media-card case-evidence-console mono" aria-label="設計・検証状態">
-        <div><span>PROJECT</span><b>{project.title}</b></div>
-        <div><span>STATUS</span><b class="accent-value">{project.status}</b></div>
-        <div><span>ACCESS</span><b>{project.access}</b></div>
-        <div><span>EVIDENCE</span><b>TRACEABLE</b></div>
-      </div>
-    )}
-  </section>
-
-  {(slug === 'crashscope' || slug === 'easyflix' || slug === 'vektordeck' || slug === 'configtrace' || slug === 'gaptrace' || slug === 'exactartifact' || slug === 'rainmeter-clock' || slug === 'reseller-ai' || slug === 'revdev') && (
-    <section class="case-section wrap">
-      <div class="bento-proof" aria-label="公開済みの数値">
-        {slug === 'crashscope' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">リリース</span>
-              <h3>1.2.0 公開 · 1.3 開発中</h3>
-              <p>ネイティブ WPF/WebView2 シェル。266/266 自動テスト。Event Log + WER。ローカルファースト。</p>
-            </article>
-            <article class="bento-card"><span class="mono">テスト</span><strong>266/266</strong><small>自動 .NET</small></article>
-            <article class="bento-card"><span class="mono">CPU</span><strong>0.2365%</strong><small>平均・測定値</small></article>
-            <article class="bento-card"><span class="mono">ワーキングセット</span><strong>91.71 MB</strong><small>平均・1.1 サンプル</small></article>
-          </>
-        )}
-        {slug === 'easyflix' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">リリース</span>
-              <h3>1.4.0 公開 · MIT</h3>
-              <p>読み取り専用の複数ドライブ発見。視聴状態の継続。219 自動テスト。インストーラー + ポータブル。</p>
-            </article>
-            <article class="bento-card"><span class="mono">テスト</span><strong>219</strong><small>自動 · 警告 0</small></article>
-            <article class="bento-card"><span class="mono">スタック</span><strong>WPF</strong><small>.NET 10 · SQLite</small></article>
-            <article class="bento-card"><span class="mono">モデル</span><strong>ローカル</strong><small>ファースト</small></article>
-          </>
-        )}
-        {slug === 'vektordeck' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">ソース</span>
-              <h3>1.0.0 公開 · MIT</h3>
-              <p>ローカル GGUF ワークステーション管理。ランタイム安全性。説明可能な起動推奨。パッケージ化インストーラーなし。</p>
-            </article>
-            <article class="bento-card"><span class="mono">CI</span><strong>63</strong><small>テスト合格</small></article>
-            <article class="bento-card"><span class="mono">スタック</span><strong>FastAPI</strong><small>React · TypeScript</small></article>
-            <article class="bento-card"><span class="mono">モデル</span><strong>ローカル</strong><small>ループバック</small></article>
-          </>
-        )}
-        {slug === 'configtrace' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">リリース</span>
-              <h3>1.0.1 · Rust</h3>
-              <p>決定論的スナップショット、意味のある差分、リダクション、JSONL。平均ワーキングセット 4.96 MB。測定CPU 0%。</p>
-            </article>
-            <article class="bento-card"><span class="mono">メモリ</span><strong>4.96 MB</strong><small>平均ワーキングセット</small></article>
-            <article class="bento-card"><span class="mono">CPU</span><strong>0%</strong><small>測定平均</small></article>
-            <article class="bento-card"><span class="mono">状態</span><strong>1.0.1</strong><small>公開済み</small></article>
-          </>
-        )}
-        {slug === 'gaptrace' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">リリース</span>
-              <h3>1.0.0 · Go</h3>
-              <p>DNS、TCP、HTTP を同時に記録。ピークワーキングセット 16.2 MB。検証CPU 0.016 秒。</p>
-            </article>
-            <article class="bento-card"><span class="mono">メモリ</span><strong>16.2 MB</strong><small>ピーク</small></article>
-            <article class="bento-card"><span class="mono">CPU</span><strong>0.016 s</strong><small>検証ラン</small></article>
-            <article class="bento-card"><span class="mono">プローブ</span><strong>DNS</strong><small>TCP · HTTP · 同時</small></article>
-          </>
-        )}
-        {slug === 'exactartifact' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">リリース</span>
-              <h3>1.0.0 · C# / .NET</h3>
-              <p>22 自動テストを通過。ストリーミング SHA-256。CLI と WPF。</p>
-            </article>
-            <article class="bento-card"><span class="mono">テスト</span><strong>22</strong><small>通過</small></article>
-            <article class="bento-card"><span class="mono">ハッシュ</span><strong>SHA-256</strong><small>ストリーミング</small></article>
-            <article class="bento-card"><span class="mono">画面</span><strong>WPF</strong><small>CLI もあり</small></article>
-          </>
-        )}
-        {slug === 'rainmeter-clock' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">リリース</span>
-              <h3>1.0.0 · Rainmeter</h3>
-              <p>秒なしの CPU 0.0086%。追加ワーキングセットは約 2.17〜2.35 MB。ネットワーク計測なし。</p>
-            </article>
-            <article class="bento-card"><span class="mono">CPU</span><strong>0.0086%</strong><small>秒なし</small></article>
-            <article class="bento-card"><span class="mono">メモリ</span><strong>2.17 MB</strong><small>〜 2.35 MB 追加</small></article>
-            <article class="bento-card"><span class="mono">通信</span><strong>なし</strong><small>ネットワーク計測なし</small></article>
-          </>
-        )}
-        {slug === 'reseller-ai' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">フィールド</span>
-              <h3>検証済み · GUI なし</h3>
-              <p>公開 GUI はありません。フィールド側の件数は、正規アイテム 750+、現物観測 1,000+、市場観測 1,800+。</p>
-            </article>
-            <article class="bento-card"><span class="mono">アイテム</span><strong>750+</strong><small>正規</small></article>
-            <article class="bento-card"><span class="mono">現物</span><strong>1,000+</strong><small>観測</small></article>
-            <article class="bento-card"><span class="mono">市場</span><strong>1,800+</strong><small>観測</small></article>
-          </>
-        )}
-        {slug === 'revdev' && (
-          <>
-            <article class="bento-card bento-focal">
-              <span class="mono">状態</span>
-              <h3>開発中 · 公開なし</h3>
-              <p>受け入れは未完了です。公開リリースはありません。画面は操作面、実行は Dev Relay です。</p>
-            </article>
-            <article class="bento-card"><span class="mono">画面</span><strong>.NET 8</strong><small>WPF</small></article>
-            <article class="bento-card"><span class="mono">実行</span><strong>Dev Relay</strong><small>guarded</small></article>
-            <article class="bento-card"><span class="mono">公開</span><strong>なし</strong><small>受け入れ未完了</small></article>
-          </>
-        )}
-      </div>
-    </section>
-  )}
-
-  <section class="case-section wrap case-intro-grid" id="problem">
-    <div><p class="eyebrow">課題</p><h2>実際の問題を、検証可能なシステムにする。</h2></div>
-    <div class="case-long-copy"><p>{project.problem}</p><p>{project.description}</p></div>
-  </section>
-
-  <section class="case-section wrap" id="architecture">
-    <div class="case-section-heading"><p class="eyebrow">Architecture</p><h2>境界を明確にして、何を証明できるかを残す。</h2><p>{project.architecture}</p></div>
-    {slug === 'easyflix' && (
-      <div class="architecture-flow" aria-label="ローカルファイルが画面になるまで">
-        <div class="arch-node arch-input"><span class="mono">01</span><strong>ファイル</strong><small>最終的な真実</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">02</span><strong>発見</strong><small>複数ドライブ</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">03</span><strong>状態</strong><small>ローカルSQLite</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node arch-output"><span class="mono">04</span><strong>画面</strong><small>視聴状態つきWPF</small></div>
-      </div>
-    )}
-    {slug === 'configtrace' && (
-      <div class="architecture-flow" aria-label="設定変更がジャーナルになるまで">
-        <div class="arch-node arch-input"><span class="mono">01</span><strong>スナップショット</strong><small>決定論的な記録</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">02</span><strong>差分</strong><small>意味のある値の変化</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">03</span><strong>リダクション</strong><small>privacy-aware</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node arch-output"><span class="mono">04</span><strong>JSONL</strong><small>ジャーナル</small></div>
-      </div>
-    )}
-    {slug === 'gaptrace' && (
-      <div class="architecture-flow" aria-label="並行プローブのあとで分類">
-        <div class="arch-node arch-input"><span class="mono">同時</span><strong>DNS</strong><small>名前解決</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">同時</span><strong>TCP</strong><small>到達性</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">同時</span><strong>HTTP</strong><small>アプリ層</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node arch-output"><span class="mono">その後</span><strong>分類</strong><small>短い通信断</small></div>
-      </div>
-    )}
-    {slug === 'exactartifact' && (
-      <div class="architecture-flow" aria-label="成果物が差分報告になるまで">
-        <div class="arch-node arch-input"><span class="mono">01</span><strong>ファイル</strong><small>またはフォルダ</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">02</span><strong>SHA-256</strong><small>ストリームで計算</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">03</span><strong>マニフェスト</strong><small>決定論的</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node arch-output"><span class="mono">04</span><strong>差分</strong><small>正確な報告</small></div>
-      </div>
-    )}
-    {slug === 'crashscope' && (
-      <>
-        <div class="architecture-flow" aria-label="CrashScopeを構成するもの">
-          <div class="arch-node"><span class="mono">UI</span><strong>シェル</strong><small>WPF / WebView2</small></div>
-          <div class="arch-arrow">+</div>
-          <div class="arch-node"><span class="mono">記録</span><strong>インシデント</strong><small>永続</small></div>
-          <div class="arch-arrow">+</div>
-          <div class="arch-node"><span class="mono">収集</span><strong>Event Log</strong><small>WER</small></div>
-          <div class="arch-arrow">+</div>
-          <div class="arch-node"><span class="mono">計測</span><strong>テレメトリ</strong><small>ハードウェア</small></div>
-          <div class="arch-arrow">+</div>
-          <div class="arch-node"><span class="mono">共有</span><strong>バンドル</strong><small>プライバシーを考慮</small></div>
-        </div>
-        <div class="pipeline-diagram mono" aria-label="診断証拠の流れ">
-          <div class="pipe-step"><span>01</span><strong>Event Log + WER</strong><small>Windowsの証拠</small></div>
-          <div class="pipe-arrow">→</div>
-          <div class="pipe-step"><span>02</span><strong>プライバシーを考慮した編集</strong><small>機微なキーを除去</small></div>
-          <div class="pipe-arrow">→</div>
-          <div class="pipe-step"><span>03</span><strong>ローカルSQLite証拠</strong><small>セッションとインシデント</small></div>
-          <div class="pipe-arrow">→</div>
-          <div class="pipe-step"><span>04</span><strong>サポートバンドル</strong><small>証拠に比例した結論</small></div>
-        </div>
-      </>
-    )}
-    {slug === 'vektordeck' && (
-      <div class="architecture-flow" aria-label="VektorDeckの分離">
-        <div class="arch-node arch-input"><span class="mono">01</span><strong>UI</strong><small>React / TypeScript</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">02</span><strong>API</strong><small>loopback のみ</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">03</span><strong>サービス</strong><small>Python</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node arch-output"><span class="mono">04</span><strong>記録</strong><small>SQLite とログ</small></div>
-      </div>
-    )}
-    {slug === 'revdev' && (
-      <div class="architecture-flow" aria-label="操作面と実行の分離">
-        <div class="arch-node arch-input"><span class="mono">UI</span><strong>操作面</strong><small>実行権限はない</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node"><span class="mono">実行</span><strong>Dev Relay</strong><small>guarded execution</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node arch-output"><span class="mono">外</span><strong>再開できる状態</strong><small>Git と exact results</small></div>
-      </div>
-    )}
-    {slug === 'reseller-ai' && (
-      <div class="architecture-flow" aria-label="写真から判断まで">
-        <div class="arch-node arch-input"><span class="mono">01</span><strong>写真</strong><small>店頭</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">02</span><strong>現物</strong><small>状態</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">03</span><strong>識別</strong><small>情報</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">04</span><strong>市場</strong><small>証拠</small></div>
-        <div class="arch-arrow">→</div>
-        <div class="arch-node arch-output"><span class="mono">05</span><strong>判断</strong><small>BUY / RESEARCH / SKIP</small></div>
-      </div>
-    )}
-    {slug === 'rainmeter-clock' && (
-      <div class="architecture-flow" aria-label="MinimalClockの範囲">
-        <div class="arch-node"><span class="mono">01</span><strong>文字</strong><small>タイポグラフィ</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">02</span><strong>設定</strong><small>最小限</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node"><span class="mono">03</span><strong>性能</strong><small>実測</small></div>
-        <div class="arch-arrow">+</div>
-        <div class="arch-node arch-output"><span class="mono">04</span><strong>配布</strong><small>パッケージ</small></div>
-      </div>
-    )}
-    <div class="architecture-note mono"><span>STATE</span><p>{project.status}</p></div>
-  </section>
-
-  <section class="case-section wrap" id="evidence">
-    <div class="case-section-heading"><p class="eyebrow">Evidence</p><h2>「まだ証明できない」ことも状態として残す。</h2><p>{project.evidence}</p></div>
-    <div class="field-console mono">
-      <div><span>project</span><b>{project.title}</b></div>
-      <div><span>status</span><b class="accent-value">{project.status}</b></div>
-      <div><span>stack</span><b>{project.stack}</b></div>
-      <div><span>access</span><b>{project.access}</b></div>
-    </div>
-    {slug === 'rainmeter-clock' && (
-      <div class="measured-bars" aria-label="英語版と同じworking set">
-        <div class="bar-row"><span>基準</span><div class="bar" style="--w:89.02%"><i></i></div><b>57.86 MB</b></div>
-        <div class="bar-row"><span>秒なし</span><div class="bar" style="--w:92.35%"><i></i></div><b>60.03 MB</b></div>
-        <div class="bar-row"><span>秒あり</span><div class="bar" style="--w:92.63%"><i></i></div><b>60.21 MB</b></div>
-        <small>英語版と同じ測定です。目盛りは 0〜65 MB。新しい測定ではありません。</small>
-      </div>
-    )}
-  </section>
-
-  <section class="case-section wrap">
-    <div class="case-section-heading"><p class="eyebrow">Engineering note</p><h2>失敗や制約を、次の設計判断へ。</h2><p>{project.lessons}</p></div>
-  </section>
-
-  <section class="case-section case-closing wrap">
-    <p class="eyebrow">{project.title}</p>
-    <h2>日本語ページも、現在の公開状態をそのまま表現します。</h2>
-    <p>このページは英語版と同じプロジェクト一覧・状態・アクセス境界を日本語で確認できるようにしたものです。公開版、開発中、ソースのみの区別を崩しません。</p>
-    <div class="case-actions">
-      <a class="button primary" href={englishPath} lang="en" hreflang="en">English case study ↗</a>
-      <a class="button" href="/ja/">日本語トップへ ↑</a>
-    </div>
+    ) : null}
   </section>
 </BaseLayout>
