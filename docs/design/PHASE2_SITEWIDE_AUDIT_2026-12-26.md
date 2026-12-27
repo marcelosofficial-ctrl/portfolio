@@ -31,9 +31,27 @@ Results at emulated 1440×900 and 390×844:
 
 Live deploy of the elevation commits: VERIFIED via last-modified timestamps and content read-back.
 
+## Phase 2 mobile polish batch (2026-12-27) — VERIFIED in source
+
+Concrete gaps found on live 390px:
+- Homepage carousel small-project motif labels (`RAINMETER`, `MANIFEST / MATCH`) rendered at ~6.72px.
+- About page meta at ~7.3px.
+- Low contrast gray on some meta text.
+
+Shipped in `src/styles/apple-stunning.css` (commit `a2b2778`):
+- Mobile typography floor: meta labels raised to 0.72rem (~11.5px) with improved color `#a8b0b4` and letter-spacing.
+- Spacing rhythm: extra air under identity hero, between project tiers, and in small-project grid on ≤820px.
+- Applies to EN + JA (shared CSS).
+
+## verify-dist pixel/layout guard
+
+- Present: `scripts/verify-dist.mjs` (routes, assets, content, language pairs, privacy, link integrity) + `scripts/verify-artifacts.mjs`.
+- Wired in package.json: `"verify": "node scripts/verify-dist.mjs && node scripts/verify-artifacts.mjs"` and `"build:verify": "npm run build && npm run verify"`.
+- Full run: NOT RUN here (Node 20.20.2; Astro 7 requires ≥22.23.4 for build).
+
 ## Remaining
 
-- Optional verify-dist pixel guard: NOT RUN.
-- `npm run build:verify` on Node 22: NOT RUN (current environment Node 20.20.2; Astro requires ≥22.23.4).
+- Live Pages deploy of the typography floor: pending verification after Actions completes.
+- Optional deeper contrast/interaction pass or Node 22 build:verify.
 
-Next action: optional deeper visual/contrast/interaction checks or Node 22 build:verify if environment available. No concrete visual gaps found in this audit pass.
+Next action: verify live deploy of `a2b2778` on homepage/about at 390px, then optional Node 22 build:verify.
