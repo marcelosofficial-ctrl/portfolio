@@ -21,6 +21,14 @@
   background: #090c0d;
 }
 
+/* Keep low-res EasyFlix details capture crisp: natural is 900×509.
+   Cap display so even at 2x DPR it is not upscaled. */
+.product-shot img[src*="details.webp"] {
+  max-width: 450px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .product-shot figcaption {
   display: grid;
   grid-template-columns: 150px minmax(0,1fr);
@@ -58,4 +66,7 @@
   .product-shot { margin-top: 26px; }
   .product-shot figcaption { grid-template-columns: 1fr; gap: 8px; padding: 16px; }
   .product-shot-evidence { margin-top: 36px; }
+  .product-shot img[src*="details.webp"] {
+    max-width: 300px; /* ~3x safety on phones */
+  }
 }
