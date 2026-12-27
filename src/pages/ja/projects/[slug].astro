@@ -200,6 +200,73 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
       <div class="case-status-row"><span>LANGUAGE</span><strong>日本語 / English</strong></div>
       <div class="case-status-foot"><span class="status-dot">SOURCE OF TRUTH / PROJECT PAGE</span></div>
     </div>
+    {(slug === 'revdev' || slug === 'configtrace' || slug === 'exactartifact' || slug === 'gaptrace') && (
+      <div class="hero-visual">
+        {slug === 'revdev' && (
+          <>
+            <figure class="revdev-icon-frame">
+              <img src={`${baseURL}shots/revdev-icon.webp`} alt="RevDevアイコン" width="96" height="96" loading="eager" />
+            </figure>
+            <div class="revdev-providers">
+              <p class="eyebrow">5製品 · 1つの操作面</p>
+              <div class="pipeline-diagram">
+                <div class="pipe-step"><strong>ExactArtifact</strong><small>整合性</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>GapTrace</strong><small>ネットワーク</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>VektorDeck</strong><small>ローカルAI</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>CrashScope</strong><small>診断</small></div>
+                <span class="pipe-arrow">→</span>
+                <div class="pipe-step"><strong>EasyFlix</strong><small>メディア</small></div>
+              </div>
+            </div>
+          </>
+        )}
+        {slug === 'configtrace' && (
+          <div class="revdev-providers">
+            <p class="eyebrow">スナップショット → 差分 → ジャーナル</p>
+            <div class="pipeline-diagram">
+              <div class="pipe-step"><strong>スナップショット</strong><small>決定論的</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>フィールド差分</strong><small>意味のある</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>リダクション</strong><small>機密キー</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>JSONL</strong><small>イベント駆動</small></div>
+            </div>
+          </div>
+        )}
+        {slug === 'exactartifact' && (
+          <div class="revdev-providers">
+            <p class="eyebrow">ハッシュ → マニフェスト → 照合</p>
+            <div class="pipeline-diagram">
+              <div class="pipe-step"><strong>ストリーム</strong><small>SHA-256</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>マニフェスト</strong><small>決定論的</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>比較</strong><small>正確な不一致</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>報告</strong><small>CLI + WPF</small></div>
+            </div>
+          </div>
+        )}
+        {slug === 'gaptrace' && (
+          <div class="revdev-providers">
+            <p class="eyebrow">プローブ → 記録 → 分類</p>
+            <div class="pipeline-diagram">
+              <div class="pipe-step"><strong>DNS</strong><small>解決</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>TCP</strong><small>到達</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>HTTP</strong><small>応答</small></div>
+              <span class="pipe-arrow">→</span>
+              <div class="pipe-step"><strong>CSV証拠</strong><small>瞬断</small></div>
+            </div>
+          </div>
+        )}
+      </div>
+    )}
   </section>
 
   <section class="case-media-section wrap" aria-label="プロジェクトの実画面・証拠">
