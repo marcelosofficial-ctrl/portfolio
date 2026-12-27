@@ -10,24 +10,18 @@ Started after owner directive. Single writer on `portfolio` `main`. Labels: VERI
 
 ## Liquid Glass + CSS restore
 
-- apple-stunning.css fully restored from `00bf630` base (print rules, `.case-scan`, anchor `scroll-margin-top`, homepage 3+2 `.identity-proof` grid) + EasyFlix Liquid Glass + Phase 2 hero-visual rules. Commit `e83ec2c`, SHA `b733ae6cccc29d87d77324cd640df548f485fffe`.
+- apple-stunning.css restored with print, case-scan, scroll-margin, 3+2 proof grid, EasyFlix glass, Phase 2 hero rules, and standalone `.revdev-visual` layout rule. Commit `6f00436`.
 
 ## Hero upgrades
 
-- EN: RevDev, ConfigTrace, ExactArtifact, GapTrace heroes elevated with existing designed pipeline diagrams (no invented content).
-
-## JA hero parity
-
-- Truncated stub was written earlier due to content-size limits. **Restored byte-for-byte** from clean commit `9d2a4f0`. Size 40160, SHA `9f194160602e119c29df8e84a6c473802848dd63`. Commit `9bd721ed`. Build-breaking stub removed.
-- JA hero parity (additive insert of existing diagrams into case-hero) still pending and must be done as a small edit on the full file.
+- EN: RevDev, ConfigTrace, ExactArtifact, GapTrace, VektorDeck, MinimalClock heroes elevated with existing assets/diagrams.
+- JA: hero parity added as a small additive insert for RevDev / ConfigTrace / ExactArtifact / GapTrace. Commit `3996ee5`.
 
 ## Remaining
 
-- JA hero parity as a small additive edit on the restored full file.
-- Elevate remaining dry EN heroes: reseller-ai, crashscope, vektordeck, rainmeter-clock.
-- Restore missing `.revdev-visual` layout rule from `00bf630` if not already present.
-- Full 1440/390 EN+JA visual audit.
+- Elevate remaining dry EN heroes: reseller-ai (visual already in media), crashscope.
+- Full 1440/390 EN+JA visual audit after these deploys.
 - Optional verify-dist pixel guard.
 - build:verify on Node 22.
 
-Next action: confirm Pages deploy is green after this restore, then do JA hero parity as a small additive edit.
+Next action: elevate reseller-ai and crashscope heroes using existing assets.
