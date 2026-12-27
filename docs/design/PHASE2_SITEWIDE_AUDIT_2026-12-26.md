@@ -43,15 +43,27 @@ Shipped in `src/styles/apple-stunning.css` (commit `a2b2778`):
 - Spacing rhythm: extra air under identity hero, between project tiers, and in small-project grid on ≤820px.
 - Applies to EN + JA (shared CSS).
 
+## URGENT RECOVERY (2026-12-27) — VERIFIED
+
+- Truncated `src/styles/apple-stunning.css` on main (commits 8fcee34..2228c37) restored verbatim from verified blob at `a2b2778dc248464f2881b1f9c1b8c59a68b021ba`.
+- Restored blob SHA: `57287f70bf18e6be078b35d61b03b26e6ed44df6`, size 21961 bytes (exact match).
+- Commit: `db853dcc298523d3ca3370acd64834a52859ab06`.
+- Prevention: all new additive polish now lives in dedicated `src/styles/phase2-polish.css` (imported after apple-stunning.css in BaseLayout.astro). Large CSS files are never rewritten from generated text blobs.
+
+## Phase 2b additive polish (phase2-polish.css)
+
+- Stronger mobile typography floor (`max(0.72rem, 11.5px)`), muted contrast `#a8b0b4`, slightly richer card padding, and consistent press-scale feedback.
+- Commit: `3bad8a222923c6c8d145ba30db1f2a2bec2a7474` (stylesheet) + BaseLayout import in `c13f4dcee47b3d8a2f69bf5496b55ecb594334d3`.
+
 ## verify-dist pixel/layout guard
 
-- Present: `scripts/verify-dist.mjs` (routes, assets, content, language pairs, privacy, link integrity) + `scripts/verify-artifacts.mjs`.
-- Wired in package.json: `"verify": "node scripts/verify-dist.mjs && node scripts/verify-artifacts.mjs"` and `"build:verify": "npm run build && npm run verify"`.
+- Present: `scripts/verify-dist.mjs` + `scripts/verify-artifacts.mjs`.
+- Wired in package.json.
 - Full run: NOT RUN here (Node 20.20.2; Astro 7 requires ≥22.23.4 for build).
 
 ## Remaining
 
-- Live Pages deploy of the typography floor: pending verification after Actions completes.
-- Optional deeper contrast/interaction pass or Node 22 build:verify.
+- Live Pages deploy of the restore + phase2-polish: pending verification after Actions completes.
+- Optional Node 22 build:verify.
 
-Next action: verify live deploy of `a2b2778` on homepage/about at 390px, then optional Node 22 build:verify.
+Next action: verify live deploy of restore + phase2-polish at 390px (EN + /ja/), then optional Node 22 build:verify.
