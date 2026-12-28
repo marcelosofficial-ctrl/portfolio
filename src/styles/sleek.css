@@ -163,3 +163,9 @@ html body .easyflix-shot-overlay :is(span, b) { white-space: nowrap; }
 }
 /* Keep a size before the lazy image arrives: at zero height it is never requested, so the capture stays missing. */
 main .priority-screenshot.priority-screenshot img { aspect-ratio: auto 16 / 9; }
+
+/* Two facts, two tidy chips. One long pill broke badly in the narrow carousel column. */
+html body main:has(.identity-hero) .project-state.is-split { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 6px; padding: 0; border: 0; background: none; box-shadow: none; backdrop-filter: none; max-width: 100%; }
+.project-state.is-split > i { display: none; }
+.project-state.is-split > span { white-space: nowrap; padding: 6px 10px; border: 1px solid rgba(214, 255, 87, .3); border-radius: 980px; background: rgba(214, 255, 87, .04); }
+.project-state.is-split > span:first-child { border-color: rgba(229, 201, 111, .42); color: #e5c96f; }
