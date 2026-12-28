@@ -1,0 +1,54 @@
+// Text effects and cursor light. Without JS or with reduced motion the page stays as written.
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Screen readers get the real text once; the animated copy is hidden from them.
+const stage = (el) => {
+  const text = el.textContent;
+  const real = Object.assign(document.createElement('span'), { className: 'visually-hidden', textContent: text });
+  const show = document.createElement('span');
+  show.setAttribute('aria-hidden', 'true');
+  el.replaceChildren(real, show);
+  return [text, show];
+};
+
+// Untyped characters stay in place but invisible, so nothing on the page shifts.
+const run = (el, ms, frame) => {
+  const [text, show] = stage(el);
+  let step = 0;
+  const tick = () => {
+    const [shown, rest, done] = frame(text, step++);
+    show.replaceChildren(shown, Object.assign(document.createElement('span'), { className: 'fx-rest', textContent: rest }));
+    if (!done) setTimeout(tick, ms);
+  };
+  tick();
+};
+
+const effects = {
+  decode: (el) => run(el, 40, (t, s) => {
+    const out = [...t].map((c, i) => (c === ' ' || s >= i + 10 ? c : Math.random() > 0.5 ? '1' : '0')).join('');
+    return [out, '', s >= t.length + 10];
+  }),
+  type: (el) => run(el, 70, (t, s) => [t.slice(0, s), t.slice(s), s >= t.length]),
+  blur: (el) => el.classList.add('fx-blur-in'),
+};
+
+if (!still) {
+  const seen = new IntersectionObserver((entries) => entries.forEach(({ isIntersecting, target }) => {
+    if (!isIntersecting) return;
+    seen.unobserve(target);
+    effects[target.dataset.fx](target);
+  }), { threshold: 0.6 });
+  document.querySelectorAll('[data-fx]').forEach((el) => seen.observe(el));
+
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('main .project').forEach((card) => {
+      const glow = Object.assign(document.createElement('span'), { className: 'fx-glow' });
+      glow.setAttribute('aria-hidden', 'true');
+      card.append(glow);
+      card.addEventListener('pointermove', (e) => {
+        const box = card.getBoundingClientRect();
+        glow.style.translate = `${e.clientX - box.left}px ${e.clientY - box.top}px`;
+      }, { passive: true });
+    });
+  }
+}

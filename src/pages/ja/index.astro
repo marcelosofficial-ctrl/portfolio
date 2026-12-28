@@ -11,7 +11,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <section class="hero identity-hero wrap ja-home">
     <div class="identity-grid">
       <div class="identity-main">
-        <div class="identity-kicker mono"><span class="identity-dot"></span><span>MARCELO ELLWANGER</span><span class="identity-kicker-muted">SOFTWARE · SYSTEMS · AI</span></div>
+        <div class="identity-kicker mono"><span class="identity-dot"></span><span>MARCELO ELLWANGER</span><span class="identity-kicker-muted" data-fx="decode">SOFTWARE · SYSTEMS · AI</span></div>
         <h1 class="identity-name">ソフトウェアと<br />システムをつくる。</h1>
         <p class="identity-target-roles">ソフトウェア開発 · QA / 自動化 · テクニカルシステム</p>
         <div class="identity-statement">
@@ -24,7 +24,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <a class="button" href="/ja/resume/software/">ソフトウェア / QA 英文レジュメ ↗</a>
         </div>
         <div class="identity-foot mono">
-          <span>日本在住</span><i></i><span>REMOTE / GLOBAL</span><i></i><span>実用から始める</span>
+          <span>日本在住</span><i></i><span>REMOTE / GLOBAL</span><i></i><span data-fx="type">実用から始める</span>
         </div>
       </div>
 
@@ -78,6 +78,10 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </div>
   </section>
 
+  <div class="fx-strip" aria-hidden="true"><div>
+    {['crashscope-overview', 'easyflix-home', 'vektordeck-dashboard', 'revdev-dashboard'].map((shot) => <img src={`${baseURL}shots/${shot}.webp`} alt="" width="2560" height="1440" loading="lazy" decoding="async" />)}
+  </div></div>
+
   <section class="section wrap" id="work">
   <div class="section-head"><p class="eyebrow">主なプロジェクト</p><div><h2>実際の課題から生まれたプロジェクト。</h2><p class="section-intro">リリース済み、現在開発中、そして小さな完成品を明確に分けています。まず現在の主要3システム、その後にフィールド検証済みのシステムを紹介します。</p></div></div>
 
@@ -85,7 +89,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <div class="project-tier-head"><div><p class="eyebrow">主力プロダクト</p><h3>まず開いてほしい3つのシステム。</h3></div><p>CrashScopeとEasyFlixはWindows製品として公開済み。VektorDeckはローカルAI向けの公開ソースリリースです。リリースと検証の根拠が明確な3つを最初に紹介します。</p></div>
     <div class="active-project-grid">
       <a class="project compact-project priority-project crashscope-project" href="/ja/projects/crashscope/">
-        <div class="project-top"><span class="eyebrow">01 · Windows診断</span><span class="project-state active is-mixed">1.3 開発中 · 1.2.0 公開</span></div><h3>CrashScope</h3>
+        <div class="project-top"><span class="eyebrow">01 · Windows診断</span><span class="project-state active is-mixed">1.3 開発中 · 1.2.0 公開</span></div><h3 data-fx="blur">CrashScope</h3>
         <p>WPF/WebView2デスクトップシェルを備え、Event Log、WER、ハードウェア情報、継続保存されるインシデント証拠をローカルで扱うWindowsクラッシュ診断システム。</p>
         <span class="status-note">1.3は現在の開発ライン。1.2.0が公開版で、266/266の自動テストを備えています。公開版のダウンロードは1.2.0のままです。</span>
         <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/crashscope-overview.webp'} alt="CrashScopeの概要画面(ライブ指標と現在のワークロード)" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>CRASHSCOPE / OVERVIEW</b></figcaption></figure>
@@ -94,7 +98,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       </a>
 
       <a class="project compact-project priority-project easyflix-project" href="/ja/projects/easyflix/">
-        <div class="project-top"><span class="eyebrow">02 · Windowsローカルメディア</span><span class="project-state active is-released">1.4.0 公開</span></div><h3>EasyFlix</h3>
+        <div class="project-top"><span class="eyebrow">02 · Windowsローカルメディア</span><span class="project-state active is-released">1.4.0 公開</span></div><h3 data-fx="blur">EasyFlix</h3>
         <p>複数ドライブ上の実ファイルを中心に、視聴状態、アートワーク、字幕、メタデータを扱うストリーミング風WPFメディアライブラリ。</p>
         <span class="status-note">1.4.0をMITで公開済み。プライバシーサニタイズとGitHubリリース検証も完了しています。</span>
         <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/easyflix-home.webp'} alt="EasyFlixのホーム画面(実際のローカルライブラリ)" width="2560" height="1440" loading="lazy" decoding="async" /><div class="easyflix-shot-overlay mono" aria-hidden="true"><span>LOCAL LIBRARY</span><div><b>FILESYSTEM</b><i></i><b>WATCH STATE</b><i></i><b>PLAYBACK</b></div></div><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>EASYFLIX / HOME</b></figcaption></figure>
@@ -104,7 +108,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
       <a class="project compact-project priority-project vektordeck-project" href="/ja/projects/vektordeck/">
           <div class="project-top"><span class="eyebrow">03 · ローカルAIワークステーション</span><span class="project-state is-source">1.0.0 公開ソース</span></div>
-          <h3>VektorDeck</h3>
+          <h3 data-fx="blur">VektorDeck</h3>
           <p>GGUFモデルの発見、安全なランタイム管理、ハードウェアテレメトリ、根拠を示せる起動提案をまとめたローカルファーストのAIワークステーション管理ツール。</p>
           <span class="status-note">MITライセンスの公開ソース1.0.0。パッケージ版インストーラーはありません。</span>
           <figure class="priority-screenshot vektordeck-product-shot"><img src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck 1.0のダッシュボード(マシン状態とランタイム)" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>VEKTORDECK / DASHBOARD</b></figcaption></figure>
