@@ -1,0 +1,26 @@
+// Fails if any sentence or link from the live site is missing from the new build.
+// Snapshot: node scripts/verify-content.mjs --write (run on the live/main build). Check: node scripts/verify-content.mjs
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { join, relative } from 'node:path';
+
+const dist = 'dist';
+const file = 'scripts/content-baseline.json';
+const pages = readdirSync(dist, { recursive: true }).filter((p) => p.endsWith('.html')).sort();
+const read = (p) => readFileSync(join(dist, p), 'utf8').replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/g, ' ');
+const words = (html) => html.replace(/<[^>]+>/g, '\n').split('\n').map((s) => s.replace(/\s+/g, ' ').trim()).filter((s) => s.length > 1);
+const links = (html) => [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map((m) => m[1]);
+const now = Object.fromEntries(pages.map((p) => [p, { text: [...new Set(words(read(p)))], links: [...new Set(links(read(p)))] }]));
+
+if (process.argv.includes('--write')) {
+  writeFileSync(file, JSON.stringify(now, null, 1));
+  console.log(`saved ${pages.length} pages to ${file}`);
+} else {
+  let missing = 0;
+  for (const [page, old] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
+    const all = now[page] ? words(read(page)).join(' ') : '';
+    for (const text of old.text) if (!all.includes(text)) { missing++; console.log(`MISSING ${page}: ${text}`); }
+    for (const href of old.links) if (!now[page]?.links.includes(href)) { missing++; console.log(`MISSING LINK ${page}: ${href}`); }
+  }
+  console.log(missing ? `${missing} missing` : `PASS content preserved on ${pages.length} pages`);
+  process.exit(missing ? 1 : 0);
+}
