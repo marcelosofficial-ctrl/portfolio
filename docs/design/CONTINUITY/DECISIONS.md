@@ -27,3 +27,7 @@ This file records decisions already expressed or approved by the owner. Do not s
 
 ## Conflicts / precedence
 If a chat, stale handoff or agent suggests another plan, prefer this file and live design branch. If two owner decisions conflict, ask the most useful clarification before a consequential change.
+
+## 2026-12-28 (owner, evening)
+- LingoMingle is highlighted on the home page in place of VektorDeck; VektorDeck stays on the site with full information.
+- The site and repositories exist to get the owner a job; weigh changes against that.
