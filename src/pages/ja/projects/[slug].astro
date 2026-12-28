@@ -19,6 +19,19 @@ type Project = {
 const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
 const projects: Record<string, Project> = {
+  lingomingle: {
+    title: 'LingoMingle',
+    eyebrow: '語学学習アプリ · 開発中',
+    description: 'ローカルファーストの日本語・韓国語学習アプリ。文字の表、間隔反復つきの韓国語単語クイズ、毎日のかな復習、短い物語。まだ公開していません。',
+    status: '開発中 · 0.1.0',
+    stack: 'Expo · React Native',
+    access: '未公開',
+    href: '',
+    problem: '好きなものを通して、少しずつ日本語と韓国語を学べるアプリを作っています。',
+    architecture: 'Expo、React Native、TypeScript。復習履歴は端末内のSQLiteに追記型のイベントとして保存し、クイズの予定は履歴から再構成します。辞書データはPythonのパイプラインで単語パックに変換します。アカウント、同期、解析はありません。',
+    evidence: '韓国語の見出し語5,909件、自動テスト756件成功(ローカル実行)、練習85件。スマートフォン実機での確認はまだです。',
+    lessons: 'AIコーディングアシスタントを使いながら、製品と技術の方針を自分で決め、自動テストで確認しています。今後は実機テスト、アクセシビリティ確認、音声、ストア公開です。'
+  },
   crashscope: {
     title: 'CrashScope',
     eyebrow: 'Windows診断 · 1.3 開発中',
@@ -143,6 +156,7 @@ const projects: Record<string, Project> = {
 
 export function getStaticPaths() {
   return [
+    'lingomingle',
     'crashscope',
     'easyflix',
     'revdev',
@@ -159,6 +173,7 @@ const slug = Astro.params.slug as string;
 const project = projects[slug];
 const englishPath = `/projects/${slug}/`;
 const scanParts: Record<string, [string, string, string]> = {
+  lingomingle: ['課題', '構造', '756'],
   crashscope: ['課題', '構造', '266/266'],
   easyflix: ['課題', '手順', '219'],
   vektordeck: ['課題', '構造', 'CI 63'],
@@ -270,7 +285,13 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
   </section>
 
   <section class="case-media-section wrap" aria-label="プロジェクトの実画面・証拠">
-    {slug === 'crashscope' ? (
+    {slug === 'lingomingle' ? (
+      <div>
+        <p class="eyebrow">Webプレビュー(実機ではありません)</p>
+        <div class="lm-gallery"><figure class="lm-shot"><img src={baseURL + 'lingomingle/chart-hangul.webp'} alt="ハングル表と練習の画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">ハングル表</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/quiz-setup.webp'} alt="単語クイズの設定画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">クイズ設定</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/quiz-answered.webp'} alt="正解を示す単語クイズの画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">間隔反復</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/words-entry.webp'} alt="英語と日本語の意味を表示する単語画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">単語検索</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/story.webp'} alt="翻訳と単語メモつきの韓国語の短い物語" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">物語</figcaption></figure></div>
+        <p class="lm-credit">辞書データ:<a href="https://krdict.korean.go.kr" target="_blank" rel="noreferrer">한국어기초사전</a> © 国立国語院、<a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" target="_blank" rel="noreferrer">CC BY-SA 2.0 KR</a>。抽出・整形して使用。</p>
+      </div>
+    ) : slug === 'crashscope' ? (
       <figure class="product-shot product-shot-wide">
         <img src={`${baseURL}shots/crashscope-overview.webp`} alt="CrashScopeの実際の概要画面。ライブ指標と現在のワークロード" width="2560" height="1440" loading="eager" decoding="async" />
         <figcaption><span class="mono">OVERVIEW</span><p>実際のCrashScope概要画面。ライブ指標、現在のワークロード、ローカルなエージェント状態。設定の変化は証拠であり、原因の断定ではありません。</p></figcaption>

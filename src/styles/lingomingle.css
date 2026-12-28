@@ -1,0 +1,68 @@
+/* LingoMingle card and case page. Colours follow the app (sage and ivory). */
+html body main:has(.identity-hero) .active-project-grid > .project.lingomingle-project {
+  background: radial-gradient(circle at 88% 8%, rgba(143, 196, 160, .2), transparent 46%), radial-gradient(circle at 6% 62%, rgba(255, 140, 118, .12), transparent 44%), linear-gradient(160deg, #16201b, #0d1110);
+  border-color: rgba(159, 208, 174, .34);
+}
+.lingomingle-project h3 { background: linear-gradient(100deg, #f7f4ef 20%, #9fd0ae 60%, #ffb09c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lingomingle-project h3 * { color: #f7f4ef; }
+.project-state.is-lingo { color: #9fd0ae; border-color: rgba(159, 208, 174, .42); }
+
+/* Three fanned screens with floating letters. */
+.lm-stage { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 16 / 11; width: 100%; margin: 14px 0 2px; border: 1px solid rgba(159, 208, 174, .2); border-radius: 14px; background: linear-gradient(150deg, #24352b, #101614 70%); }
+.lm-stage .lm-phone { position: absolute; top: 12%; width: 29%; height: auto; border-radius: 12px; border: 3px solid #070908; box-shadow: 0 16px 34px rgba(0, 0, 0, .45); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.lm-p1 { left: 9%; transform: rotate(-8deg) translateY(5%); }
+.lm-p2 { left: 35.5%; z-index: 2; transform: translateY(-3%); }
+.lm-p3 { left: 62%; transform: rotate(8deg) translateY(5%); }
+@media (hover: hover) {
+  a:hover .lm-p1 { transform: rotate(-11deg) translate(-7%, 2%); }
+  a:hover .lm-p2 { transform: translateY(-7%); }
+  a:hover .lm-p3 { transform: rotate(11deg) translate(7%, 2%); }
+}
+.lm-glyph { position: absolute; z-index: -1; font: 700 clamp(3rem, 7vw, 5.5rem)/1 system-ui, sans-serif; color: rgba(247, 244, 239, .1); animation: lm-float 7s ease-in-out 3 alternate; }
+.lm-g1 { left: 2%; top: 2%; }
+.lm-g2 { right: 3%; top: 6%; color: rgba(255, 176, 156, .2); animation-delay: -2s; }
+.lm-g3 { left: 46%; top: -3%; color: rgba(159, 208, 174, .18); animation-delay: -4s; }
+@keyframes lm-float { to { transform: translateY(14px) rotate(6deg); } }
+.lm-stage figcaption { position: absolute; z-index: 3; inset: auto 0 0 0; display: flex; justify-content: space-between; gap: 8px; padding: 18px 12px 9px; font-size: .55rem; letter-spacing: .1em; color: #c9d6cd; background: linear-gradient(transparent, rgba(8, 11, 10, .92)); }
+.lm-credit { display: block; margin-top: 10px; font-size: .62rem; line-height: 1.5; color: #8d9a93; }
+.lm-credit a { text-decoration: underline; }
+
+.lm-hero .lm-hero-visual .lm-stage { max-width: 760px; margin-inline: auto; }
+.lm-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+.lm-shot { margin: 0; }
+.lm-shot img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(159, 208, 174, .25); }
+.lm-shot figcaption { margin-top: 8px; font-size: .62rem; letter-spacing: .1em; color: #9fd0ae; }
+
+/* VektorDeck card art: its real pipeline. */
+.art-vekto { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 12px; font-size: .56rem; letter-spacing: .08em; }
+.art-vekto b { padding: 6px 8px; border: 1px solid rgba(214, 255, 87, .28); border-radius: 8px; color: #cfd8d2; font-weight: 600; }
+.art-vekto i { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(214, 255, 87, .1), rgba(214, 255, 87, .7), rgba(214, 255, 87, .1)); }
+
+@media (min-width: 761px) {
+  /* VektorDeck sits beside RevDev instead of taking a full row (global.css stretches the last card). */
+  .secondary-grid > .vektordeck-project:last-child { grid-column: auto; }
+}
+@media (min-width: 80em) {
+  .active-project-grid .lm-stage { aspect-ratio: 9 / 10; }
+  .active-project-grid .lm-stage .lm-phone { width: 39%; top: 9%; }
+  .active-project-grid .lm-p1 { left: 3%; }
+  .active-project-grid .lm-p2 { left: 30.5%; }
+  .active-project-grid .lm-p3 { left: 58%; }
+}
+@media (min-width: 761px) and (max-width: 79.99em) {
+  /* Two columns here: the third card takes the whole row. */
+  html body main:has(.identity-hero) .active-project-grid > .project.lingomingle-project { grid-column: 1 / -1; }
+  .active-project-grid .lm-stage { max-width: 640px; margin-inline: auto; }
+}
+
+/* .hero-visual is a two-column grid elsewhere; this stage needs the whole row. */
+html .lm-hero .hero-visual.lm-hero-visual { grid-template-columns: minmax(0, 1fr); }
+.lm-hero-visual .lm-stage { aspect-ratio: 16 / 10; }
+.lm-hero-visual .lm-stage .lm-phone { width: 24%; }
+.lm-hero-visual .lm-p1 { left: 14%; }
+.lm-hero-visual .lm-p2 { left: 38%; }
+.lm-hero-visual .lm-p3 { left: 62%; }
+/* Page-wide img rules for .hero-visual would squash the screens. */
+html .lm-stage img.lm-phone { height: auto; min-height: 0; max-height: none; aspect-ratio: 585 / 1266; object-fit: cover; object-position: top; }
+html .lm-hero .hero-visual.lm-hero-visual { grid-column: 1 / -1; }
+.lm-hero .hero-visual .lm-stage { max-width: 760px; margin-inline: auto; }

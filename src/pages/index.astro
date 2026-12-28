@@ -6,11 +6,11 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <section class="hero identity-hero wrap">
     <div class="identity-grid">
       <div class="identity-main">
-        <div class="identity-kicker mono"><span class="identity-dot"></span><span>MARCELO ELLWANGER</span><span class="identity-kicker-muted">SOFTWARE · SYSTEMS · AI</span></div>
+        <div class="identity-kicker mono"><span class="identity-dot"></span><span>MARCELO ELLWANGER</span><span class="identity-kicker-muted" data-fx="decode">SOFTWARE · SYSTEMS · AI</span></div>
         <h1 class="identity-name">Software &amp;<br />systems developer.</h1>
         <p class="identity-target-roles">Software Engineering · QA / Automation · Technical Systems</p>
         <div class="identity-statement">
-          <p class="identity-role">I turn real-world friction into software that earns trust.</p>
+          <p class="identity-role">I turn real-world friction into software that <span class="accent-ink">earns trust.</span></p>
           <p class="hero-copy">A hands-on builder working across local AI, Windows diagnostics, automation, computer vision and data. My projects begin with something I genuinely want to understand, fix or make easier.</p>
         </div>
         <div class="hero-actions">
@@ -18,13 +18,13 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <a class="button" href="/about/">About me ↗</a>
           <a class="button" href="/resume/software/">Software / QA Résumé ↗</a>
         </div>
-        <div class="identity-foot mono"><span>BASED IN JAPAN</span><i></i><span>REMOTE / GLOBAL</span><i></i><span>BUILDING IN PUBLIC</span></div>
+        <div class="identity-foot mono"><span>BASED IN JAPAN</span><i></i><span>REMOTE / GLOBAL</span><i></i><span data-fx="type">BUILDING IN PUBLIC</span></div>
       </div>
 
       <section class="project-carousel" role="region" aria-roledescription="carousel" aria-label="Featured projects" data-carousel>
         <div class="project-carousel-window"><button class="carousel-side carousel-side-prev" type="button" data-carousel-prev aria-label="Previous featured project">←</button><button class="carousel-side carousel-side-next" type="button" data-carousel-next aria-label="Next featured project">→</button><span class="carousel-peek" aria-hidden="true"></span><span class="carousel-count mono" data-carousel-count aria-hidden="true"><b>01</b> / 05</span>
           <a class="project-carousel-slide is-active" href="/projects/crashscope/" data-slide aria-hidden="false" tabindex="0">
-            <div class="carousel-slide-copy"><div class="project-top"><span class="eyebrow">01 · Windows diagnostics</span><span class="project-state is-mixed">1.3 IN DEVELOPMENT · 1.2.0 RELEASED</span></div><h2>CrashScope</h2><p>Local-first Windows crash diagnostics with persistent incidents, Event Log + WER evidence and privacy-safe support bundles.</p><span class="carousel-link">Open case study ↗</span><div class="card-art in-carousel art-crashscope" aria-hidden="true"><span class="art-label mono">INCIDENT TIMELINE</span><span class="art-label art-label-r mono">LOCAL ONLY</span><svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid meet"><path class="base" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><path class="trace" pathLength="1" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><g transform="translate(136 22)"><circle r="3.5" class="mark"/><text x="8" y="3" class="tag" text-anchor="start">WER</text></g><g transform="translate(306 16)"><circle r="3.5" class="mark"/><text x="-8" y="3" class="tag" text-anchor="end">EVENT 1000</text></g></svg></div></div>
+            <div class="carousel-slide-copy"><div class="project-top"><span class="eyebrow">01 · Windows diagnostics</span><span class="project-state is-mixed is-split"><span>1.3 IN DEVELOPMENT</span> <i>·</i> <span>1.2.0 RELEASED</span></span></div><h2>CrashScope</h2><p>Local-first Windows crash diagnostics with persistent incidents, Event Log + WER evidence and privacy-safe support bundles.</p><span class="carousel-link">Open case study ↗</span><div class="card-art in-carousel art-crashscope" aria-hidden="true"><span class="art-label mono">INCIDENT TIMELINE</span><span class="art-label art-label-r mono">LOCAL ONLY</span><svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid meet"><path class="base" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><path class="trace" pathLength="1" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><g transform="translate(136 22)"><circle r="3.5" class="mark"/><text x="8" y="3" class="tag" text-anchor="start">WER</text></g><g transform="translate(306 16)"><circle r="3.5" class="mark"/><text x="-8" y="3" class="tag" text-anchor="end">EVENT 1000</text></g></svg></div></div>
             <div class="carousel-visual-column revdev-column"><div class="revdev-badge" aria-hidden="true"><img src={baseURL + 'shots/crashscope-icon.webp'} alt="" width="512" height="512" loading="eager" decoding="async" /></div><figure class="carousel-visual carousel-shot easyflix-carousel-shot" style={`--easyflix-backdrop:url('${baseURL}shots/crashscope-overview.webp')`}><img src={baseURL + 'shots/crashscope-overview.webp'} alt="CrashScope overview showing live vitals and current workload" width="2560" height="1440" loading="eager" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>CRASHSCOPE / OVERVIEW</b></figcaption></figure><div class="carousel-facts mono" aria-hidden="true"><div><b>266/266</b><span>TESTS PASSING</span></div><div><b>0.2365%</b><span>AVG AGENT CPU</span></div><div><b>LOCAL</b><span>FIRST · PRIVATE</span></div></div></div>
           </a>
           <a class="project-carousel-slide" href="/projects/easyflix/" data-slide aria-hidden="true" tabindex="-1">
@@ -74,16 +74,20 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </div>
   </section>
 
+  <div class="fx-strip" aria-hidden="true"><div>
+    {['crashscope-overview', 'easyflix-home', 'vektordeck-dashboard', 'revdev-dashboard'].map((shot) => <img src={`${baseURL}shots/${shot}.webp`} srcset={`${baseURL}shots/${shot}-1040.webp 1040w, ${baseURL}shots/${shot}.webp 2560w`} sizes="max(240px, 36vw)" alt="" width="2560" height="1440" loading="lazy" decoding="async" />)}
+  </div></div>
+
   <section class="section wrap" id="work">
     <div class="section-head"><p class="eyebrow">Selected work</p><div><h2>Built from real use cases.</h2><p class="section-intro">Shipped systems, active engineering work and smaller focused tools are separated clearly so the state of each project is obvious.</p></div></div>
 
     <div class="project-tier project-tier-primary">
-      <div class="project-tier-head"><div><p class="eyebrow">Core products</p><h3>Three systems worth opening first.</h3></div><p>CrashScope and EasyFlix are released Windows products; VektorDeck is a public-source local-AI release. Their release and validation evidence makes them the clearest first examples.</p></div>
+      <div class="project-tier-head"><div><p class="eyebrow">Core products</p><h3>Three systems worth opening first.</h3></div><p>CrashScope and EasyFlix are released Windows products with release and validation evidence. LingoMingle is the language app I am building now.</p></div>
 
       <div class="active-project-grid">
         <a class="project compact-project priority-project crashscope-project" href="/projects/crashscope/">
-          <div class="project-top"><span class="eyebrow">01 · Windows diagnostics</span><span class="project-state active is-mixed">1.3 IN DEVELOPMENT · 1.2.0 RELEASED</span></div>
-          <h3>CrashScope</h3>
+          <div class="project-top"><span class="eyebrow">01 · Windows diagnostics</span><span class="project-state active is-mixed is-split"><span>1.3 IN DEVELOPMENT</span> <i>·</i> <span>1.2.0 RELEASED</span></span></div>
+          <h3 data-fx="blur">CrashScope</h3>
           <p>A privacy-first Windows crash-diagnostics system with a native WPF/WebView2 desktop shell that correlates hardware telemetry with Event Log, WER and persistent incident evidence without pretending correlation proves root cause.</p>
           <span class="status-note">Built after repeated game, GPU and workload failures made it obvious how fragmented useful Windows diagnostic evidence can be.</span>
           <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/crashscope-overview.webp'} alt="CrashScope overview showing live vitals and current workload" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>CRASHSCOPE / OVERVIEW</b></figcaption></figure>
@@ -99,7 +103,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
         <a class="project compact-project priority-project easyflix-project" href="/projects/easyflix/">
           <div class="project-top"><span class="eyebrow">02 · Windows local media</span><span class="project-state active is-released">1.4.0 RELEASED</span></div>
-          <h3>EasyFlix</h3>
+          <h3 data-fx="blur">EasyFlix</h3>
           <p>A polished local-first Windows media library for legally acquired movies, TV and anime, with multi-drive discovery, watch-state continuity, metadata and subtitle workflows, and a streaming-style WPF interface.</p>
           <span class="status-note">Built around a simple constraint from my own media library: make what is already on disk feel great without rearranging or risking the source files.</span>
           <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/easyflix-home.webp'} alt="EasyFlix home screen showing a real local media library" width="2560" height="1440" loading="lazy" decoding="async" />
@@ -116,14 +120,15 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <span class="text-link">Open EasyFlix case study ↗</span>
         </a>
 
-        <a class="project compact-project priority-project vektordeck-project" href="/projects/vektordeck/">
-          <div class="project-top"><span class="eyebrow">03 · Local AI workstation</span><span class="project-state is-source">1.0.0 PUBLIC SOURCE</span></div>
-          <h3>VektorDeck</h3>
-          <p>A local-first workstation manager for GGUF model discovery, runtime safety, hardware telemetry and explainable launch recommendations.</p>
-          <span class="status-note">Public source release under MIT. No packaged installer is available.</span>
-          <figure class="priority-screenshot vektordeck-product-shot"><img src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck dashboard showing machine state and runtime deck" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>VEKTORDECK / DASHBOARD</b></figcaption></figure>
-          <div class="active-build-visual"><div><span>PUBLIC CI</span><b>63 TESTS PASSED</b></div><div><span>SOURCE RELEASE</span><b>1.0.0 · MIT</b></div><div><span>INSTALLER</span><b>NOT PACKAGED</b></div></div>
-          <span class="text-link">Open VektorDeck 1.0 case study ↗</span>
+        <a class="project compact-project priority-project lingomingle-project" href="/projects/lingomingle/">
+          <div class="project-top"><span class="eyebrow">03 · Language learning app</span><span class="project-state is-lingo">IN DEVELOPMENT</span></div>
+          <h3 data-fx="blur">LingoMingle</h3>
+          <p>A local-first Japanese and Korean learning app: kana and Hangul charts, a Korean word quiz with spaced review, daily kana review and short stories.</p>
+          <span class="status-note">In development and not released yet. Screens are a web preview, not a phone.</span>
+          <figure class="lm-stage"><span class="lm-glyph lm-g1" aria-hidden="true">한</span><span class="lm-glyph lm-g2" aria-hidden="true">あ</span><span class="lm-glyph lm-g3" aria-hidden="true">글</span><img class="lm-phone lm-p1" src={baseURL + 'lingomingle/chart-hangul.webp'} alt="Hangul letter chart screen" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p2" src={baseURL + 'lingomingle/quiz-answered.webp'} alt="Korean word quiz screen" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p3" src={baseURL + 'lingomingle/words-entry.webp'} alt="Word meaning screen" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono"><span>WEB PREVIEW</span><b>LINGOMINGLE</b></figcaption></figure>
+          <div class="active-build-visual"><div><span>KOREAN ENTRIES</span><b>5,909</b></div><div><span>AUTOMATED TESTS</span><b>756 PASS · LOCAL RUN</b></div><div><span>STACK</span><b>Expo · React Native</b></div><div><span>DATA</span><b>ON DEVICE · NO ACCOUNT</b></div></div>
+          <small class="lm-credit">Korean Basic Dictionary © National Institute of Korean Language · CC BY-SA 2.0 KR</small>
+          <span class="text-link">See LingoMingle ↗</span>
         </a>
       </div>
     </div>
@@ -131,7 +136,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
 
     <div class="project-tier">
-      <div class="project-tier-head"><div><p class="eyebrow">Flagship systems</p><h3>Field-tested and in development.</h3></div><p>Retro Game Vision is field-tested; RevDev is in active development and has no public release. The different maturity states are intentional.</p></div>
+      <div class="project-tier-head"><div><p class="eyebrow">Flagship systems</p><h3>Field-tested and in development.</h3></div><p>Retro Game Vision is field-tested; RevDev is in active development and has no public release. The different maturity states are intentional. VektorDeck 1.0 is public source.</p></div>
 
       <div class="featured-project">
         <a class="project project-featured" href="/projects/reseller-ai/">
@@ -168,6 +173,15 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           </div>
           <span class="status-note">Active development is focused on restart-safe state, grouped multi-step progress and liveness, and final release-lifecycle hardening before any public release.</span>
           <span class="text-link">Open active case study ↗</span>
+        </a>
+        <a class="project compact-project vektordeck-project" href="/projects/vektordeck/">
+          <div class="project-top"><span class="eyebrow">Released · Local AI workstation</span><span class="project-state is-source">1.0.0 PUBLIC SOURCE</span></div>
+          <h3 data-fx="blur">VektorDeck</h3>
+          <p>A local-first workstation manager for GGUF model discovery, runtime safety, hardware telemetry and explainable launch recommendations.</p>
+          <span class="status-note">Public source release under MIT. No packaged installer is available.</span>
+          <figure class="priority-screenshot vektordeck-product-shot"><img src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck dashboard showing machine state and runtime deck" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>VEKTORDECK / DASHBOARD</b></figcaption></figure>
+          <div class="card-art art-vekto mono" aria-hidden="true"><b>GGUF</b><i></i><b>RUNTIME</b><i></i><b>TELEMETRY</b><i></i><b>BENCH</b></div><div class="active-build-visual"><div><span>STACK</span><b>FastAPI · React · TS</b></div><div><span>RUNTIME</span><b>llama.cpp</b></div><div><span>MODELS</span><b>GGUF</b></div><div><span>PUBLIC CI</span><b>63 TESTS PASSED</b></div><div><span>SOURCE RELEASE</span><b>1.0.0 · MIT</b></div><div><span>INSTALLER</span><b>NOT PACKAGED</b></div></div>
+          <span class="text-link">Open VektorDeck 1.0 case study ↗</span>
         </a>
       </div>
     </div>

@@ -10,6 +10,7 @@ This file records decisions already expressed or approved by the owner. Do not s
 5. Save work, evidence, decisions, paths and next steps in GitHub so a new chat or another AI can continue without conversation history.
 6. Exactly one bounded unit per assistant exchange; maximum 15 units for career brand.
 7. The owner approved publishing the prepared website and GitHub profile on 2026-12-25. That approval does not cover invented LinkedIn dates, titles, or credentials.
+8. 2026-12-28: back up the live site, then improve the existing site on a draft branch. Changes may be large (style, sections, motion). Do not start from zero and do not lose information. Motion in good taste, not messy; Apple-like with some artistic flare. This replaces the one-unit pacing for this request.
 
 ## Working decisions
 - Primary positioning: "I turn real-world friction into software that earns trust."
@@ -22,7 +23,11 @@ This file records decisions already expressed or approved by the owner. Do not s
 
 ## Not yet approved
 - Inventing LinkedIn employment dates, official titles, employer names, credentials, or language levels.
-- Any further visual redesign beyond the merged refresh.
+- Merging `design/motion-2026-12-28` into `main` (publishing). Owner must say yes.
 
 ## Conflicts / precedence
 If a chat, stale handoff or agent suggests another plan, prefer this file and live design branch. If two owner decisions conflict, ask the most useful clarification before a consequential change.
+
+## 2026-12-28 (owner, evening)
+- LingoMingle is highlighted on the home page in place of VektorDeck; VektorDeck stays on the site with full information.
+- The site and repositories exist to get the owner a job; weigh changes against that.

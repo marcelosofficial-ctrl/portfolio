@@ -11,7 +11,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <section class="hero identity-hero wrap ja-home">
     <div class="identity-grid">
       <div class="identity-main">
-        <div class="identity-kicker mono"><span class="identity-dot"></span><span>MARCELO ELLWANGER</span><span class="identity-kicker-muted">SOFTWARE · SYSTEMS · AI</span></div>
+        <div class="identity-kicker mono"><span class="identity-dot"></span><span>MARCELO ELLWANGER</span><span class="identity-kicker-muted" data-fx="decode">SOFTWARE · SYSTEMS · AI</span></div>
         <h1 class="identity-name">ソフトウェアと<br />システムをつくる。</h1>
         <p class="identity-target-roles">ソフトウェア開発 · QA / 自動化 · テクニカルシステム</p>
         <div class="identity-statement">
@@ -24,14 +24,14 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <a class="button" href="/ja/resume/software/">ソフトウェア / QA 英文レジュメ ↗</a>
         </div>
         <div class="identity-foot mono">
-          <span>日本在住</span><i></i><span>REMOTE / GLOBAL</span><i></i><span>実用から始める</span>
+          <span>日本在住</span><i></i><span>REMOTE / GLOBAL</span><i></i><span data-fx="type">実用から始める</span>
         </div>
       </div>
 
       <section class="project-carousel" role="region" aria-roledescription="carousel" aria-label="注目プロジェクト" data-carousel>
   <div class="project-carousel-window"><button class="carousel-side carousel-side-prev" type="button" data-carousel-prev aria-label="前の注目プロジェクト">←</button><button class="carousel-side carousel-side-next" type="button" data-carousel-next aria-label="次の注目プロジェクト">→</button><span class="carousel-peek" aria-hidden="true"></span><span class="carousel-count mono" data-carousel-count aria-hidden="true"><b>01</b> / 05</span>
     <a class="project-carousel-slide is-active" href="/ja/projects/crashscope/" data-slide aria-hidden="false" tabindex="0">
-      <div class="carousel-slide-copy"><div class="project-top"><span class="eyebrow">01 · Windows診断</span><span class="project-state is-mixed">1.3 開発中 · 1.2.0 公開</span></div><h2>CrashScope</h2><p>Event Log、WER、ハードウェア情報、継続保存されるインシデント証拠をローカルでまとめるWindowsクラッシュ診断システム。</p><span class="carousel-link">日本語ケーススタディ ↗</span><div class="card-art in-carousel art-crashscope" aria-hidden="true"><span class="art-label mono">INCIDENT TIMELINE</span><span class="art-label art-label-r mono">LOCAL ONLY</span><svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid meet"><path class="base" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><path class="trace" pathLength="1" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><g transform="translate(136 22)"><circle r="3.5" class="mark"/><text x="8" y="3" class="tag" text-anchor="start">WER</text></g><g transform="translate(306 16)"><circle r="3.5" class="mark"/><text x="-8" y="3" class="tag" text-anchor="end">EVENT 1000</text></g></svg></div></div>
+      <div class="carousel-slide-copy"><div class="project-top"><span class="eyebrow">01 · Windows診断</span><span class="project-state is-mixed is-split"><span>1.3 開発中</span> <i>·</i> <span>1.2.0 公開</span></span></div><h2>CrashScope</h2><p>Event Log、WER、ハードウェア情報、継続保存されるインシデント証拠をローカルでまとめるWindowsクラッシュ診断システム。</p><span class="carousel-link">日本語ケーススタディ ↗</span><div class="card-art in-carousel art-crashscope" aria-hidden="true"><span class="art-label mono">INCIDENT TIMELINE</span><span class="art-label art-label-r mono">LOCAL ONLY</span><svg viewBox="0 0 400 100" preserveAspectRatio="xMidYMid meet"><path class="base" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><path class="trace" pathLength="1" d="M0 64 L58 64 L66 60 L74 68 L82 64 L128 64 L136 22 L144 92 L152 42 L160 64 L232 64 L240 58 L248 68 L256 64 L298 64 L306 16 L314 94 L322 46 L330 64 L400 64"/><g transform="translate(136 22)"><circle r="3.5" class="mark"/><text x="8" y="3" class="tag" text-anchor="start">WER</text></g><g transform="translate(306 16)"><circle r="3.5" class="mark"/><text x="-8" y="3" class="tag" text-anchor="end">EVENT 1000</text></g></svg></div></div>
       <div class="carousel-visual-column revdev-column"><div class="revdev-badge" aria-hidden="true"><img src={baseURL + 'shots/crashscope-icon.webp'} alt="" width="512" height="512" loading="eager" decoding="async" /></div><figure class="carousel-visual carousel-shot easyflix-carousel-shot" style={`--easyflix-backdrop:url('${baseURL}shots/crashscope-overview.webp')`}><img src={baseURL + 'shots/crashscope-overview.webp'} alt="CrashScopeの概要画面(ライブ指標と現在のワークロード)" width="2560" height="1440" loading="eager" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>CRASHSCOPE / OVERVIEW</b></figcaption></figure><div class="carousel-facts mono" aria-hidden="true"><div><b>266/266</b><span>自動テスト合格</span></div><div><b>0.2365%</b><span>エージェント平均CPU</span></div><div><b>LOCAL</b><span>ローカル優先・非公開</span></div></div></div>
     </a>
     <a class="project-carousel-slide" href="/ja/projects/easyflix/" data-slide aria-hidden="true" tabindex="-1">
@@ -78,14 +78,18 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     </div>
   </section>
 
+  <div class="fx-strip" aria-hidden="true"><div>
+    {['crashscope-overview', 'easyflix-home', 'vektordeck-dashboard', 'revdev-dashboard'].map((shot) => <img src={`${baseURL}shots/${shot}.webp`} srcset={`${baseURL}shots/${shot}-1040.webp 1040w, ${baseURL}shots/${shot}.webp 2560w`} sizes="max(240px, 36vw)" alt="" width="2560" height="1440" loading="lazy" decoding="async" />)}
+  </div></div>
+
   <section class="section wrap" id="work">
   <div class="section-head"><p class="eyebrow">主なプロジェクト</p><div><h2>実際の課題から生まれたプロジェクト。</h2><p class="section-intro">リリース済み、現在開発中、そして小さな完成品を明確に分けています。まず現在の主要3システム、その後にフィールド検証済みのシステムを紹介します。</p></div></div>
 
   <div class="project-tier project-tier-primary">
-    <div class="project-tier-head"><div><p class="eyebrow">主力プロダクト</p><h3>まず開いてほしい3つのシステム。</h3></div><p>CrashScopeとEasyFlixはWindows製品として公開済み。VektorDeckはローカルAI向けの公開ソースリリースです。リリースと検証の根拠が明確な3つを最初に紹介します。</p></div>
+    <div class="project-tier-head"><div><p class="eyebrow">主力プロダクト</p><h3>まず開いてほしい3つのシステム。</h3></div><p>CrashScopeとEasyFlixは公開済みのWindows製品で、リリースと検証の根拠があります。LingoMingleは現在開発中の語学学習アプリです。</p></div>
     <div class="active-project-grid">
       <a class="project compact-project priority-project crashscope-project" href="/ja/projects/crashscope/">
-        <div class="project-top"><span class="eyebrow">01 · Windows診断</span><span class="project-state active is-mixed">1.3 開発中 · 1.2.0 公開</span></div><h3>CrashScope</h3>
+        <div class="project-top"><span class="eyebrow">01 · Windows診断</span><span class="project-state active is-mixed is-split"><span>1.3 開発中</span> <i>·</i> <span>1.2.0 公開</span></span></div><h3 data-fx="blur">CrashScope</h3>
         <p>WPF/WebView2デスクトップシェルを備え、Event Log、WER、ハードウェア情報、継続保存されるインシデント証拠をローカルで扱うWindowsクラッシュ診断システム。</p>
         <span class="status-note">1.3は現在の開発ライン。1.2.0が公開版で、266/266の自動テストを備えています。公開版のダウンロードは1.2.0のままです。</span>
         <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/crashscope-overview.webp'} alt="CrashScopeの概要画面(ライブ指標と現在のワークロード)" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>CRASHSCOPE / OVERVIEW</b></figcaption></figure>
@@ -94,7 +98,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       </a>
 
       <a class="project compact-project priority-project easyflix-project" href="/ja/projects/easyflix/">
-        <div class="project-top"><span class="eyebrow">02 · Windowsローカルメディア</span><span class="project-state active is-released">1.4.0 公開</span></div><h3>EasyFlix</h3>
+        <div class="project-top"><span class="eyebrow">02 · Windowsローカルメディア</span><span class="project-state active is-released">1.4.0 公開</span></div><h3 data-fx="blur">EasyFlix</h3>
         <p>複数ドライブ上の実ファイルを中心に、視聴状態、アートワーク、字幕、メタデータを扱うストリーミング風WPFメディアライブラリ。</p>
         <span class="status-note">1.4.0をMITで公開済み。プライバシーサニタイズとGitHubリリース検証も完了しています。</span>
         <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/easyflix-home.webp'} alt="EasyFlixのホーム画面(実際のローカルライブラリ)" width="2560" height="1440" loading="lazy" decoding="async" /><div class="easyflix-shot-overlay mono" aria-hidden="true"><span>LOCAL LIBRARY</span><div><b>FILESYSTEM</b><i></i><b>WATCH STATE</b><i></i><b>PLAYBACK</b></div></div><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>EASYFLIX / HOME</b></figcaption></figure>
@@ -102,20 +106,21 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         <span class="text-link">EasyFlixケーススタディ ↗</span>
       </a>
 
-      <a class="project compact-project priority-project vektordeck-project" href="/ja/projects/vektordeck/">
-          <div class="project-top"><span class="eyebrow">03 · ローカルAIワークステーション</span><span class="project-state is-source">1.0.0 公開ソース</span></div>
-          <h3>VektorDeck</h3>
-          <p>GGUFモデルの発見、安全なランタイム管理、ハードウェアテレメトリ、根拠を示せる起動提案をまとめたローカルファーストのAIワークステーション管理ツール。</p>
-          <span class="status-note">MITライセンスの公開ソース1.0.0。パッケージ版インストーラーはありません。</span>
-          <figure class="priority-screenshot vektordeck-product-shot"><img src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck 1.0のダッシュボード(マシン状態とランタイム)" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>VEKTORDECK / DASHBOARD</b></figcaption></figure>
-          <div class="active-build-visual"><div><span>PUBLIC CI</span><b>63 TESTS PASSED</b></div><div><span>SOURCE RELEASE</span><b>1.0.0 · MIT</b></div><div><span>INSTALLER</span><b>なし</b></div></div>
-          <span class="text-link">VektorDeck 1.0ケーススタディ ↗</span>
+      <a class="project compact-project priority-project lingomingle-project" href="/ja/projects/lingomingle/">
+          <div class="project-top"><span class="eyebrow">03 · 語学学習アプリ</span><span class="project-state is-lingo">開発中</span></div>
+          <h3 data-fx="blur">LingoMingle</h3>
+          <p>ローカルファーストの日本語・韓国語学習アプリ。かなとハングルの表、間隔反復つきの韓国語単語クイズ、毎日のかな復習、短い物語を収録しています。</p>
+          <span class="status-note">開発中で、まだ公開していません。画面はスマートフォン実機ではなくWebプレビューです。</span>
+          <figure class="lm-stage"><span class="lm-glyph lm-g1" aria-hidden="true">한</span><span class="lm-glyph lm-g2" aria-hidden="true">あ</span><span class="lm-glyph lm-g3" aria-hidden="true">글</span><img class="lm-phone lm-p1" src={baseURL + 'lingomingle/chart-hangul.webp'} alt="ハングル表の画面" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p2" src={baseURL + 'lingomingle/quiz-answered.webp'} alt="韓国語単語クイズの画面" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p3" src={baseURL + 'lingomingle/words-entry.webp'} alt="単語の意味を表示する画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono"><span>WEBプレビュー</span><b>LINGOMINGLE</b></figcaption></figure>
+          <div class="active-build-visual"><div><span>韓国語の見出し語</span><b>5,909</b></div><div><span>自動テスト</span><b>756 PASS · ローカル実行</b></div><div><span>構成</span><b>Expo · React Native</b></div><div><span>データ</span><b>端末内 · アカウント不要</b></div></div>
+          <small class="lm-credit">Korean Basic Dictionary © National Institute of Korean Language · CC BY-SA 2.0 KR</small>
+          <span class="text-link">LingoMingleを見る ↗</span>
         </a>
     </div>
   </div>
 
   <div class="project-tier">
-    <div class="project-tier-head"><div><p class="eyebrow">フラッグシップ</p><h3>実地検証済みと開発中のシステム。</h3></div><p>Retro Game Visionは実地検証済み。RevDevは現在開発中で、公開リリースはありません。それぞれの成熟度を区別して紹介します。</p></div>
+    <div class="project-tier-head"><div><p class="eyebrow">フラッグシップ</p><h3>実地検証済みと開発中のシステム。</h3></div><p>Retro Game Visionは実地検証済み。RevDevは現在開発中で、公開リリースはありません。それぞれの成熟度を区別して紹介します。VektorDeck 1.0は公開ソースです。</p></div>
     <div class="featured-project"><a class="project project-featured" href="/ja/projects/reseller-ai/"><div class="project-copy"><div class="project-kicker"><span class="eyebrow">04 · Flagship system</span><span class="project-state is-field">実地検証済み</span></div><h3>Retro Game Vision &amp;<br />Resale System</h3><p>日本の中古ショップの写真を、証拠・現物状態・市場情報と結びつけ、BUY / RESEARCH / SKIPの判断に変えるパイプライン。</p><span class="status-note">このプロジェクトには公開GUIリリースはありません。ポートフォリオでは判断パイプラインとして正確に表現しています。</span><div class="card-art art-retro" aria-hidden="true"><span class="art-label mono">SHELF SCAN</span><span class="art-label art-label-r mono">10 STORE PHOTOS</span><div class="spines"><i style="height:78%;width:10px;--c:#2d6a7c"></i><i style="height:99%;width:9px;--c:#2d4a7c"></i><i style="height:92%;width:9px;--c:#7c4a2d"></i><i style="height:95%;width:9px;--c:#2d7c5a"></i><i style="height:60%;width:9px;--c:#2d6a7c"></i><i style="height:84%;width:9px;--c:#2d7c5a"></i><i style="height:63%;width:13px;--c:#2d6a7c"></i><i style="height:61%;width:15px;--c:#2d4a7c"></i><i style="height:72%;width:14px;--c:#7c2d2d"></i><i style="height:94%;width:13px;--c:#2d6a7c"></i><i style="height:61%;width:10px;--c:#7c2d2d"></i><i style="height:93%;width:15px;--c:#8a7a2c"></i><i style="height:76%;width:12px;--c:#8a7a2c"></i><i style="height:92%;width:9px;--c:#6a2d7c"></i><i style="height:93%;width:15px;--c:#8a7a2c"></i><i style="height:64%;width:13px;--c:#2d7c5a"></i><i style="height:81%;width:9px;--c:#2d4a7c"></i><i style="height:94%;width:9px;--c:#2d7c5a"></i><i style="height:89%;width:14px;--c:#2d6a7c"></i><i style="height:78%;width:12px;--c:#7c2d5a"></i><i style="height:81%;width:11px;--c:#2d7c5a"></i><i style="height:69%;width:14px;--c:#2d7c5a"></i><i style="height:63%;width:13px;--c:#6a2d7c"></i><i style="height:91%;width:12px;--c:#7c4a2d"></i><i style="height:86%;width:11px;--c:#2d4a7c"></i><i style="height:65%;width:13px;--c:#2d6a7c"></i><i style="height:68%;width:15px;--c:#7c4a2d"></i><i style="height:67%;width:12px;--c:#2d6a7c"></i><i style="height:60%;width:14px;--c:#2d4a7c"></i><i style="height:93%;width:13px;--c:#7c4a2d"></i><i style="height:79%;width:14px;--c:#7c4a2d"></i><i style="height:96%;width:12px;--c:#7c2d5a"></i><i style="height:62%;width:15px;--c:#2d4a7c"></i><i style="height:75%;width:12px;--c:#2d4a7c"></i><i style="height:61%;width:14px;--c:#6a2d7c"></i><i style="height:99%;width:13px;--c:#7c2d5a"></i><i style="height:76%;width:14px;--c:#2d6a7c"></i><i style="height:100%;width:11px;--c:#7c2d2d"></i><i style="height:87%;width:11px;--c:#8a7a2c"></i><i style="height:97%;width:9px;--c:#7c2d5a"></i><i style="height:61%;width:10px;--c:#6a2d7c"></i><i style="height:66%;width:14px;--c:#2d7c5a"></i><i style="height:83%;width:12px;--c:#7c2d5a"></i><i style="height:63%;width:10px;--c:#7c2d5a"></i></div><b class="bx buy" style="left:10%;width:12%"><span>A-042 · BUY</span></b><b class="bx research" style="left:41%;width:10%"><span>A-043 · RESEARCH</span></b><b class="bx skip" style="left:71%;width:11%"><span>A-044 · SKIP</span></b><div class="scanline"></div></div><div class="project-tags"><span>Python</span><span>SQLite</span><span>Vision</span><span>Decision systems</span><span>CI</span></div><span class="text-link">ケーススタディ ↗</span></div><div class="resale-visual" aria-hidden="true"><div class="visual-head mono"><span>DECISION ENGINE</span><span>FIELD MODEL</span></div><div class="decision-item"><span class="decision-index">A-042</span><div><strong>Japanese PS1 title</strong><small>compatible evidence · 4 observations</small></div><b class="buy">BUY</b></div><div class="decision-item"><span class="decision-index">A-043</span><div><strong>Collector edition</strong><small>edition mismatch detected</small></div><b class="research">RESEARCH</b></div><div class="decision-item"><span class="decision-index">A-044</span><div><strong>Disc-only copy</strong><small>condition adjusted · margin below gate</small></div><b class="skip">SKIP</b></div><div class="integrity mono"><span>FOREIGN KEYS: 0</span><span>INTEGRITY: OK</span><span>EVIDENCE: LINKED</span></div></div></a></div>
 
     <div class="project-grid secondary-grid"><a class="project compact-project revdev-project" href="/ja/projects/revdev/">
@@ -125,7 +130,16 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         <figure class="priority-screenshot easyflix-product-shot"><img src={baseURL + 'shots/revdev-dashboard.webp'} alt="RevDevのダッシュボード(複数プロジェクトの状態)" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>REVDEV / DASHBOARD</b></figcaption></figure>
         <div class="card-art art-revdev" aria-hidden="true"><span class="art-label mono">DEV RELAY</span><span class="art-label art-label-r mono">5 PROVIDERS</span><svg viewBox="0 0 360 132" preserveAspectRatio="xMidYMid meet"><path class="flow" d="M180 66 L42 34" style="--d:0.0s"/><path class="flow" d="M180 66 L96 102" style="--d:0.35s"/><path class="flow" d="M180 66 L180 22" style="--d:0.7s"/><path class="flow" d="M180 66 L264 102" style="--d:1.0499999999999998s"/><path class="flow" d="M180 66 L318 34" style="--d:1.4s"/><circle cx="180" cy="66" r="22" class="ring"/><circle cx="180" cy="66" r="14" class="hub"/><circle cx="42" cy="34" r="5.5" class="node"/><circle cx="42" cy="34" r="11" class="halo" style="--d:0.0s"/><circle cx="96" cy="102" r="5.5" class="node"/><circle cx="96" cy="102" r="11" class="halo" style="--d:0.4s"/><circle cx="180" cy="22" r="5.5" class="node"/><circle cx="180" cy="22" r="11" class="halo" style="--d:0.8s"/><circle cx="264" cy="102" r="5.5" class="node"/><circle cx="264" cy="102" r="11" class="halo" style="--d:1.2000000000000002s"/><circle cx="318" cy="34" r="5.5" class="node"/><circle cx="318" cy="34" r="11" class="halo" style="--d:1.6s"/></svg></div><div class="active-build-visual"><div><span>STACK</span><b>.NET 8 · WPF</b></div><div><span>TOOLS</span><b>5 PROVIDERS</b></div><div><span>CONTINUITY</span><b>GIT · RESULTS · GOALS</b></div><div><span>SAFETY</span><b class="good">LOCAL-FIRST · HOSTED_DENY</b></div></div>
         <span class="text-link">RevDevケーススタディ ↗</span>
-      </a></div>
+      </a>
+        <a class="project compact-project vektordeck-project" href="/ja/projects/vektordeck/">
+          <div class="project-top"><span class="eyebrow">公開済み · ローカルAIワークステーション</span><span class="project-state is-source">1.0.0 公開ソース</span></div>
+          <h3 data-fx="blur">VektorDeck</h3>
+          <p>GGUFモデルの発見、安全なランタイム管理、ハードウェアテレメトリ、根拠を示せる起動提案をまとめたローカルファーストのAIワークステーション管理ツール。</p>
+          <span class="status-note">MITライセンスの公開ソース1.0.0。パッケージ版インストーラーはありません。</span>
+          <figure class="priority-screenshot vektordeck-product-shot"><img src={baseURL + 'shots/vektordeck-dashboard.webp'} alt="VektorDeck 1.0のダッシュボード(マシン状態とランタイム)" width="2560" height="1440" loading="lazy" decoding="async" /><figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>VEKTORDECK / DASHBOARD</b></figcaption></figure>
+          <div class="card-art art-vekto mono" aria-hidden="true"><b>GGUF</b><i></i><b>RUNTIME</b><i></i><b>TELEMETRY</b><i></i><b>BENCH</b></div><div class="active-build-visual"><div><span>構成</span><b>FastAPI · React · TS</b></div><div><span>ランタイム</span><b>llama.cpp</b></div><div><span>モデル</span><b>GGUF</b></div><div><span>PUBLIC CI</span><b>63 TESTS PASSED</b></div><div><span>SOURCE RELEASE</span><b>1.0.0 · MIT</b></div><div><span>INSTALLER</span><b>なし</b></div></div>
+          <span class="text-link">VektorDeck 1.0ケーススタディ ↗</span>
+        </a></div>
   </div>
 
   <div class="project-tier">

@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+// Set when the app is public: a button appears. Then update the "In development" wording here, on the home card and in ja/projects/[slug].astro.
+const releaseURL = '';
+---
+<BaseLayout title="LingoMingle | Marcelo Ellwanger" description="LingoMingle is a local-first Japanese and Korean learning app in development: letter charts, a Korean word quiz with spaced review, daily kana review and short stories.">
+  <section class="case-hero case-hero-featured wrap lm-hero">
+    <div class="case-title-block">
+      <p class="eyebrow">Language learning app · In development · Japanese + Korean</p>
+      <h1>LingoMingle</h1>
+      <p class="case-copy">Learn through what you love. A local-first Japanese and Korean learning app: letter charts, a Korean word quiz with spaced review, a daily kana review and short stories. It is not released yet.</p>
+      <div class="case-actions">
+        {releaseURL && <a class="button primary" href={releaseURL} target="_blank" rel="noreferrer">Get LingoMingle ↗</a>}
+        <a class="button" href="#screens">See the screens</a>
+        <a class="button" href="/#work">All projects ↑</a>
+      </div>
+      <p class="mono case-scan" aria-label="Page path"><a href="#screens">Screens</a> · <a href="#architecture">Build</a> · <a href="#evidence">Proof</a></p>
+    </div>
+    <div class="case-status-panel mono" aria-label="LingoMingle project status">
+      <div class="case-status-head"><span>PRODUCT / STATUS</span><b>IN DEVELOPMENT</b></div>
+      <div class="case-status-row"><span>Version</span><strong>0.1.0</strong></div>
+      <div class="case-status-row"><span>Public release</span><strong>NOT YET</strong></div>
+      <div class="case-status-row"><span>Built with</span><strong>Expo · React Native</strong></div>
+      <div class="case-status-row"><span>Data</span><strong>On device · no account</strong></div>
+      <div class="case-status-foot"><span class="status-dot">PRIVATE REPOSITORY / ACTIVE BUILD</span></div>
+    </div>
+    <div class="hero-visual lm-hero-visual"><figure class="lm-stage"><span class="lm-glyph lm-g1" aria-hidden="true">한</span><span class="lm-glyph lm-g2" aria-hidden="true">あ</span><span class="lm-glyph lm-g3" aria-hidden="true">글</span><img class="lm-phone lm-p1" src={baseURL + 'lingomingle/chart-hangul.webp'} alt="Hangul letter chart screen" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p2" src={baseURL + 'lingomingle/quiz-answered.webp'} alt="Korean word quiz screen" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p3" src={baseURL + 'lingomingle/words-entry.webp'} alt="Word meaning screen" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono"><span>WEB PREVIEW</span><b>LINGOMINGLE</b></figcaption></figure></div>
+  </section>
+
+  <section class="case-section wrap" id="evidence">
+    <div class="bento-proof" aria-label="LingoMingle at a glance">
+      <article class="bento-card bento-focal">
+        <span class="mono">TODAY</span>
+        <h3>Charts, words, review, stories</h3>
+        <p>These features are in the code and covered by tests or seen in a web preview. They have not yet been accepted on a phone.</p>
+      </article>
+      <article class="bento-card"><span class="mono">WORDS</span><strong>5,909</strong><small>Korean entries</small></article>
+      <article class="bento-card"><span class="mono">TESTS</span><strong>756</strong><small>passed · local run</small></article>
+      <article class="bento-card"><span class="mono">PRACTICES</span><strong>85</strong><small>catalogued</small></article>
+    </div>
+  </section>
+
+  <section class="case-section wrap" id="screens">
+    <div class="case-section-heading">
+      <p class="eyebrow">Web preview, not a phone</p>
+      <h2>Small steps, one screen at a time.</h2>
+      <p>Captured from the current build running in a browser.</p>
+    </div>
+    <div class="lm-gallery">
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/chart-hangul.webp'} alt="Hangul letter chart with practice" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">HANGUL CHART</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/quiz-setup.webp'} alt="Word quiz options: level, word type and answer language" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">QUIZ SETUP</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/quiz-answered.webp'} alt="Word quiz showing the correct answer after a wrong pick" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">SPACED REVIEW</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/words-entry.webp'} alt="Korean word entry with English and Japanese meaning" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">WORD BROWSER</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/story.webp'} alt="Short invented Korean story with translation and word notes" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">STORIES</figcaption></figure>
+    </div>
+    <p class="lm-credit">Dictionary data: <a href="https://krdict.korean.go.kr" target="_blank" rel="noreferrer">Korean Basic Dictionary (한국어기초사전)</a> © National Institute of Korean Language (국립국어원), <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" target="_blank" rel="noreferrer">CC BY-SA 2.0 KR</a>. Filtered and reformatted.</p>
+  </section>
+
+  <section class="case-section wrap case-intro-grid" id="architecture">
+    <div>
+      <p class="eyebrow">How it is built</p>
+      <h2>Your study history stays on your device.</h2>
+    </div>
+    <div class="case-long-copy">
+      <p>Expo and React Native with TypeScript. Review history is stored as append-only events in a versioned SQLite database, so a retry cannot count an answer twice and the quiz schedule can be rebuilt from the history.</p>
+      <p>A Python pipeline turns an openly licensed dictionary into the app's word pack. The app has no account, sync or analytics.</p>
+      <p>I direct the product and the engineering, working with AI coding assistants, and check the work with automated tests.</p>
+      <p>Still ahead: testing on real phones, screen-reader and large-text checks, audio, a fuller reader and a store release.</p>
+    </div>
+  </section>
+</BaseLayout>

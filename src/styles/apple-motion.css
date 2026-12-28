@@ -221,7 +221,10 @@ html[lang="ja"] main:has(.identity-hero) .carousel-slide-copy h2 { letter-spacin
   @media (prefers-reduced-motion: no-preference) {
     @keyframes apple-hero-exit { to { opacity: .35; translate: 0 -36px; scale: .985; } }
     .identity-hero .identity-grid {
-      animation: apple-hero-exit linear both;
+      animation-name: apple-hero-exit;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-duration: 1ms;
       animation-timeline: view();
       animation-range: exit 15% exit 100%;
     }
