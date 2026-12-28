@@ -83,3 +83,14 @@ main:has(.identity-hero) .identity-hero::before {
 @media (max-width: 700px) {
   main:has(.identity-hero) .hero-actions .button { min-width: 0; white-space: normal; text-align: center; justify-content: center; }
 }
+
+/* Carousel timer animates scale, not width, so it never re-runs layout. */
+.carousel-timer i { width: 100%; scale: 0 1; transform-origin: left; }
+
+/* Enlarged capture. On phones it stays wide enough to read and can be panned. */
+.zoom-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.zoom { width: 96vw; max-width: 1800px; max-height: 92dvh; margin: auto; padding: 0; color: var(--text); background: #080a0b; border: 1px solid var(--line); border-radius: 16px; overscroll-behavior: contain; }
+.zoom::backdrop { background: rgba(0, 0, 0, .86); }
+.zoom img { display: block; width: max(100%, 900px); max-width: none; }
+.zoom form { position: sticky; top: 0; left: 0; z-index: 1; margin: 0; padding: 8px; background: rgba(8, 10, 11, .92); }
+.zoom button { min-width: 72px; min-height: 44px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: inherit; cursor: pointer; }

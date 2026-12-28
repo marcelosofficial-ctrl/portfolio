@@ -506,12 +506,12 @@ const websiteSchema = {
         const resetProgress = () => {
           if (!progressBar) return;
           progressBar.style.transition = 'none';
-          progressBar.style.width = '0%';
+          progressBar.style.scale = '0 1';
           if (reduceMotion.matches || userPaused) return;
           requestAnimationFrame(() => {
             requestAnimationFrame(() => {
-              progressBar.style.transition = 'width ' + intervalMs + 'ms linear';
-              progressBar.style.width = '100%';
+              progressBar.style.transition = 'scale ' + intervalMs + 'ms linear';
+              progressBar.style.scale = '1 1';
             });
           });
         };
@@ -521,7 +521,7 @@ const websiteSchema = {
           timer = 0;
           if (progressBar) {
             progressBar.style.transition = 'none';
-            progressBar.style.width = '0%';
+            progressBar.style.scale = '0 1';
           }
         };
 

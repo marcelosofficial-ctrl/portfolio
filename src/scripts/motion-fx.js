@@ -52,3 +52,23 @@ if (!still) {
     });
   }
 }
+
+// Product captures are unreadably small on phones: press one to see it large.
+const captures = document.querySelectorAll('main .product-shot img');
+if (captures.length) {
+  const ja = document.documentElement.lang === 'ja';
+  const zoom = Object.assign(document.createElement('dialog'), { className: 'zoom' });
+  zoom.innerHTML = `<form method="dialog"><button>${ja ? '閉じる' : 'Close'}</button></form><img alt="">`;
+  document.body.append(zoom);
+  zoom.addEventListener('click', (e) => { if (e.target === zoom) zoom.close(); });
+  captures.forEach((img) => {
+    const open = Object.assign(document.createElement('button'), { type: 'button', className: 'zoom-open' });
+    open.setAttribute('aria-label', (ja ? '拡大: ' : 'Enlarge: ') + img.alt);
+    img.replaceWith(open);
+    open.append(img);
+    open.addEventListener('click', () => {
+      Object.assign(zoom.lastElementChild, { src: img.currentSrc || img.src, alt: img.alt });
+      zoom.showModal();
+    });
+  });
+}
