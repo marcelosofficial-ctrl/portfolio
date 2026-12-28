@@ -345,7 +345,10 @@ main .project-snapshot {
     background: linear-gradient(90deg, rgba(214,255,87,.35), #d6ff57);
     pointer-events: none;
     scale: 0 1;
-    animation: scroll-grow linear both;
+    animation-name: scroll-grow;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-duration: 1ms;
     animation-timeline: scroll(root);
   }
   @keyframes scroll-grow {

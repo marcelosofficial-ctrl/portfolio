@@ -8,6 +8,11 @@ Branch: `design/motion-2026-12-28`. Live site: `main` (ef62e1f). Backup: `backup
 - Fixed bugs also present on live: missing `.visually-hidden` (garbled phone MENU button), EasyFlix page sideways scroll, unstyled footer.
 - Fixed draft-only bug: typing/decode effects showed their text twice (same missing rule). The first preview video had this.
 
+- Scroll animations had never run, live or draft: the CSS minifier folded `animation-timeline` into the shorthand, which Chrome drops. Write longhands (`animation-name` ... `animation-timeline`). Guard, must print nothing: `grep -E 'animation:[^;}]*(view|scroll)\(' dist/_astro/*.css`.
+- Card captures drift on scroll, heading rule on case pages, footer wordmark rise, EasyFlix page morph, decorative loops now end, case hero no longer hidden on arrival.
+- Fixed: clipped CrashScope status pill, header touching the edge, colliding art captions, RevDev art box over its number tiles (also on live).
+- Research: `motion-research/scroll-and-transitions.md` and `motion-research/cursor-media-micro.md`. Not yet applied: S2 headline wipe, A2 trace scrub, A3 product tilt, P3 header-still wipe.
+
 ## Checks
 - `npm run build:verify` passes. `node scripts/verify-content.mjs` compares the draft with every text string and link of the live build (34 pages). Re-run it after each change.
 - Chromium only. NOT RUN: real phone, Safari, Firefox, measured 60 fps.

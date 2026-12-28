@@ -19,9 +19,9 @@
   @keyframes fx-blur-in { from { opacity: 0; translate: 28px 0; filter: blur(8px); } }
 
   @supports (animation-timeline: view()) {
-    .fx-strip div { animation: fx-pan linear both; animation-timeline: view(); }
+    .fx-strip div { animation-name: fx-pan; animation-timing-function: linear; animation-fill-mode: both; animation-duration: 1ms; animation-timeline: view(); }
     .priority-screenshot { overflow: clip; }
-    .priority-screenshot img { animation: fx-parallax linear both; animation-timeline: view(); }
+    .priority-screenshot img { animation-name: fx-parallax; animation-timing-function: linear; animation-fill-mode: both; animation-duration: 1ms; animation-timeline: view(); }
     @keyframes fx-pan { from { translate: 0 0; } to { translate: -18vw 0; } }
     @keyframes fx-parallax { from { translate: 0 2.5%; scale: 1.06; } to { translate: 0 -2.5%; scale: 1.06; } }
   }

@@ -635,7 +635,7 @@ const websiteSchema = {
       (() => {
         const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
         if (reduce.matches) return;
-        const targets = document.querySelectorAll('main .case-section, main .case-hero, main .project, main .about-story-grid > *, main .principle-grid > *');
+        const targets = document.querySelectorAll('main .case-section, main .project, main .about-story-grid > *, main .principle-grid > *');
         if (!targets.length || !('IntersectionObserver' in window)) return;
         targets.forEach((el) => el.classList.add('reveal-ready'));
         const io = new IntersectionObserver((entries) => {

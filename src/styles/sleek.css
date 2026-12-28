@@ -44,10 +44,6 @@ main:has(.identity-hero) .identity-hero::before {
   width: min(760px, 100%); aspect-ratio: 1; top: -22%; left: -8%;
   background: radial-gradient(closest-side, rgba(214, 255, 87, .075), transparent);
 }
-@media (prefers-reduced-motion: no-preference) {
-  main:has(.identity-hero) .identity-hero::before { animation: sleek-drift 18s ease-in-out infinite alternate; }
-}
-@keyframes sleek-drift { to { transform: translate3d(34%, 12%, 0); } }
 
 /* Footer had no styles: it sat against the edge and the two links touched. */
 .site-footer {
@@ -94,3 +90,41 @@ main:has(.identity-hero) .identity-hero::before {
 .zoom img { display: block; width: max(100%, 900px); max-width: none; }
 .zoom form { position: sticky; top: 0; left: 0; z-index: 1; margin: 0; padding: 8px; background: rgba(8, 10, 11, .92); }
 .zoom button { min-width: 72px; min-height: 44px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: inherit; cursor: pointer; }
+
+/* The 1.3/1.2.0 status pill wraps under the number instead of being cut off in the 3-across row. */
+main:has(.identity-hero) .active-project-grid .project > :first-child { flex-wrap: wrap; row-gap: 8px; }
+/* Header content no longer touches the window edges. */
+.site-header { padding-inline: clamp(16px, 3vw, 40px); }
+
+/* Decorative loops end on their own (nothing moves beside text for more than a few seconds). */
+html body .card-art *, html body .small-project-motif b, html body .small-project-motif i::after,
+html body main .revdev-badge::before, html body main .carousel-peek::after { animation-iteration-count: 1 !important; }
+html body .art-revdev .flow { animation-iteration-count: 3 !important; }
+html body .art-retro .scanline, html body .small-project-motif i::after { animation-duration: 3s !important; }
+html body main .identity-hero::before, html body .identity-dot { animation: none !important; }
+
+/* Scroll motion. Cards drift with the page (the timeline sits on the grid, so the phone swipe rail cannot capture it). */
+@media (prefers-reduced-motion: no-preference) {
+  .easyflix-project .priority-screenshot img, .easyflix-hero-showcase img { view-transition-name: easyflix-shot; }
+  ::view-transition-group(easyflix-shot) { animation-duration: .5s; animation-timing-function: cubic-bezier(.16, 1, .3, 1); }
+
+  @supports (animation-timeline: view()) {
+    main :is(.project, .priority-screenshot) { overflow: clip; }
+    main :is(.active-project-grid, .secondary-grid, .focused-project-grid) { view-timeline-name: --cards; }
+    main .project .priority-screenshot img { animation-timeline: --cards; }
+
+    main .case-section-heading { position: relative; }
+    main .case-section-heading::before { content: ""; position: absolute; inset: -18px 0 auto; height: 1px; transform-origin: left;
+      background: linear-gradient(90deg, var(--accent), transparent 70%);
+      animation-name: rule-draw; animation-timing-function: linear; animation-fill-mode: both; animation-duration: 1ms; animation-timeline: view(); animation-range: entry 0% cover 35%; }
+    .site-footer::after { animation-name: word-rise; animation-timing-function: linear; animation-fill-mode: both; animation-duration: 1ms; animation-timeline: view(); animation-range: entry; }
+  }
+}
+@keyframes rule-draw { from { scale: 0 1; } }
+@keyframes word-rise { from { translate: 0 45%; } }
+
+/* In the narrow carousel the two art captions collided; the right one sits bottom-right there. */
+html body .card-art.in-carousel .art-label-r { top: auto; bottom: 6px; }
+/* A shorter art box so the long RevDev text no longer pushes it over the number tiles. */
+html body .card-art.in-carousel { height: 84px; margin-top: 12px; }
+@media (max-width: 760px) { html body .card-art.in-carousel { display: none; } }
