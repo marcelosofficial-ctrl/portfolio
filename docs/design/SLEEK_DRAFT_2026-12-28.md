@@ -13,6 +13,9 @@ Branch: `design/motion-2026-12-28`. Live site: `main` (ef62e1f). Backup: `backup
 - Fixed: clipped CrashScope status pill, header touching the edge, colliding art captions, RevDev art box over its number tiles (also on live).
 - Research: `motion-research/scroll-and-transitions.md` and `motion-research/cursor-media-micro.md`. Not yet applied: S2 headline wipe, A2 trace scrub, A3 product tilt, P3 header-still wipe.
 
+- Independent QA (10 findings, Chromium) fixed: see-through phone menu, evidence labels printed over values, one-word-per-line columns at 761-820px, large-text clipping, 320px carousel/clock, heading blink, strip gap on wide screens. 3-across cards now need 80em (1280px at default text). Left as is: at 320px the carousel keeps one height for all slides, so short slides have space at the bottom.
+- Draft-only regression found and fixed: a zero-height lazy image is never requested (VektorDeck capture missing). Lazy images need an `aspect-ratio` fallback.
+
 ## Checks
 - `npm run build:verify` passes. `node scripts/verify-content.mjs` compares the draft with every text string and link of the live build (34 pages). Re-run it after each change.
 - Chromium only. NOT RUN: real phone, Safari, Firefox, measured 60 fps.

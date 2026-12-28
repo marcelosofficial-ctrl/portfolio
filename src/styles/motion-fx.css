@@ -3,7 +3,7 @@
 /* Media showcase: full-bleed strip of real product captures (after Supahero "Avision"). */
 .fx-strip { overflow: clip; margin-block: clamp(32px, 6vw, 88px); }
 .fx-strip div { display: flex; gap: clamp(8px, 1.2vw, 16px); width: max-content; translate: -6vw 0; }
-.fx-strip img { width: clamp(240px, 36vw, 520px); height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--line-soft); }
+.fx-strip img { width: max(240px, 36vw); height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; border: 1px solid var(--line-soft); }
 
 /* Cursor light on project cards. */
 .fx-glow { position: absolute !important; top: 0; left: 0; width: 420px; height: 420px; margin: -210px; border-radius: 50%; pointer-events: none; opacity: 0;

@@ -37,7 +37,7 @@ if (!still) {
     if (!isIntersecting) return;
     seen.unobserve(target);
     effects[target.dataset.fx](target);
-  }), { threshold: 0.6 });
+  }), { threshold: 0 }); // start on first pixel, so a heading is never shown and then hidden again
   document.querySelectorAll('[data-fx]').forEach((el) => seen.observe(el));
 
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
