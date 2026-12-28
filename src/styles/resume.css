@@ -3,9 +3,9 @@
 .resume-toolbar-actions { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px; }
 .resume-toolbar a,.resume-toolbar button { color:#8f979a; }
 .resume-toolbar button,.resume-download { border:1px solid var(--line); background:transparent; padding:9px 11px; cursor:pointer; font:inherit; letter-spacing:inherit; }
-.resume-download { color:#dce3df !important; border-color:rgba(214,255,87,.32) !important; background:rgba(214,255,87,.035); }
+.resume-download { color:#dce3df !important; border-color:rgba(var(--accent-rgb),.32) !important; background:rgba(var(--accent-rgb),.035); }
 .resume-toolbar button:hover,.resume-toolbar a:hover { color:var(--text); border-color:#4b5357; }
-.resume-download:hover { color:var(--accent) !important; border-color:rgba(214,255,87,.65) !important; }
+.resume-download:hover { color:var(--accent) !important; border-color:rgba(var(--accent-rgb),.65) !important; }
 .resume-head { padding-bottom:28px; border-bottom:1px solid var(--line); }
 .resume-head h1 { font-size:clamp(3rem,7vw,5.7rem); margin:12px 0 12px; max-width:none; }
 .resume-title { color:#c5cac8; font-size:1.08rem; line-height:1.55; margin:0; }
@@ -15,7 +15,7 @@
 .resume-variants { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:24px 0 8px; }
 .resume-variant { min-width:0; border:1px solid var(--line); background:#0e1113; padding:16px; display:flex; flex-direction:column; gap:6px; transition:border-color .2s,transform .2s,background .2s; }
 .resume-variant:hover { border-color:#4c5559; transform:translateY(-2px); }
-.resume-variant.active { border-color:rgba(214,255,87,.42); background:rgba(214,255,87,.025); }
+.resume-variant.active { border-color:rgba(var(--accent-rgb),.42); background:rgba(var(--accent-rgb),.025); }
 .resume-variant span { color:var(--accent); font-size:.55rem; letter-spacing:.1em; }
 .resume-variant strong { font-size:.88rem; }
 .resume-variant small { color:#8b9498; font-size:.72rem; font-weight:500; line-height:1.45; }
@@ -29,7 +29,7 @@
 .resume-section article span { color:#9aa3a0; font-size:.76rem; }
 .resume-section ul { margin:8px 0 0; padding-left:18px; color:#aab1b4; line-height:1.6; font-size:.9rem; }
 .resume-last { border-bottom:0; }
-.resume-availability { margin-top:30px; padding:18px; border:1px solid rgba(214,255,87,.2); color:#b9c0bc; text-align:center; font-size:.68rem; letter-spacing:.06em; }
+.resume-availability { margin-top:30px; padding:18px; border:1px solid rgba(var(--accent-rgb),.2); color:#b9c0bc; text-align:center; font-size:.68rem; letter-spacing:.06em; }
 
 /* Supporting-pages cohesion pass */
 .resume-page { position:relative; }
@@ -56,8 +56,8 @@
 .resume-toolbar button:focus-visible,
 .resume-download:hover,
 .resume-download:focus-visible {
-  background:rgba(214,255,87,.018);
-  box-shadow:0 0 20px rgba(214,255,87,.025);
+  background:rgba(var(--accent-rgb),.018);
+  box-shadow:0 0 20px rgba(var(--accent-rgb),.025);
 }
 .resume-head { position:relative; padding-bottom:34px; }
 .resume-head::after {
@@ -116,7 +116,7 @@
 .resume-variant:hover::after,
 .resume-variant.active::after { width:46%; }
 .resume-variant.active {
-  box-shadow:inset 0 1px 0 rgba(214,255,87,.05),0 14px 34px rgba(0,0,0,.12);
+  box-shadow:inset 0 1px 0 rgba(var(--accent-rgb),.05),0 14px 34px rgba(0,0,0,.12);
 }
 .resume-variant strong { font-weight:550; }
 .resume-section { position:relative; padding:38px 0; }
@@ -132,7 +132,7 @@
   flex:0 0 28px;
   width:28px;
   height:1px;
-  background:rgba(214,255,87,.30);
+  background:rgba(var(--accent-rgb),.30);
 }
 .resume-section article {
   padding:18px 0 19px;
@@ -150,7 +150,7 @@
 .resume-availability {
   position:relative;
   overflow:hidden;
-  background:rgba(214,255,87,.014);
+  background:rgba(var(--accent-rgb),.014);
 }
 .resume-availability::before {
   content:"";
@@ -552,7 +552,7 @@
   text-decoration-thickness: 1px;
   text-underline-offset: .16em;
 }
-.resume-section article strong a:hover { color: #edf6d4; }
+.resume-section article strong a:hover { color: #ffe4f0; }
 .resume-section article strong a:focus-visible {
   outline: 1px solid var(--accent);
   outline-offset: 3px;

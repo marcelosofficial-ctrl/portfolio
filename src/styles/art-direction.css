@@ -11,7 +11,7 @@
 /* Shared tactile details */
 .brand { transition:letter-spacing .24s ease,color .24s ease; }
 .brand:hover { letter-spacing:.135em; }
-.brand:hover span { text-shadow:0 0 18px rgba(214,255,87,.35); }
+.brand:hover span { text-shadow:0 0 18px rgba(var(--accent-rgb),.35); }
 .button { position:relative; overflow:hidden; }
 .button::after { content:""; position:absolute; left:-120%; bottom:0; width:100%; height:1px; background:var(--accent); transition:left .32s ease; }
 .button:hover::after { left:0; }
@@ -46,7 +46,7 @@
   bottom:-1px;
   width:0;
   height:2px;
-  background:linear-gradient(90deg,var(--accent),rgba(214,255,87,0));
+  background:linear-gradient(90deg,var(--accent),rgba(var(--accent-rgb),0));
   transition:width .36s cubic-bezier(.2,.75,.25,1);
   pointer-events:none;
 }
@@ -57,7 +57,7 @@
 
 /* Personal field note: the one deliberately warmer voice on the homepage. */
 .field-note { position:relative; overflow:hidden; }
-.field-note::before { content:"“"; position:absolute; right:2%; top:-46px; color:rgba(214,255,87,.045); font-family:var(--editorial-serif); font-size:17rem; line-height:1; pointer-events:none; }
+.field-note::before { content:"“"; position:absolute; right:2%; top:-46px; color:rgba(var(--accent-rgb),.045); font-family:var(--editorial-serif); font-size:17rem; line-height:1; pointer-events:none; }
 .field-note blockquote { position:relative; max-width:980px; font-family:var(--editorial-serif); font-size:clamp(2rem,4.2vw,4.25rem); font-weight:400; line-height:1.03; letter-spacing:-.038em; }
 .field-note-signoff span:last-child { font-family:var(--editorial-serif); font-style:italic; font-size:1rem; color:#b7bcb9; }
 
@@ -80,7 +80,7 @@
 
 /* Give long case studies a little more rhythm without changing their architecture. */
 .case-section-heading .eyebrow,.section-head>.eyebrow { position:relative; }
-.case-section-heading .eyebrow::after,.section-head>.eyebrow::after { content:""; display:inline-block; width:28px; height:1px; margin-left:10px; vertical-align:middle; background:rgba(214,255,87,.34); }
+.case-section-heading .eyebrow::after,.section-head>.eyebrow::after { content:""; display:inline-block; width:28px; height:1px; margin-left:10px; vertical-align:middle; background:rgba(var(--accent-rgb),.34); }
 .case-status-panel,.identity-rail,.about-card { transition:border-color .28s ease,transform .28s ease; }
 .case-status-panel:hover,.about-card:hover { border-color:#3f474b; }
 
@@ -103,7 +103,7 @@
 .site-header nav a[href^="https://github.com"]:hover,
 .site-header nav a[href^="https://www.linkedin.com"]:hover { color:#cbd0cd; }
 .brand > img { transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease; }
-.brand:hover > img { transform:translateY(-1px); box-shadow:0 8px 22px rgba(0,0,0,.22),0 0 20px rgba(214,255,87,.12); }
+.brand:hover > img { transform:translateY(-1px); box-shadow:0 8px 22px rgba(0,0,0,.22),0 0 20px rgba(var(--accent-rgb),.12); }
 
 /* Homepage cover: registration geometry ties person to lab. The previous diagonal
    signal route was retired; the approved signal motif now lives below the skills. */
@@ -121,7 +121,7 @@ main:has(.identity-hero) .identity-hero::before {
   background:
     linear-gradient(90deg,transparent calc(50% - .5px),rgba(242,239,233,.10) 50%,transparent calc(50% + .5px)),
     linear-gradient(transparent calc(50% - .5px),rgba(242,239,233,.10) 50%,transparent calc(50% + .5px)),
-    radial-gradient(circle at center,transparent 0 35%,rgba(214,255,87,.10) 35.4%,transparent 35.9% 49%,rgba(242,239,233,.055) 49.4%,transparent 49.9%);
+    radial-gradient(circle at center,transparent 0 35%,rgba(var(--accent-rgb),.10) 35.4%,transparent 35.9% 49%,rgba(242,239,233,.055) 49.4%,transparent 49.9%);
 }
 main:has(.identity-hero) .identity-main { position:relative; }
 main:has(.identity-hero) .identity-main::after {
@@ -162,16 +162,16 @@ main:has(.identity-hero) .project-brand-icon {
 }
 main:has(.identity-hero) .project:hover .project-brand-icon {
   transform:translateY(-2px);
-  border-color:rgba(214,255,87,.23);
+  border-color:rgba(var(--accent-rgb),.23);
   background:#0b0f10;
-  box-shadow:0 12px 30px rgba(0,0,0,.24),0 0 22px rgba(214,255,87,.08);
+  box-shadow:0 12px 30px rgba(0,0,0,.24),0 0 22px rgba(var(--accent-rgb),.08);
 }
 
 /* Every project keeps MARCELO/LAB, but gets a distinct visual fingerprint. */
 main:has(.identity-hero) .project[href*="/projects/reseller-ai/"] {
   background:
-    radial-gradient(circle at 82% 20%,rgba(214,255,87,.045),transparent 24%),
-    linear-gradient(90deg,transparent 0 73%,rgba(214,255,87,.028) 73% 73.15%,transparent 73.15%),
+    radial-gradient(circle at 82% 20%,rgba(var(--accent-rgb),.045),transparent 24%),
+    linear-gradient(90deg,transparent 0 73%,rgba(var(--accent-rgb),.028) 73% 73.15%,transparent 73.15%),
     linear-gradient(145deg,rgba(19,23,25,.96),rgba(13,16,18,.99));
 }
 main:has(.identity-hero) .project[href*="/projects/reseller-ai/"]::before {
@@ -179,7 +179,7 @@ main:has(.identity-hero) .project[href*="/projects/reseller-ai/"]::before {
   position:absolute;
   right:9px;
   bottom:18px;
-  color:rgba(214,255,87,.30);
+  color:rgba(var(--accent-rgb),.30);
   font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   font-size:.47rem;
   letter-spacing:.15em;
@@ -193,7 +193,7 @@ main:has(.identity-hero) .decision-item { transition:transform .24s ease,border-
 main:has(.identity-hero) .project[href*="/projects/vektordeck/"] {
   background:
     repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 32px) right top / 220px 100% no-repeat,
-    linear-gradient(90deg,transparent 0 78%,rgba(214,255,87,.02) 78% 78.2%,transparent 78.2%),
+    linear-gradient(90deg,transparent 0 78%,rgba(var(--accent-rgb),.02) 78% 78.2%,transparent 78.2%),
     linear-gradient(145deg,rgba(18,22,24,.96),rgba(12,15,17,.99));
 }
 main:has(.identity-hero) .project[href*="/projects/vektordeck/"]::before {
@@ -214,8 +214,8 @@ main:has(.identity-hero) .project[href*="/projects/vektordeck/"]:hover .meter i 
 main:has(.identity-hero) .project[href*="/projects/crashscope/"] {
   background:
     repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 1px,transparent 1px 36px) right top / 136px 100% no-repeat,
-    linear-gradient(90deg,transparent 0 88%,rgba(214,255,87,.055) 88% 88.12%,transparent 88.12%),
-    radial-gradient(circle at 88% 16%,rgba(214,255,87,.035),transparent 21%),
+    linear-gradient(90deg,transparent 0 88%,rgba(var(--accent-rgb),.055) 88% 88.12%,transparent 88.12%),
+    radial-gradient(circle at 88% 16%,rgba(var(--accent-rgb),.035),transparent 21%),
     linear-gradient(145deg,rgba(18,22,24,.96),rgba(12,15,17,.99));
 }
 main:has(.identity-hero) .project[href*="/projects/crashscope/"]::before {
@@ -223,7 +223,7 @@ main:has(.identity-hero) .project[href*="/projects/crashscope/"]::before {
   position:absolute;
   right:9px;
   bottom:18px;
-  color:rgba(214,255,87,.30);
+  color:rgba(var(--accent-rgb),.30);
   font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   font-size:.47rem;
   letter-spacing:.15em;

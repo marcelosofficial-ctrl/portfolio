@@ -35,8 +35,8 @@ html body main:has(.identity-hero) .active-project-grid > .project.lingomingle-p
 
 /* VektorDeck card art: its real pipeline. */
 .art-vekto { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 12px; font-size: .56rem; letter-spacing: .08em; }
-.art-vekto b { padding: 6px 8px; border: 1px solid rgba(214, 255, 87, .28); border-radius: 8px; color: #cfd8d2; font-weight: 600; }
-.art-vekto i { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(214, 255, 87, .1), rgba(214, 255, 87, .7), rgba(214, 255, 87, .1)); }
+.art-vekto b { padding: 6px 8px; border: 1px solid rgba(var(--accent-rgb), .28); border-radius: 8px; color: #cfd8d2; font-weight: 600; }
+.art-vekto i { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(var(--accent-rgb), .1), rgba(var(--accent-rgb), .7), rgba(var(--accent-rgb), .1)); }
 
 @media (min-width: 761px) {
   /* VektorDeck sits beside RevDev instead of taking a full row (global.css stretches the last card). */

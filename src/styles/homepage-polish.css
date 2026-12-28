@@ -37,7 +37,7 @@ main:has(.identity-hero) .identity-skills::after {
   height:64px;
   pointer-events:none;
   opacity:.72;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 84' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23d6ff57' stroke-width='1'%3E%3Cpath opacity='.08' d='M0 39 C155 12 255 66 405 40 S660 14 816 40 S1080 66 1242 39 S1460 17 1600 40'/%3E%3Cpath opacity='.14' d='M0 45 C155 18 255 72 405 46 S660 20 816 46 S1080 72 1242 45 S1460 23 1600 46'/%3E%3Cpath opacity='.20' d='M0 51 C155 24 255 78 405 52 S660 26 816 52 S1080 78 1242 51 S1460 29 1600 52'/%3E%3Cpath opacity='.13' d='M0 57 C155 30 255 84 405 58 S660 32 816 58 S1080 84 1242 57 S1460 35 1600 58'/%3E%3Cpath opacity='.07' d='M0 63 C155 36 255 90 405 64 S660 38 816 64 S1080 90 1242 63 S1460 41 1600 64'/%3E%3C/g%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 84' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23ff86bd' stroke-width='1'%3E%3Cpath opacity='.08' d='M0 39 C155 12 255 66 405 40 S660 14 816 40 S1080 66 1242 39 S1460 17 1600 40'/%3E%3Cpath opacity='.14' d='M0 45 C155 18 255 72 405 46 S660 20 816 46 S1080 72 1242 45 S1460 23 1600 46'/%3E%3Cpath opacity='.20' d='M0 51 C155 24 255 78 405 52 S660 26 816 52 S1080 78 1242 51 S1460 29 1600 52'/%3E%3Cpath opacity='.13' d='M0 57 C155 30 255 84 405 58 S660 32 816 58 S1080 84 1242 57 S1460 35 1600 58'/%3E%3Cpath opacity='.07' d='M0 63 C155 36 255 90 405 64 S660 38 816 64 S1080 90 1242 63 S1460 41 1600 64'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat:no-repeat;
   background-position:center;
   background-size:100% 100%;
@@ -91,7 +91,7 @@ main:has(.identity-hero) #work > .section-head::before {
   top:2px;
   width:2px;
   height:clamp(58px,7vw,92px);
-  background:linear-gradient(to bottom,var(--accent),rgba(214,255,87,.08));
+  background:linear-gradient(to bottom,var(--accent),rgba(var(--accent-rgb),.08));
   opacity:.68;
 }
 main:has(.identity-hero) #work > .section-head::after {
@@ -118,7 +118,7 @@ main:has(.identity-hero) .project-tier-head::after {
   bottom:-1px;
   width:72px;
   height:1px;
-  background:linear-gradient(90deg,var(--accent),rgba(214,255,87,0));
+  background:linear-gradient(90deg,var(--accent),rgba(var(--accent-rgb),0));
   opacity:.54;
 }
 main:has(.identity-hero) .project-tier-head > p {
@@ -136,13 +136,13 @@ main:has(.identity-hero) .project-state {
   align-items:center;
   justify-content:center;
   padding:6px 9px;
-  background:rgba(214,255,87,.018);
+  background:rgba(var(--accent-rgb),.018);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.018);
   white-space:nowrap;
 }
 main:has(.identity-hero) .project:hover .project-state {
-  border-color:rgba(214,255,87,.34);
-  background:rgba(214,255,87,.026);
+  border-color:rgba(var(--accent-rgb),.34);
+  background:rgba(var(--accent-rgb),.026);
 }
 
 /* Flagship cards read like case-study covers. */
@@ -160,8 +160,8 @@ main:has(.identity-hero) .project-snapshot {
 }
 main:has(.identity-hero) .project-featured:hover .resale-visual,
 main:has(.identity-hero) .project-showcase:hover .project-snapshot {
-  border-color:rgba(214,255,87,.16);
-  box-shadow:inset 0 0 0 1px rgba(214,255,87,.018),0 22px 50px rgba(0,0,0,.15);
+  border-color:rgba(var(--accent-rgb),.16);
+  box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.018),0 22px 50px rgba(0,0,0,.15);
 }
 
 /* VektorDeck becomes a split cover on large displays. */
@@ -265,7 +265,7 @@ main:has(.identity-hero) .home-about-strip {
 /* Current section/page is visible without turning the header into a tab bar. */
 .site-header nav a[aria-current="page"] {
   color:#edf0ec;
-  text-shadow:0 0 16px rgba(214,255,87,.10);
+  text-shadow:0 0 16px rgba(var(--accent-rgb),.10);
 }
 .site-header nav a[aria-current="page"]::after {
   width:62%;
@@ -401,7 +401,7 @@ main:has(.identity-hero) .home-about-strip {
   align-items:center;
   justify-content:center;
   background:
-    radial-gradient(circle at 50% 35%,rgba(214,255,87,.035),transparent 55%),
+    radial-gradient(circle at 50% 35%,rgba(var(--accent-rgb),.035),transparent 55%),
     #080c0d;
 }
 .project-carousel .carousel-shot img{
@@ -444,7 +444,7 @@ main:has(.identity-hero) .home-about-strip {
   width:min(58%,220px);
   max-width:220px;
   filter:
-    drop-shadow(0 0 7px rgba(214,255,87,.52))
-    drop-shadow(0 0 20px rgba(214,255,87,.26))
-    drop-shadow(0 0 42px rgba(214,255,87,.12));
+    drop-shadow(0 0 7px rgba(var(--accent-rgb),.52))
+    drop-shadow(0 0 20px rgba(var(--accent-rgb),.26))
+    drop-shadow(0 0 42px rgba(var(--accent-rgb),.12));
 }

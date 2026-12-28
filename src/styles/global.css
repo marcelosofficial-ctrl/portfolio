@@ -6,7 +6,10 @@
   --muted: #9ea3a6;
   --line: #2a2f32;
   --line-soft: #1d2225;
-  --accent: #d6ff57;
+  /* previous lime: #d6ff57 / 214,255,87 */
+  --accent: #ff86bd;
+  --accent-rgb: 255,134,189;
+  --accent-2: #b9a8ff;
   --max: 1180px;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--text);
@@ -14,7 +17,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: radial-gradient(circle at 78% 0%, rgba(214,255,87,.055), transparent 31%), var(--bg); color: var(--text); }
+body { margin: 0; background: radial-gradient(circle at 78% 0%, rgba(var(--accent-rgb),.07), transparent 31%), radial-gradient(circle at 6% 24%, rgba(185,168,255,.055), transparent 34%), var(--bg); color: var(--text); }
 a { color: inherit; text-decoration: none; }
 .wrap { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; }
 .site-header { min-height: 88px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
@@ -40,7 +43,7 @@ h1 { font-size: clamp(4rem, 7.2vw, 7.7rem); line-height: .9; letter-spacing: -.0
 .lab-panel::before { content:""; position:absolute; inset:0; background:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.014) 1px,transparent 1px); background-size:32px 32px; pointer-events:none; }
 .lab-topline,.visual-head { position:relative; display:flex; justify-content:space-between; color:#747c80; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.64rem; letter-spacing:.11em; }
 .status-dot,.project-state { color:var(--accent); }
-.status-dot::before { content:""; display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--accent); margin-right:7px; box-shadow:0 0 12px rgba(214,255,87,.6); }
+.status-dot::before { content:""; display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--accent); margin-right:7px; box-shadow:0 0 12px rgba(var(--accent-rgb),.6); }
 .lab-project { position:relative; display:flex; align-items:flex-end; justify-content:space-between; gap:20px; padding:38px 0 24px; border-bottom:1px solid var(--line); }
 .lab-project .label { display:block; color:#6c7377; font-size:.62rem; margin-bottom:7px; }
 .lab-project strong { font-size:1.45rem; letter-spacing:-.03em; }
@@ -57,7 +60,7 @@ h1 { font-size: clamp(4rem, 7.2vw, 7.7rem); line-height: .9; letter-spacing: -.0
 .lab-log p { display:grid; grid-template-columns:28px 1fr auto; gap:8px; color:#7c8488; font-size:.64rem; margin:8px 0; }
 .lab-log b { color:#bbc4c7; font-weight:500; }
 .lab-log p:first-child b,.lab-log p:nth-child(3) b { color:var(--accent); }
-.scanline { position:absolute; left:0; right:0; top:-20%; height:70px; background:linear-gradient(transparent,rgba(214,255,87,.025),transparent); animation:scan 7s linear infinite; pointer-events:none; }
+.scanline { position:absolute; left:0; right:0; top:-20%; height:70px; background:linear-gradient(transparent,rgba(var(--accent-rgb),.025),transparent); animation:scan 7s linear infinite; pointer-events:none; }
 @keyframes scan { to { transform:translateY(560px); } }
 .section { padding: 108px 0; border-top: 1px solid var(--line); }
 .section-head { display: grid; grid-template-columns: 160px 1fr; gap: 28px; margin-bottom: 54px; }
@@ -71,7 +74,7 @@ h1 { font-size: clamp(4rem, 7.2vw, 7.7rem); line-height: .9; letter-spacing: -.0
 .project-featured { min-height:560px; display:grid; grid-template-columns:1.08fr .92fr; gap:52px; padding:42px; }
 .project-copy { display:flex; flex-direction:column; align-items:flex-start; }
 .project-kicker,.project-top { width:100%; display:flex; justify-content:space-between; align-items:center; gap:20px; }
-.project-state { border:1px solid rgba(214,255,87,.25); background:rgba(214,255,87,.03); padding:7px 9px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.58rem; letter-spacing:.08em; }
+.project-state { border:1px solid rgba(var(--accent-rgb),.25); background:rgba(var(--accent-rgb),.03); padding:7px 9px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.58rem; letter-spacing:.08em; }
 .project-tags { display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 28px; }
 .project-tags span { border:1px solid var(--line); padding:7px 9px; color:#abb1b4; font-size:.7rem; }
 .text-link { margin-top:auto; color:#e1e4e3; font-size:.85rem; }

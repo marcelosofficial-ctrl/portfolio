@@ -219,7 +219,7 @@
      Remove ambiguous progress bars and turn the existing glow into a release beacon. */
   main:has(.identity-hero) .project-snapshot {
     background:
-      radial-gradient(circle at 84% 22%,rgba(214,255,87,.105),transparent 24%),
+      radial-gradient(circle at 84% 22%,rgba(var(--accent-rgb),.105),transparent 24%),
       linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),
       linear-gradient(90deg,rgba(255,255,255,.014) 1px,transparent 1px),
       #0b0f10 !important;
@@ -242,14 +242,14 @@
     aspect-ratio:1;
     display:grid !important;
     place-items:center;
-    border:1px solid rgba(214,255,87,.18);
+    border:1px solid rgba(var(--accent-rgb),.18);
     border-radius:50%;
     background:
-      radial-gradient(circle at center,transparent 0 31%,rgba(214,255,87,.14) 31.5% 32.2%,transparent 32.7%),
-      linear-gradient(to right,transparent calc(50% - .5px),rgba(214,255,87,.12) calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px)),
-      linear-gradient(to bottom,transparent calc(50% - .5px),rgba(214,255,87,.12) calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px)),
+      radial-gradient(circle at center,transparent 0 31%,rgba(var(--accent-rgb),.14) 31.5% 32.2%,transparent 32.7%),
+      linear-gradient(to right,transparent calc(50% - .5px),rgba(var(--accent-rgb),.12) calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px)),
+      linear-gradient(to bottom,transparent calc(50% - .5px),rgba(var(--accent-rgb),.12) calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px)),
       rgba(11,15,16,.42) !important;
-    box-shadow:0 0 52px rgba(214,255,87,.075),inset 0 0 36px rgba(214,255,87,.025) !important;
+    box-shadow:0 0 52px rgba(var(--accent-rgb),.075),inset 0 0 36px rgba(var(--accent-rgb),.025) !important;
     color:var(--accent) !important;
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
     font-size:clamp(.52rem,.62vw,.66rem) !important;

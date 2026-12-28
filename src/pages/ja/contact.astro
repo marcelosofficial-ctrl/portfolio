@@ -121,10 +121,10 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       .contact-panel strong { font-size:.70rem !important; line-height:1.55 !important; }
       .contact-route-status {
         position:relative;
-        background:linear-gradient(90deg,rgba(214,255,87,.035),rgba(214,255,87,.006) 68%,transparent);
-        box-shadow:inset 2px 0 0 rgba(214,255,87,.62);
+        background:linear-gradient(90deg,rgba(var(--accent-rgb),.035),rgba(var(--accent-rgb),.006) 68%,transparent);
+        box-shadow:inset 2px 0 0 rgba(var(--accent-rgb),.62);
       }
-      .contact-route-status strong { color:#c7d3a7 !important; letter-spacing:.035em; }
+      .contact-route-status strong { color:#eec4d7 !important; letter-spacing:.035em; }
       .contact-route-status::after {
         content:"CURRENT";
         position:absolute;

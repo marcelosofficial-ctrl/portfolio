@@ -241,9 +241,9 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         width:max-content;
         max-width:100%;
         padding:5px 7px;
-        border:1px solid rgba(214,255,87,.20);
+        border:1px solid rgba(var(--accent-rgb),.20);
         border-radius:5px;
-        background:rgba(214,255,87,.025);
+        background:rgba(var(--accent-rgb),.025);
       }
       .crashscope-hero .case-status-row {
         min-height:45px !important;
@@ -270,7 +270,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         font-size:.84rem;
       }
       #evidence .field-console .field-result {
-        background:linear-gradient(90deg,rgba(214,255,87,.025),transparent 76%);
+        background:linear-gradient(90deg,rgba(var(--accent-rgb),.025),transparent 76%);
       }
 
       .case-closing .case-actions {
@@ -295,7 +295,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         margin-right:8px;
         border-radius:50%;
         background:#79845e;
-        box-shadow:0 0 10px rgba(214,255,87,.16);
+        box-shadow:0 0 10px rgba(var(--accent-rgb),.16);
       }
 
       /* Status rows enter after the hero copy, making the panel feel intentionally assembled. */

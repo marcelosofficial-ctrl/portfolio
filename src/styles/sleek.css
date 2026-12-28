@@ -19,13 +19,13 @@ main:has(.identity-hero) .identity-proof span { font-size: .66rem; color: #8b939
 /* The positioning line is the headline idea, so it reads first and the detail sits under it. */
 main:has(.identity-hero) .identity-statement { grid-template-columns: 1fr; gap: 14px; max-width: 620px; }
 main:has(.identity-hero) .identity-statement .identity-role { max-width: none; font-size: clamp(1.45rem, 2.1vw, 1.95rem); line-height: 1.18; letter-spacing: -.03em; }
-.accent-ink { display: inline-block; background: linear-gradient(100deg, var(--accent), #f2efe9 120%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.accent-ink { display: inline-block; background: linear-gradient(100deg, var(--accent), var(--accent-2) 110%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* Surfaces: softer corners, quieter edges, one depth cue. */
 main .project { border-radius: 22px; border-color: rgba(255, 255, 255, .075); }
 main :is(.principle-grid, .achievement-grid, .about-story-grid) { border-radius: 18px; overflow: hidden; }
 @media (hover: hover) and (pointer: fine) {
-  main .project:hover { border-color: rgba(214, 255, 87, .28); box-shadow: 0 30px 70px -38px rgba(0, 0, 0, .9); }
+  main .project:hover { border-color: rgba(var(--accent-rgb), .28); box-shadow: 0 30px 70px -38px rgba(0, 0, 0, .9); }
 }
 
 /* Five proof numbers sit on one line instead of leaving "4,000+" alone. */
@@ -43,7 +43,7 @@ main:has(.identity-hero) .identity-hero { position: relative; isolation: isolate
 main:has(.identity-hero) .identity-hero::before {
   content: ""; position: absolute; z-index: -1; pointer-events: none;
   width: min(760px, 100%); aspect-ratio: 1; top: -22%; left: -8%;
-  background: radial-gradient(closest-side, rgba(214, 255, 87, .075), transparent);
+  background: radial-gradient(closest-side, rgba(var(--accent-rgb), .075), transparent);
 }
 
 /* Footer had no styles: it sat against the edge and the two links touched. */
@@ -167,5 +167,5 @@ main .priority-screenshot.priority-screenshot img { aspect-ratio: auto 16 / 9; }
 /* Two facts, two tidy chips. One long pill broke badly in the narrow carousel column. */
 html body main:has(.identity-hero) .project-state.is-split { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 6px; padding: 0; border: 0; background: none; box-shadow: none; backdrop-filter: none; max-width: 100%; }
 .project-state.is-split > i { display: none; }
-.project-state.is-split > span { white-space: nowrap; padding: 6px 10px; border: 1px solid rgba(214, 255, 87, .3); border-radius: 980px; background: rgba(214, 255, 87, .04); }
+.project-state.is-split > span { white-space: nowrap; padding: 6px 10px; border: 1px solid rgba(var(--accent-rgb), .3); border-radius: 980px; background: rgba(var(--accent-rgb), .04); }
 .project-state.is-split > span:first-child { border-color: rgba(229, 201, 111, .42); color: #e5c96f; }

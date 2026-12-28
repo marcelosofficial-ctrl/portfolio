@@ -23,22 +23,22 @@ main:has(.identity-hero) .project-state.is-released {
   border-color: var(--accent);
 }
 main:has(.identity-hero) .project-state.is-mixed {
-  color: #edf6d4;
-  background: rgba(214, 255, 87, .08);
-  border-color: rgba(214, 255, 87, .55);
+  color: #ffe4f0;
+  background: rgba(var(--accent-rgb), .08);
+  border-color: rgba(var(--accent-rgb), .55);
   box-shadow: inset 3px 0 0 var(--accent);
 }
 main:has(.identity-hero) .project-state.is-progress {
   color: #d5decc;
   background: transparent;
-  border-color: rgba(214, 255, 87, .38);
+  border-color: rgba(var(--accent-rgb), .38);
 }
 main:has(.identity-hero) .project-state.is-field,
 main:has(.identity-hero) .project-state.is-source,
 main:has(.identity-hero) .project-state.is-shipped {
   color: #dfe6d8;
-  background: rgba(214, 255, 87, .045);
-  border-color: rgba(214, 255, 87, .28);
+  background: rgba(var(--accent-rgb), .045);
+  border-color: rgba(var(--accent-rgb), .28);
 }
 
 /* Let the real product show. The caption fade eases in instead of cutting the shot in half. */
@@ -124,7 +124,7 @@ kbd {
   line-height: 1.55;
 }
 .resume-route-note a {
-  color: #edf6d4;
+  color: #ffe4f0;
   text-decoration-thickness: 1px;
   text-underline-offset: .18em;
 }
@@ -148,7 +148,7 @@ kbd {
   line-height: 1.5;
 }
 .case-hiring a {
-  color: #edf6d4;
+  color: #ffe4f0;
   white-space: nowrap;
   text-decoration-thickness: 1px;
   text-underline-offset: .18em;
@@ -294,7 +294,7 @@ main:has(.identity-hero) .carousel-rotation-toggle:focus-visible {
   height: 100%;
   width: var(--w);
   border-radius: inherit;
-  background: linear-gradient(90deg, #7f9840, #d6ff57);
+  background: linear-gradient(90deg, #b3a1ff, var(--accent));
 }
 @media (max-width: 700px) {
   .measure-row { grid-template-columns: 1fr auto; }

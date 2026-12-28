@@ -149,9 +149,9 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       top:73px;
       width:92px;
       height:92px;
-      border:1px solid rgba(214,255,87,.075);
+      border:1px solid rgba(var(--accent-rgb),.075);
       border-radius:50%;
-      box-shadow:inset 0 0 0 17px rgba(214,255,87,.008),inset 0 0 0 34px rgba(255,255,255,.006);
+      box-shadow:inset 0 0 0 17px rgba(var(--accent-rgb),.008),inset 0 0 0 34px rgba(255,255,255,.006);
       pointer-events:none;
     }
     .clock-status-panel > * {
@@ -172,7 +172,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       width:58px;
       height:1px;
       display:block;
-      background:linear-gradient(90deg,var(--accent),rgba(214,255,87,.08));
+      background:linear-gradient(90deg,var(--accent),rgba(var(--accent-rgb),.08));
       position:relative;
     }
     .clock-status-mark i::after {
@@ -184,7 +184,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       height:7px;
       border-radius:50%;
       background:var(--accent);
-      box-shadow:0 0 13px rgba(214,255,87,.34);
+      box-shadow:0 0 13px rgba(var(--accent-rgb),.34);
     }
     .clock-status-panel .case-status-row strong {
       font-variant-numeric:tabular-nums;
