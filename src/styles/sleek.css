@@ -1,0 +1,85 @@
+/* Sleek pass (2026-12-28). Imported last: delete the import in BaseLayout to undo all of it.
+   Presentation only; no wording changes. */
+
+h1, h2, h3, blockquote { text-wrap: balance; }
+main p, main li, figcaption { text-wrap: pretty; }
+.case-hero { overflow-x: clip; }
+
+/* Information labels were 7-9px. Decorative mini-visuals keep their size. */
+main .eyebrow { font-size: .72rem; }
+main .project-state,
+main .status-note,
+main .carousel-small-meta,
+main .identity-foot,
+main .identity-kicker,
+main .carousel-count,
+main .carousel-rotation-toggle { font-size: .69rem; }
+main:has(.identity-hero) .identity-proof span { font-size: .66rem; color: #8b9398; }
+
+/* The positioning line is the headline idea, so it reads first and the detail sits under it. */
+main:has(.identity-hero) .identity-statement { grid-template-columns: 1fr; gap: 14px; max-width: 620px; }
+main:has(.identity-hero) .identity-statement .identity-role { max-width: none; font-size: clamp(1.45rem, 2.1vw, 1.95rem); line-height: 1.18; letter-spacing: -.03em; }
+.accent-ink { display: inline-block; background: linear-gradient(100deg, var(--accent), #f2efe9 120%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Surfaces: softer corners, quieter edges, one depth cue. */
+main .project { border-radius: 22px; border-color: rgba(255, 255, 255, .075); }
+main :is(.principle-grid, .achievement-grid, .about-story-grid) { border-radius: 18px; overflow: hidden; }
+@media (hover: hover) and (pointer: fine) {
+  main .project:hover { border-color: rgba(214, 255, 87, .28); box-shadow: 0 30px 70px -38px rgba(0, 0, 0, .9); }
+}
+
+/* Five proof numbers sit on one line instead of leaving "4,000+" alone. */
+@media (min-width: 1000px) {
+  main:has(.identity-hero) .identity-proof { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+}
+/* Three core products sit side by side instead of leaving a hole. */
+@media (min-width: 1100px) {
+  main:has(.identity-hero) .active-project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Soft light behind the opening screen. */
+main:has(.identity-hero) .identity-hero { position: relative; isolation: isolate; }
+main:has(.identity-hero) .identity-hero::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  width: min(760px, 100%); aspect-ratio: 1; top: -22%; left: -8%;
+  background: radial-gradient(closest-side, rgba(214, 255, 87, .075), transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  main:has(.identity-hero) .identity-hero::before { animation: sleek-drift 18s ease-in-out infinite alternate; }
+}
+@keyframes sleek-drift { to { transform: translate3d(34%, 12%, 0); } }
+
+/* Footer had no styles: it sat against the edge and the two links touched. */
+.site-footer {
+  width: min(calc(100% - 40px), var(--max)); margin: 0 auto; padding: 34px 0 0;
+  display: flex; flex-wrap: wrap; gap: 14px 40px; justify-content: space-between; align-items: center;
+  border-top: 1px solid var(--line-soft); color: var(--muted); font-size: .86rem;
+}
+.site-footer p { margin: 0; max-width: 560px; line-height: 1.6; }
+.site-footer .footer-meta { display: flex; gap: 24px; }
+.site-footer a { display: inline-block; padding: 10px 0; }
+.site-footer a:hover { color: var(--accent); }
+.site-footer::after {
+  content: "MARCELO/LAB"; flex-basis: 100%; text-align: center; white-space: nowrap; overflow: hidden; user-select: none;
+  font-size: min(12.6vw, 10.4rem); font-weight: 650; letter-spacing: -.055em; line-height: .9; padding: 18px 0 6px;
+  background: linear-gradient(180deg, rgba(242, 239, 233, .11), rgba(242, 239, 233, 0) 88%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+@media print { .site-footer::after { content: none; } }
+
+/* Case-study and résumé pieces that had no styling. */
+.case-scan { font-size: .78rem; color: var(--muted); }
+.case-scan a { display: inline-block; padding: 8px 0; }
+.case-scan a:hover { color: var(--accent); }
+.resume-icon-strip { display: flex; flex-wrap: wrap; gap: 12px; }
+.easyflix-hero-showcase { margin: 30px 0 0; overflow: hidden; border: 1px solid rgba(255, 255, 255, .08); border-radius: 18px; background: var(--panel); }
+.easyflix-hero-showcase img { display: block; width: 100%; }
+.easyflix-hero-showcase figcaption { padding: 10px 16px; font-size: .7rem; color: var(--muted); }
+.easyflix-chip-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; font-size: .7rem; }
+.easyflix-chip-strip span { padding: 8px 13px; border: 1px solid var(--line); border-radius: 999px; }
+
+/* Japanese: break between phrases, never leave a lone character; let long button labels wrap. */
+:lang(ja) :is(h1, h2, h3, .identity-role) { word-break: auto-phrase; }
+@media (max-width: 700px) {
+  main:has(.identity-hero) .hero-actions .button { min-width: 0; white-space: normal; text-align: center; justify-content: center; }
+}

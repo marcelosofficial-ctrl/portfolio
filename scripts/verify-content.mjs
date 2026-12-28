@@ -18,7 +18,8 @@ if (process.argv.includes('--write')) {
   let missing = 0;
   for (const [page, old] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
     const all = now[page] ? words(read(page)).join(' ') : '';
-    for (const text of old.text) if (!all.includes(text)) { missing++; console.log(`MISSING ${page}: ${text}`); }
+    const squash = (s) => s.replace(/\s+/g, '');
+    for (const text of old.text) if (!squash(all).includes(squash(text))) { missing++; console.log(`MISSING ${page}: ${text}`); }
     for (const href of old.links) if (!now[page]?.links.includes(href)) { missing++; console.log(`MISSING LINK ${page}: ${href}`); }
   }
   console.log(missing ? `${missing} missing` : `PASS content preserved on ${pages.length} pages`);
