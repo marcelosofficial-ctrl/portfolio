@@ -13,7 +13,7 @@ Before making design, copy, asset, responsive, or interaction changes, read:
 ## Non-negotiable workflow
 - Improve the existing site; never rebuild it from scratch, replace Astro, or flatten the current design.
 - Fetch live GitHub refs at the start of every unit. Never trust a SHA from chat without checking GitHub.
-- Website work stays on design/career-brand-refresh-2026-12-24. Keep main and preservation/production-2026-12-24 unchanged.
+- Current website work is on design/motion-2026-12-28 (from 2026-12-28; the 12-24 design branch is already merged). Keep main and preservation/production-2026-12-24 unchanged; merging to main publishes and needs the owner's yes.
 - Never merge, deploy, change Pages settings, update public profile main, or edit LinkedIn without explicit owner approval.
 - Exactly one bounded unit per exchange; maximum 15 units. Stop and checkpoint after each unit.
 - This repository and verified source repos are the source of truth, not chat history.

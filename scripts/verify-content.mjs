@@ -16,10 +16,16 @@ if (process.argv.includes('--write')) {
   console.log(`saved ${pages.length} pages to ${file}`);
 } else {
   let missing = 0;
+  // Owner asked (2026-12-28) for LingoMingle to take VektorDeck's highlighted slot.
+  const replaced = new Set([
+    'CrashScope and EasyFlix are released Windows products; VektorDeck is a public-source local-AI release. Their release and validation evidence makes them the clearest first examples.',
+    'CrashScopeとEasyFlixはWindows製品として公開済み。VektorDeckはローカルAI向けの公開ソースリリースです。リリースと検証の根拠が明確な3つを最初に紹介します。',
+    '03 · Local AI workstation', '03 · ローカルAIワークステーション',
+  ]);
   for (const [page, old] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
     const all = now[page] ? read(page).replace(/<[^>]+>/g, ' ') : ''; // all text, including one-character separators such as ·
     const squash = (s) => s.replace(/\s+/g, '');
-    for (const text of old.text) if (!squash(all).includes(squash(text))) { missing++; console.log(`MISSING ${page}: ${text}`); }
+    for (const text of old.text) if (!replaced.has(text) && !squash(all).includes(squash(text))) { missing++; console.log(`MISSING ${page}: ${text}`); }
     for (const href of old.links) if (!now[page]?.links.includes(href)) { missing++; console.log(`MISSING LINK ${page}: ${href}`); }
   }
   console.log(missing ? `${missing} missing` : `PASS content preserved on ${pages.length} pages`);

@@ -28,3 +28,11 @@ Branch: `design/motion-2026-12-28`. Live site: `main` (ef62e1f). Backup: `backup
 
 ## Publish (owner approval only)
 Merge the branch into `main`; GitHub Pages deploys by itself. Undo: revert the merge, or reset from the backup branch with owner approval.
+
+## Later the same day: LingoMingle
+- Home: LingoMingle took VektorDeck's highlighted slot; VektorDeck moved beside RevDev with more facts. CrashScope status is two chips.
+- New pages `/projects/lingomingle/` and `/ja/projects/lingomingle/`; styles in `src/styles/lingomingle.css`; screens in `public/lingomingle/` (web preview from LingoMingle b88f576).
+- Facts on those pages (5,909 entries, 756 tests local run, 85 practices) need re-checking before publishing.
+- On public release: set `releaseURL` in `src/pages/projects/lingomingle.astro` (JA: `href` in `[slug].astro`) and change the "in development" wording (home cards, both pages, about).
+- Dictionary attribution (CC BY-SA 2.0 KR) must stay wherever words or those screens appear.
+- Intentional wording replacements are listed in `scripts/verify-content.mjs`.
