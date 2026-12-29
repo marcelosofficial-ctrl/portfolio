@@ -4,6 +4,7 @@ html body main:has(.identity-hero) .active-project-grid > .project.lingomingle-p
   border-color: rgba(159, 208, 174, .34);
 }
 .lingomingle-project h3 { background: linear-gradient(100deg, #f7f4ef 20%, #9fd0ae 60%, #ffb09c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lingomingle-project h3 { padding-bottom: .14em; } /* gradient text is clipped to the box, which cut the g */
 .lingomingle-project h3 * { color: #f7f4ef; }
 .project-state.is-lingo { color: #9fd0ae; border-color: rgba(159, 208, 174, .42); }
 

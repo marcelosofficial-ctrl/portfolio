@@ -5,7 +5,7 @@ import { join, relative } from 'node:path';
 
 const dist = 'dist';
 const file = 'scripts/content-baseline.json';
-const pages = readdirSync(dist, { recursive: true }).filter((p) => p.endsWith('.html')).sort();
+const pages = readdirSync(dist, { recursive: true }).map((p) => p.replaceAll('\\', '/')).filter((p) => p.endsWith('.html')).sort(); // baseline keys use /, also on Windows
 const read = (p) => readFileSync(join(dist, p), 'utf8').replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/g, ' ');
 const words = (html) => html.replace(/<[^>]+>/g, '\n').split('\n').map((s) => s.replace(/\s+/g, ' ').trim()).filter((s) => s.length > 1);
 const links = (html) => [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map((m) => m[1]);

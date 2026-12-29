@@ -2,28 +2,6 @@
    A phone-specific interaction and composition layer. Desktop remains unchanged.
    Motion uses transform/opacity only where possible and always respects reduced motion. */
 
-/* Progressive same-origin page transitions. Unsupported browsers simply ignore this. */
-@view-transition {
-  navigation:auto;
-}
-
-::view-transition-group(root) {
-  animation-duration:.34s;
-  animation-timing-function:cubic-bezier(.22,.61,.36,1);
-}
-::view-transition-old(root) {
-  animation-name:mobile-page-out;
-}
-::view-transition-new(root) {
-  animation-name:mobile-page-in;
-}
-@keyframes mobile-page-out {
-  to { opacity:0; transform:translateY(-5px); }
-}
-@keyframes mobile-page-in {
-  from { opacity:0; transform:translateY(7px); }
-}
-
 .mobile-nav-toggle,
 .mobile-nav-backdrop,
 .mobile-nav-meta { display:none; }

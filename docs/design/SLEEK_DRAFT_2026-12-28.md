@@ -36,3 +36,17 @@ Merge the branch into `main`; GitHub Pages deploys by itself. Undo: revert the m
 - On public release: set `releaseURL` in `src/pages/projects/lingomingle.astro` (JA: `href` in `[slug].astro`) and change the "in development" wording (home cards, both pages, about).
 - Dictionary attribution (CC BY-SA 2.0 KR) must stay wherever words or those screens appear.
 - Intentional wording replacements are listed in `scripts/verify-content.mjs`.
+
+## 2026-12-29: motion pass (branch `design/motion-2026-12-29`, from `origin/main`; not pushed)
+
+Applied (`motion-fx.css`): S2 tier headline wipe, A2 CrashScope trace scrub, A3 wide capture tilt, P3 page transition (header not animated, new page wipes up after a .09s delay), press feedback on controls that had none.
+
+Changed from the research recipes: clip-path now has an `inset()` at both ends (inset to none does not interpolate); S2 negative insets keep descenders; A3 range ends at cover 35%; the header group animation is off because the header scrolls with the page and would swoop in.
+
+Also: the three older root view-transition blocks were removed so one rule remains. Fixed the clipped "g" in the LingoMingle card title. `scripts/verify-content.mjs` now normalizes Windows backslashes in page paths; before, every link read as missing on Windows (3565 false "missing"). The comparison itself is unchanged.
+
+Rejected: "Copy link" button (adds wording), pointer tilt and magnetic effects (decoration with no purpose), any smooth-scroll library. None of the four recipes was rejected.
+
+Checked: see the commit report. Headless Edge only. NOT RUN: real phone, Safari, Firefox, visible desktop browser, 60 fps on real hardware. Cross-page transitions were sometimes skipped by headless Edge ("opt-in disabled"), also with an unconditional opt-in, so check them by hand in a real browser.
+
+Seen, not changed: internal links are written without `/portfolio` and are rewritten by the deploy workflow, so a local preview 404s on them. The header is `position: relative` and scrolls away.
