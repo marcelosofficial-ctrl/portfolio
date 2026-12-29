@@ -7,13 +7,13 @@
 .project-state.private { color:#9ea3a6; border-color:rgba(158,163,166,.28); }
 .active-project-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
 .active-project-grid .project { min-height:430px; }
-.active-build-visual { margin:28px 0 10px; padding:18px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.66rem; }
+.active-build-visual { margin:28px 0 10px; padding:18px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.72rem; }
 .active-build-visual div { display:flex; justify-content:space-between; gap:16px; padding:7px 0; }
 .active-build-visual span { color:#6f777b; }
 .active-build-visual b { color:#c9cecc; font-weight:500; }
 .active-build-visual b.good { color:var(--accent); }
 .focused-project-grid { display:grid; grid-template-columns:minmax(0,520px); }
-.status-note { display:inline-flex; align-items:center; gap:8px; color:#858d91; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.62rem; letter-spacing:.06em; }
+.status-note { display:inline-flex; align-items:center; gap:8px; color:#858d91; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.72rem; letter-spacing:.04em; }
 .status-note::before { content:""; width:6px; height:6px; border-radius:50%; background:#e5c96f; box-shadow:0 0 12px rgba(229,201,111,.3); }
 
 /* Legacy project aliases are intentionally simple, but should still feel like a
@@ -490,8 +490,8 @@
 }
 .failure-grid .failure-label {
   color: #646e71;
-  font-size: .56rem;
-  letter-spacing: .12em;
+  font-size: .72rem;
+  letter-spacing: .07em;
 }
 .failure-grid h3 {
   margin-top: 20px;
@@ -676,8 +676,8 @@
   gap:10px;
   padding:10px 12px;
   color:#737c7e;
-  font-size:.48rem;
-  letter-spacing:.10em;
+  font-size:.72rem;
+  letter-spacing:.05em;
 }
 .priority-screenshot figcaption b {
   color:#d6ff57;
@@ -710,8 +710,8 @@
   justify-content:space-between;
   gap:12px;
   color:#5f696c;
-  font-size:.52rem;
-  letter-spacing:.11em;
+  font-size:.72rem;
+  letter-spacing:.06em;
 }
 .priority-visual-head b {
   color:var(--accent);
@@ -750,8 +750,8 @@
   gap:5px;
   align-items:center;
   color:#5f696c;
-  font-size:.47rem;
-  letter-spacing:.08em;
+  font-size:.72rem;
+  letter-spacing:.04em;
 }
 .diagnostic-readout b {
   color:#b6bfbb;
@@ -820,13 +820,13 @@
   line-height:1.55;
 }
 .focused-project-grid .status-note {
-  font-size:.55rem;
+  font-size:.72rem;
   line-height:1.45;
 }
 .focused-project-grid .active-build-visual {
   margin:18px 0 8px;
   padding:12px 0;
-  font-size:.57rem;
+  font-size:.72rem;
 }
 .focused-project-grid .active-build-visual div {
   padding:5px 0;

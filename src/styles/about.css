@@ -8,12 +8,12 @@
 .about-card { border:1px solid var(--line); background:linear-gradient(155deg,#111517,#0d1012); box-shadow:var(--shadow-soft); }
 .about-card>div { display:grid; grid-template-columns:115px 1fr; gap:18px; padding:18px 20px; border-bottom:1px solid var(--line-soft); align-items:start; }
 .about-card>div:last-child { border-bottom:0; }
-.about-card span { color:#9aa3a0; font-size:.59rem; letter-spacing:.1em; }
+.about-card span { color:#9aa3a0; font-size:.72rem; letter-spacing:.07em; }
 .about-card strong { color:#d9dddb; font-size:.79rem; line-height:1.5; font-weight:500; }
 .about-story-grid,.achievement-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
 .about-story-grid article,.achievement-grid article { border:1px solid var(--line); background:linear-gradient(145deg,#111517,#0d1012); padding:28px; }
 .about-story-grid article { min-height:330px; }
-.about-story-grid span,.achievement-kicker { color:var(--accent); font-size:.59rem; letter-spacing:.1em; }
+.about-story-grid span,.achievement-kicker { color:var(--accent); font-size:.72rem; letter-spacing:.07em; }
 .about-story-grid h3 { margin:66px 0 14px; font-size:1.55rem; letter-spacing:-.035em; }
 .about-story-grid p,.achievement-grid p { color:var(--muted); line-height:1.75; font-size:.9rem; }
 .achievement-grid { grid-template-columns:repeat(2,1fr); }
@@ -22,7 +22,7 @@
 .current-focus-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
 .current-focus-grid a { min-height:290px; padding:28px; border:1px solid var(--line); background:linear-gradient(145deg,#111517,#0d1012); display:flex; flex-direction:column; transition:border-color .2s,transform .2s; }
 .current-focus-grid a:hover { border-color:#4a5256; transform:translateY(-2px); }
-.current-focus-grid span { color:#e5c96f; font-size:.59rem; letter-spacing:.1em; }
+.current-focus-grid span { color:#e5c96f; font-size:.72rem; letter-spacing:.07em; }
 .current-focus-grid strong { margin:58px 0 10px; font-size:2rem; letter-spacing:-.04em; }
 .current-focus-grid p { margin:0; color:var(--muted); line-height:1.7; }
 .current-focus-grid b { margin-top:auto; padding-top:28px; font-size:.78rem; font-weight:500; color:#dce0de; }
@@ -32,13 +32,13 @@
 .about-contact { padding:96px 0 112px; border-top:1px solid var(--line); display:grid; grid-template-columns:minmax(0,1fr) 230px; gap:60px; align-items:end; }
 .about-contact h2 { font-size:clamp(2.4rem,5vw,4.8rem); max-width:740px; letter-spacing:-.05em; line-height:.98; margin:12px 0 18px; }
 .about-contact p { max-width:720px; color:var(--muted); line-height:1.75; }
-.professional-contact { display:flex; flex-wrap:wrap; gap:12px 20px; margin-top:22px; color:#858d91; font-size:.7rem; letter-spacing:.06em; }
+.professional-contact { display:flex; flex-wrap:wrap; gap:12px 20px; margin-top:22px; color:#858d91; font-size:.72rem; letter-spacing:.05em; }
 .professional-contact a { color:#e7ebe8; }
 .professional-contact a:hover { color:var(--accent); }
 .portfolio-qr-card { margin:0; border:1px solid var(--line); background:#f3f1ea; padding:14px; }
 .portfolio-qr-card img { display:block; width:100%; height:auto; background:#fff; }
 .portfolio-qr-card figcaption { padding:14px 4px 2px; }
-.portfolio-qr-card figcaption span { color:#202527; font-size:.58rem; letter-spacing:.1em; }
+.portfolio-qr-card figcaption span { color:#202527; font-size:.72rem; letter-spacing:.06em; }
 .portfolio-qr-card figcaption p { color:#596165; font-size:.72rem; line-height:1.5; margin:7px 0 0; }
 .home-about-strip { margin-top:96px; padding:42px; border:1px solid var(--line); background:linear-gradient(145deg,#111517,#0d1012); display:grid; grid-template-columns:.72fr 1.28fr; gap:56px; align-items:end; }
 .home-about-strip h3 { font-size:clamp(2rem,4vw,3.8rem); margin:10px 0 0; letter-spacing:-.05em; line-height:1; }
@@ -256,7 +256,7 @@
     gap:10px !important;
     padding:12px 14px !important;
   }
-  .about-card span { font-size:.52rem !important; }
+  .about-card span { font-size:.72rem !important; }
   .about-card strong { font-size:.74rem !important; line-height:1.42 !important; }
 
   /* Human story cards stay substantial but no longer feel like desktop panels stacked endlessly. */

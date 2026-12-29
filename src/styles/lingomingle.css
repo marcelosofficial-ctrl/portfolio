@@ -20,15 +20,15 @@ html body main.is-home .active-project-grid > .project.lingomingle-project {
 .lm-g2 { right: 3%; top: 6%; color: rgba(242, 141, 179, .17); animation-delay: -2s; }
 .lm-g3 { left: 46%; top: -3%; color: rgba(136, 201, 236, .16); animation-delay: -4s; }
 @keyframes lm-float { to { transform: translateY(14px) rotate(6deg); } }
-.lm-stage figcaption { position: absolute; z-index: 3; inset: auto 0 0 0; display: flex; justify-content: space-between; gap: 8px; padding: 34px 12px 10px; font-size: .625rem; letter-spacing: .08em; color: #b9bfc2; background: linear-gradient(transparent, #0b0d10 58%); }
-.lm-credit { display: block; margin-top: 10px; font-size: .69rem; line-height: 1.5; color: #8b9398; }
+.lm-stage figcaption { position: absolute; z-index: 3; inset: auto 0 0 0; display: flex; justify-content: space-between; gap: 8px; padding: 34px 12px 10px; font-size: .72rem; letter-spacing: .06em; color: #b9bfc2; background: linear-gradient(transparent, #0b0d10 58%); }
+.lm-credit { display: block; margin-top: 10px; font-size: .72rem; line-height: 1.5; color: #8b9398; }
 .lm-credit a { text-decoration: underline; }
 
 .lm-hero .lm-hero-visual .lm-stage { max-width: 760px; margin-inline: auto; }
 .lm-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
 .lm-shot { margin: 0; }
 .lm-shot img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(255, 255, 255, .1); }
-.lm-shot figcaption { margin-top: 8px; font-size: .69rem; letter-spacing: .08em; color: #a3abaf; }
+.lm-shot figcaption { margin-top: 8px; font-size: .72rem; letter-spacing: .06em; color: #a3abaf; }
 
 /* VektorDeck card art: its real pipeline. */
 .art-vekto { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 12px; font-size: .56rem; letter-spacing: .08em; }

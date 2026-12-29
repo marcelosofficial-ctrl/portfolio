@@ -169,8 +169,8 @@
   border-top: 1px solid var(--line);
   background: rgba(10,13,14,.94);
   color: #687176;
-  font-size: .55rem;
-  letter-spacing: .08em;
+  font-size: .72rem;
+  letter-spacing: .05em;
 }
 .project-snapshot figcaption b {
   color: var(--accent);
@@ -816,7 +816,7 @@ main.is-home .home-about-strip h3 {
 .footer-links a {
   position:relative;
   color:#727b7f;
-  font-size:.58rem;
+  font-size:.72rem;
   transition:color .18s ease;
 }
 .footer-links a::after {
@@ -873,7 +873,7 @@ main.is-home .home-about-strip h3 {
 .project-carousel-slide{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr;gap:22px;padding:26px;opacity:0;visibility:hidden;transform:translateX(24px) scale(.985);transition:opacity .48s ease,transform .62s cubic-bezier(.22,.7,.2,1),visibility .48s}
 .project-carousel-slide.is-active{position:relative;opacity:1;visibility:visible;transform:translateX(0) scale(1)}
 .carousel-slide-copy{position:relative;z-index:2}.carousel-slide-copy h2{margin:16px 0 10px;font-size:clamp(2.5rem,5vw,4.8rem);line-height:.92;letter-spacing:-.055em}.carousel-slide-copy p{max-width:580px;margin:0;color:#9aa29f;line-height:1.65}.carousel-link{display:inline-block;margin-top:18px;color:#e0e4e1;font-size:.78rem}
-.carousel-console,.carousel-shot{min-height:190px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.065);background:#090d0e}.carousel-console{padding:16px}.carousel-shot img{display:block;width:100%;height:100%;min-height:190px;object-fit:cover;object-position:center;filter:saturate(.9) contrast(1.02)}.carousel-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(4,7,8,.72));pointer-events:none}.carousel-shot figcaption{position:absolute;z-index:2;left:14px;right:14px;bottom:12px;display:flex;justify-content:space-between;gap:12px;color:#737c7d;font-size:.49rem;letter-spacing:.1em}.carousel-shot figcaption b{color:var(--accent);font-weight:500}
+.carousel-console,.carousel-shot{min-height:190px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.065);background:#090d0e}.carousel-console{padding:16px}.carousel-shot img{display:block;width:100%;height:100%;min-height:190px;object-fit:cover;object-position:center;filter:saturate(.9) contrast(1.02)}.carousel-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(4,7,8,.72));pointer-events:none}.carousel-shot figcaption{position:absolute;z-index:2;left:14px;right:14px;bottom:12px;display:flex;justify-content:space-between;gap:12px;color:#737c7d;font-size:.72rem;letter-spacing:.05em}.carousel-shot figcaption b{color:var(--accent);font-weight:500}
 .carousel-signal{height:82px;display:flex;align-items:center;gap:5px;margin:18px 0 10px}.carousel-signal i{flex:1;min-width:2px;height:calc(18px + var(--signal,18px));background:linear-gradient(180deg,rgba(214,255,87,.9),rgba(214,255,87,.08));transform:skewY(-13deg)}.carousel-signal i:nth-child(1){--signal:10px}.carousel-signal i:nth-child(2){--signal:28px}.carousel-signal i:nth-child(3){--signal:44px}.carousel-signal i:nth-child(4){--signal:18px}.carousel-signal i:nth-child(5){--signal:50px}.carousel-signal i:nth-child(6){--signal:30px}.carousel-signal i:nth-child(7){--signal:18px}.carousel-signal i:nth-child(8){--signal:42px}.carousel-signal i:nth-child(9){--signal:24px}.carousel-signal i:nth-child(10){--signal:35px}.carousel-signal i:nth-child(11){--signal:13px}
 .project-carousel-controls{display:grid;grid-template-columns:40px auto 40px minmax(70px,1fr);gap:8px;align-items:center}.carousel-arrow{width:40px;height:34px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.015);color:#c3cac6;cursor:pointer;transition:border-color .2s ease,background .2s ease,color .2s ease}.carousel-arrow:hover,.carousel-arrow:focus-visible{border-color:rgba(214,255,87,.35);color:var(--accent);background:rgba(214,255,87,.035)}.carousel-dots{display:flex;justify-content:center;gap:7px}.carousel-dot{width:28px;height:4px;padding:0;border:0;background:#2b3234;cursor:pointer;transition:width .25s ease,background .25s ease}.carousel-dot.is-active{width:42px;background:var(--accent)}.carousel-timer{height:2px;overflow:hidden;background:#202628}.carousel-timer i{display:block;width:0;height:100%;background:var(--accent)}@keyframes carousel-progress{from{width:0}to{width:100%}}
 .identity-hero .identity-foot{display:flex;align-items:center;flex-wrap:nowrap;gap:14px;white-space:nowrap}.identity-hero .identity-foot i{width:22px;flex:0 0 22px;height:1px;background:rgba(214,255,87,.35)}
@@ -916,7 +916,7 @@ main.is-home .home-about-strip h3 {
 .easyflix-product-shot::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(5,7,8,.02) 38%,rgba(5,7,8,.76) 100%)}
 .easyflix-product-shot img{display:block;width:100%;height:auto;aspect-ratio:2047/1151;object-fit:contain;transition:transform .45s cubic-bezier(.22,.7,.2,1),filter .35s ease}
 .easyflix-product-shot:hover img{transform:scale(1.012);filter:saturate(1.04) contrast(1.015)}
-.easyflix-shot-overlay{position:absolute;z-index:2;left:16px;right:16px;bottom:47px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 11px;border:1px solid rgba(255,255,255,.10);background:rgba(7,10,11,.86);color:#8e999a;font-size:.48rem;letter-spacing:.11em}
+.easyflix-shot-overlay{position:absolute;z-index:2;left:16px;right:16px;bottom:47px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 11px;border:1px solid rgba(255,255,255,.10);background:rgba(7,10,11,.86);color:#8e999a;font-size:.72rem;letter-spacing:.06em}
 .easyflix-shot-overlay>span{color:var(--accent)}
 .easyflix-shot-overlay>div{display:flex;align-items:center;gap:8px}
 .easyflix-shot-overlay i{width:14px;height:1px;background:rgba(214,255,87,.35);display:block}
@@ -1398,8 +1398,8 @@ main.is-home .carousel-small-meta{
   margin-top:auto;
   padding-top:18px;
   color:var(--accent);
-  font-size:.53rem;
-  letter-spacing:.11em;
+  font-size:.72rem;
+  letter-spacing:.06em;
 }
 main.is-home .carousel-small-projects-slide .project-top{
   margin:0;
@@ -2069,8 +2069,8 @@ main.is-home .revdev-visual .revdev-track:first-of-type{
   gap:14px;
   align-items:baseline;
   color:#697376;
-  font-size:.48rem;
-  letter-spacing:.08em;
+  font-size:.72rem;
+  letter-spacing:.04em;
 }
 .resale-outcome strong{
   color:#d4dad7;
@@ -2108,13 +2108,13 @@ main.is-home .revdev-visual .revdev-track:first-of-type{
 .vektordeck-card-evidence .forge-visual span{
   min-width:0;
   color:#6f797c;
-  font-size:.50rem;
-  letter-spacing:.08em;
+  font-size:.72rem;
+  letter-spacing:.04em;
 }
 .vektordeck-card-evidence .forge-visual b{
   flex:0 1 auto;
   color:#d0d6d3;
-  font-size:.54rem;
+  font-size:.72rem;
   text-align:right;
   white-space:nowrap;
 }
@@ -2126,7 +2126,7 @@ main.is-home .revdev-visual .revdev-track:first-of-type{
 .vektordeck-card-evidence .diagnostic-foot{
   padding-top:12px;
   border-top:1px solid rgba(255,255,255,.06);
-  font-size:.44rem;
+  font-size:.72rem;
 }
 .vektordeck-page-evidence{
   min-height:420px;
@@ -2146,12 +2146,12 @@ main.is-home .revdev-visual .revdev-track:first-of-type{
 }
 .vektordeck-page-evidence .forge-visual span{
   color:#717b7e;
-  font-size:.54rem;
-  letter-spacing:.10em;
+  font-size:.72rem;
+  letter-spacing:.06em;
 }
 .vektordeck-page-evidence .forge-visual b{
   color:#d4dad7;
-  font-size:.60rem;
+  font-size:.72rem;
   white-space:nowrap;
 }
 .vektordeck-page-evidence .meter{
@@ -2295,9 +2295,9 @@ main.is-home .project-carousel-slide p{
   padding:9px 10px;
   border:1px solid rgba(255,255,255,.055);
   background:rgba(255,255,255,.012);
-  color:#697477;
-  font-size:.48rem;
-  letter-spacing:.08em;
+  color:#8b9699;
+  font-size:.72rem;
+  letter-spacing:.03em;
 }
 .small-project-motif i{
   flex:1;
@@ -2309,8 +2309,8 @@ main.is-home .project-carousel-slide p{
   font-weight:500;
 }
 .small-project-motif small{
-  color:#586164;
-  font-size:.42rem;
+  color:#8b9699;
+  font-size:.66rem;
 }
 .artifact-motif::before{
   content:"";
@@ -2393,12 +2393,12 @@ main.is-home .project-carousel-slide p{
 }
 .vektordeck-inspector-panel > div:not(.priority-visual-head):not(.vektordeck-panel-note) span{
   color:#667174;
-  font-size:.52rem;
-  letter-spacing:.09em;
+  font-size:.72rem;
+  letter-spacing:.05em;
 }
 .vektordeck-inspector-panel > div:not(.priority-visual-head):not(.vektordeck-panel-note) b{
   color:#d0d7d3;
-  font-size:.56rem;
+  font-size:.72rem;
   font-weight:500;
   text-align:right;
 }
@@ -2412,12 +2412,12 @@ main.is-home .project-carousel-slide p{
 }
 .vektordeck-panel-note span{
   color:#697477;
-  font-size:.48rem;
-  letter-spacing:.09em;
+  font-size:.72rem;
+  letter-spacing:.05em;
 }
 .vektordeck-panel-note strong{
   color:var(--accent);
-  font-size:.50rem;
+  font-size:.72rem;
   font-weight:500;
   text-align:right;
 }
@@ -2522,7 +2522,7 @@ main.is-home .project-carousel-slide p{
     overflow-wrap: normal;
   }
   main.is-home .project-carousel-slide .carousel-facts span {
-    font-size: .48rem;
+    font-size: .72rem;
     line-height: 1.35;
   }
 }
@@ -2550,7 +2550,7 @@ main.is-home .project-carousel-slide p{
   }
   main.is-home .carousel-small-card .eyebrow {
     min-height: 1.35em;
-    font-size: .48rem;
+    font-size: .72rem;
   }
   main.is-home .carousel-small-card h3 {
     margin: 7px 0 5px;
@@ -2567,7 +2567,7 @@ main.is-home .project-carousel-slide p{
   }
   main.is-home .carousel-small-meta {
     padding-top: 8px;
-    font-size: .48rem;
+    font-size: .72rem;
   }
 }
 
@@ -2597,7 +2597,7 @@ main.is-home .project-carousel-slide p{
   main.is-home .carousel-small-projects-slide .project-state {
     max-width: 100%;
     white-space: normal;
-    font-size: .45rem;
+    font-size: .72rem;
     line-height: 1.25;
     text-align: left;
   }
@@ -2628,7 +2628,7 @@ main.is-home .project-carousel-slide p{
   }
   main.is-home .carousel-small-card .eyebrow {
     min-height: 0;
-    font-size: .44rem;
+    font-size: .72rem;
     line-height: 1.25;
   }
   main.is-home .carousel-small-card h3 {
@@ -2641,7 +2641,7 @@ main.is-home .project-carousel-slide p{
     hyphens: none;
   }
   main.is-home .carousel-small-card p {
-    font-size: .69rem;
+    font-size: .72rem;
     line-height: 1.3;
   }
   main.is-home .carousel-small-card .small-project-motif {
@@ -2649,7 +2649,7 @@ main.is-home .project-carousel-slide p{
   }
   main.is-home .carousel-small-meta {
     padding-top: 7px;
-    font-size: .45rem;
+    font-size: .72rem;
     line-height: 1.2;
   }
 }

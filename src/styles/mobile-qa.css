@@ -53,8 +53,8 @@
     display:flex;
     align-items:flex-start;
     gap:8px;
-    font-size:.52rem !important;
-    letter-spacing:.065em;
+    font-size:.72rem !important;
+    letter-spacing:.04em;
   }
 
   /* Beta-ready evidence reads as compact instrument rows instead of cramped text. */
@@ -107,7 +107,7 @@
   .architecture-note > span {
     width:max-content;
     max-width:100%;
-    font-size:.50rem;
+    font-size:.72rem;
   }
   .architecture-note p {
     margin:0;
@@ -219,7 +219,7 @@
   .site-header nav a:nth-child(5),
   .site-header nav a:nth-child(6) {
     min-height:39px;
-    font-size:.65rem;
+    font-size:.72rem;
   }
   .mobile-nav-meta {
     min-height:34px;
@@ -362,7 +362,7 @@
   .identity-skills .pill {
     min-height:33px !important;
     padding:6px 9px !important;
-    font-size:.66rem !important;
+    font-size:.72rem !important;
   }
   .identity-skills::after {
     height:39px !important;
@@ -492,7 +492,7 @@
     font-size:1.24rem !important;
   }
   .identity-proof span {
-    font-size:.45rem !important;
+    font-size:.72rem !important;
   }
 }
 
