@@ -257,3 +257,39 @@ main.is-home .home-about-strip + .home-about-strip { border-radius: 0 0 22px 22p
   html body main .active-project-grid .active-build-visual b { text-align: left; }
   html body main.is-home .active-project-grid > .project .text-link { margin-top: auto !important; }
 }
+
+/* 2026-12-29: Retro Game panel shows one real field run from photo to decision, so the tall card has no empty half. */
+.field-run, .field-outcome { position: relative; display: none; }
+@media (min-width: 821px) {
+  .resale-visual { justify-content: space-between; }
+  .field-run { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .field-run div { padding: 14px; border: 1px solid var(--line-soft); border-radius: 12px; background: rgba(255, 255, 255, .014); }
+  .field-run b { display: block; margin-bottom: 4px; color: #f2efe9; font: 600 1.7rem/1.1 var(--font-sans, Inter, system-ui, sans-serif); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+  .field-run span, .field-key { color: #8b9699; font-size: .72rem; letter-spacing: .04em; }
+  .field-outcome { display: block; }
+  .field-bar { display: flex; gap: 3px; height: 10px; }
+  .field-bar i { border-radius: 3px; background: #d6ff57; }
+  .field-bar i:nth-child(2) { background: #e6b65c; }
+  .field-bar i:nth-child(3) { background: #5b686c; }
+  .field-key { display: flex; gap: 18px; margin-top: 10px; }
+  .field-key span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 7px; border-radius: 2px; background: #d6ff57; }
+  .field-key span:nth-child(2)::before { background: #e6b65c; }
+  .field-key span:nth-child(3)::before { background: #5b686c; }
+}
+
+/* Numbers and labels that were too faint to read. */
+.decision-index, .decision-item small, .principle-no, .boundary-table > div > span { color: #8b9699; }
+
+/* A long caption on a narrow card takes a second line instead of being cut. */
+@media (max-width: 820px) {
+  html body main .priority-screenshot.priority-screenshot figcaption { flex-wrap: wrap; gap: 0 12px; }
+}
+
+/* Room for a finger or a tired hand: small text links get a taller target, the look stays. */
+.resume-contact a, .resume-toolbar > a, .footer-links a, .portfolio-qr-card a, .about-factline a { display: inline-flex; align-items: center; min-height: 28px; }
+@media (pointer: coarse) {
+  .footer-links a, .resume-toolbar > a, .case-scan a { display: inline-flex; align-items: center; min-height: 40px; }
+}
+
+/* The dots' larger tap area was cut off by the row, so only 3 px could be tapped. */
+.project-carousel .carousel-dots.carousel-dots { overflow: visible; }

@@ -31,7 +31,7 @@ html body main.is-home .active-project-grid > .project.lingomingle-project {
 .lm-shot figcaption { margin-top: 8px; font-size: .72rem; letter-spacing: .06em; color: #a3abaf; }
 
 /* VektorDeck card art: its real pipeline. */
-.art-vekto { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 12px; font-size: .56rem; letter-spacing: .08em; }
+.art-vekto { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 12px; font-size: .58rem; letter-spacing: .05em; }
 .art-vekto b { padding: 6px 8px; border: 1px solid rgba(214, 255, 87, .28); border-radius: 8px; color: #cfd8d2; font-weight: 600; }
 .art-vekto i { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(214, 255, 87, .1), rgba(214, 255, 87, .7), rgba(214, 255, 87, .1)); }
 

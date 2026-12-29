@@ -231,7 +231,7 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
 }
 .card-art.in-carousel { height: 100px; max-width: 470px; margin-top: 22px; }
 .card-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.art-label { position: absolute; z-index: 3; left: 12px; top: 10px; font-size: .5rem; letter-spacing: .12em; color: #6b767a; }
+.art-label { position: absolute; z-index: 3; left: 12px; top: 10px; font-size: .58rem; letter-spacing: .07em; color: #6b767a; }
 .art-label-r { left: auto; right: 12px; }
 
 /* EasyFlix — poster shelf */
@@ -279,7 +279,7 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
 .art-vektordeck .cells i { border-radius: 2px; background: rgba(255, 255, 255, .07); }
 .art-vektordeck .cells .m { background: #d6ff57; opacity: var(--o); }
 .art-vektordeck .cells .k { background: #ffb86b; opacity: var(--o); }
-.art-vektordeck .legend { position: absolute; left: 12px; right: 12px; bottom: 10px; display: flex; gap: 14px; font-size: .46rem; letter-spacing: .08em; color: #78838a; white-space: nowrap; overflow: hidden; }
+.art-vektordeck .legend { position: absolute; left: 12px; right: 12px; bottom: 10px; display: flex; gap: 14px; font-size: .58rem; letter-spacing: .04em; color: #78838a; white-space: nowrap; overflow: hidden; }
 .art-vektordeck .legend i { display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 2px; background: rgba(255, 255, 255, .12); }
 .art-vektordeck .legend .m { background: #d6ff57; } .art-vektordeck .legend .k { background: #ffb86b; }
 
@@ -288,27 +288,27 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
 .art-exact .pair { display: grid; gap: 4px; padding: 8px 0; }
 .art-exact .pair + .pair { border-top: 1px dashed rgba(255, 255, 255, .09); }
 .art-exact .hrow { display: grid; grid-template-columns: 54px 1fr; align-items: baseline; gap: 8px; }
-.art-exact .hrow em { font-style: normal; font-size: .46rem; letter-spacing: .1em; color: #6b767a; }
+.art-exact .hrow em { font-style: normal; font-size: .58rem; letter-spacing: .05em; color: #6b767a; }
 .art-exact .hrow code { font-size: .64rem; letter-spacing: .04em; color: #c9d2cf; white-space: nowrap; overflow: hidden; }
 .art-exact .hrow code span { margin-right: .55em; }
 .art-exact .hrow code .x { padding: 0 3px; border-radius: 3px; background: #ffb86b; color: #0a0d0f; }
-.art-exact .ok, .art-exact .bad { justify-self: end; font-size: .5rem; letter-spacing: .1em; }
+.art-exact .ok, .art-exact .bad { justify-self: end; font-size: .58rem; letter-spacing: .06em; }
 .art-exact .ok { color: #d6ff57; } .art-exact .bad { color: #ffb86b; }
 
 /* GapTrace — outage lanes */
 .art-gaptrace .lanes { position: absolute; left: 12px; right: 12px; top: 44px; bottom: 10px; display: grid; align-content: center; gap: 10px; }
 .art-gaptrace .lane { display: grid; grid-template-columns: 34px 1fr; align-items: center; gap: 8px; }
-.art-gaptrace .lane em { font-style: normal; font-size: .48rem; letter-spacing: .1em; color: #6b767a; }
+.art-gaptrace .lane em { font-style: normal; font-size: .58rem; letter-spacing: .05em; color: #6b767a; }
 .art-gaptrace .ticks { display: flex; justify-content: space-between; align-items: center; height: 16px; }
 .art-gaptrace .t { width: 2px; height: 12px; border-radius: 1px; background: #d6ff57; opacity: .8; }
 .art-gaptrace .t.gap { height: 2px; background: #ff7b7b; opacity: .9; }
 .art-gaptrace .band { position: absolute; top: -16px; bottom: -6px; left: calc(42px + (100% - 42px) * .43); width: calc((100% - 42px) * .26); border: 1px dashed rgba(255, 184, 107, .45); border-radius: 7px; background: rgba(255, 184, 107, .07); }
-.art-gaptrace .band span { position: absolute; left: 50%; top: 3px; translate: -50% 0; font-size: .42rem; letter-spacing: .06em; color: #ffb86b; white-space: nowrap; }
+.art-gaptrace .band span { position: absolute; left: 50%; top: 3px; translate: -50% 0; font-size: .58rem; letter-spacing: -.02em; color: #ffb86b; white-space: nowrap; }
 
 /* ConfigTrace — semantic diff */
 .art-config .diff { position: absolute; left: 12px; right: 12px; top: 32px; bottom: 10px; display: grid; align-content: center; gap: 2px; }
 .art-config .ln { display: grid; grid-template-columns: 18px 12px 1fr; align-items: center; padding: 2px 6px; border-radius: 5px; font-size: .62rem; }
-.art-config .ln b { font-size: .48rem; font-weight: 500; color: #4a5459; }
+.art-config .ln b { font-size: .58rem; font-weight: 500; color: #4a5459; }
 .art-config .ln i { font-style: normal; color: #4a5459; }
 .art-config .ln code { color: #aeb7b4; white-space: pre; overflow: hidden; }
 .art-config .del { background: rgba(255, 95, 95, .1); } .art-config .del i, .art-config .del code { color: #ff8f8f; }
@@ -705,7 +705,7 @@ main .easyflix-product-shot::after { content: none !important; }
 .art-clock .clock-hm b { font-weight: 250; }
 .art-clock .clock-sec { display: grid; gap: 3px; line-height: 1; font-variant-numeric: tabular-nums; }
 .art-clock .clock-sec b { font-size: 1.05rem; font-weight: 300; color: #d6ff57; }
-.art-clock em { font-style: normal; font-size: .56rem; letter-spacing: .14em; color: #7b868a; }
+.art-clock em { font-style: normal; font-size: .58rem; letter-spacing: .09em; color: #7b868a; }
 .art-clock .clock-rule { align-self: stretch; width: 1px; background: rgba(255, 255, 255, .18); }
 .art-clock .clock-date { display: grid; gap: 4px; line-height: 1; }
 .art-clock .clock-date b { font-size: .86rem; font-weight: 400; letter-spacing: .07em; }

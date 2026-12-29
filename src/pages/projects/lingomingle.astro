@@ -4,12 +4,12 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 // Set when the app is public: a button appears. Then update the "In development" wording here, on the home card and in ja/projects/[slug].astro.
 const releaseURL = '';
 ---
-<BaseLayout title="LingoMingle | Marcelo Ellwanger" description="LingoMingle is a local-first Japanese and Korean learning app in development: letter charts, a Korean word quiz with spaced review, daily kana review and short stories.">
+<BaseLayout title="LingoMingle | Marcelo Ellwanger" description="LingoMingle is a Japanese and Korean learning app in development: handwriting, everyday conversations, short stories and spaced review, all on your device.">
   <section class="case-hero case-hero-featured wrap lm-hero">
     <div class="case-title-block">
       <p class="eyebrow">Language learning app · In development · Japanese + Korean</p>
       <h1>LingoMingle</h1>
-      <p class="case-copy">Learn through what you love. A local-first Japanese and Korean learning app: letter charts, a Korean word quiz with spaced review, a daily kana review and short stories. It is not released yet.</p>
+      <p class="case-copy">Learn through what you love. A local-first Japanese and Korean learning app: write letters by hand, practise everyday conversations, read short stories and keep new words with spaced review. It is not released yet.</p>
       <div class="case-actions">
         {releaseURL && <a class="button primary" href={releaseURL} target="_blank" rel="noreferrer">Get LingoMingle ↗</a>}
         <a class="button" href="#screens">See the screens</a>
@@ -25,19 +25,19 @@ const releaseURL = '';
       <div class="case-status-row"><span>Data</span><strong>On device · no account</strong></div>
       <div class="case-status-foot"><span class="status-dot">PRIVATE REPOSITORY / ACTIVE BUILD</span></div>
     </div>
-    <div class="hero-visual lm-hero-visual"><figure class="lm-stage"><span class="lm-glyph lm-g1" aria-hidden="true">한</span><span class="lm-glyph lm-g2" aria-hidden="true">あ</span><span class="lm-glyph lm-g3" aria-hidden="true">글</span><img class="lm-phone lm-p1" src={baseURL + 'lingomingle/chart-hangul.webp'} alt="Hangul letter chart screen" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p2" src={baseURL + 'lingomingle/quiz-answered.webp'} alt="Korean word quiz screen" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p3" src={baseURL + 'lingomingle/words-entry.webp'} alt="Word meaning screen" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono"><span>WEB PREVIEW</span><b>LINGOMINGLE</b></figcaption></figure></div>
+    <div class="hero-visual lm-hero-visual"><figure class="lm-stage"><span class="lm-glyph lm-g1" aria-hidden="true">한</span><span class="lm-glyph lm-g2" aria-hidden="true">あ</span><span class="lm-glyph lm-g3" aria-hidden="true">글</span><img class="lm-phone lm-p1" src={baseURL + 'lingomingle/home-korean.webp'} alt="Korean home screen with the kimbap mascot" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p2" src={baseURL + 'lingomingle/home-japanese.webp'} alt="Japanese home screen with the sushi mascot" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p3" src={baseURL + 'lingomingle/mingle.webp'} alt="Mingle screen with Korean conversations" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono"><span>WEB PREVIEW</span><b>LINGOMINGLE</b></figcaption></figure></div>
   </section>
 
   <section class="case-section wrap" id="evidence">
     <div class="bento-proof" aria-label="LingoMingle at a glance">
       <article class="bento-card bento-focal">
         <span class="mono">TODAY</span>
-        <h3>Charts, words, review, stories</h3>
-        <p>These features are in the code and covered by tests or seen in a web preview. They have not yet been accepted on a phone.</p>
+        <h3 aria-level="2">Write, talk, read, review</h3>
+        <p>All of this is in the code, covered by tests and shown here from a web preview. The app opens on an iPhone in Expo Go. A full test on phones is still ahead.</p>
       </article>
-      <article class="bento-card"><span class="mono">WORDS</span><strong>5,909</strong><small>Korean entries</small></article>
-      <article class="bento-card"><span class="mono">TESTS</span><strong>792</strong><small>passed · local run</small></article>
-      <article class="bento-card"><span class="mono">PRACTICES</span><strong>85</strong><small>catalogued</small></article>
+      <article class="bento-card"><span class="mono">WORDS</span><strong>12,696</strong><small>6,859 Japanese, 5,837 Korean</small></article>
+      <article class="bento-card"><span class="mono">TESTS</span><strong>813</strong><small>passed · local run</small></article>
+      <article class="bento-card"><span class="mono">CONVERSATIONS</span><strong>54</strong><small>27 in each language</small></article>
     </div>
   </section>
 
@@ -48,13 +48,14 @@ const releaseURL = '';
       <p>Captured from the current build running in a browser.</p>
     </div>
     <div class="lm-gallery">
-      <figure class="lm-shot"><img src={baseURL + 'lingomingle/chart-hangul.webp'} alt="Hangul letter chart with practice" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">HANGUL CHART</figcaption></figure>
-      <figure class="lm-shot"><img src={baseURL + 'lingomingle/quiz-setup.webp'} alt="Word quiz options: level, word type and answer language" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">QUIZ SETUP</figcaption></figure>
-      <figure class="lm-shot"><img src={baseURL + 'lingomingle/quiz-answered.webp'} alt="Word quiz showing the correct answer after a wrong pick" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">SPACED REVIEW</figcaption></figure>
-      <figure class="lm-shot"><img src={baseURL + 'lingomingle/words-entry.webp'} alt="Korean word entry with English and Japanese meaning" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">WORD BROWSER</figcaption></figure>
-      <figure class="lm-shot"><img src={baseURL + 'lingomingle/story.webp'} alt="Short invented Korean story with translation and word notes" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">STORIES</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/learn.webp'} alt="Learn screen: the course path, the library and a review tile" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">LEARN</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/draw.webp'} alt="Writing screen: the letter あ is drawn stroke by stroke" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">WRITING</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/chat.webp'} alt="Korean chat: three possible answers to an offer of tangerines" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">CONVERSATION</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/story-japanese.webp'} alt="Japanese story with readings above the kanji" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">STORIES</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/library.webp'} alt="Korean word library in sets of twelve" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">LIBRARY</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/progress.webp'} alt="Progress screen with both mascots" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">PROGRESS</figcaption></figure>
     </div>
-    <p class="lm-credit">Dictionary data: <a href="https://krdict.korean.go.kr" target="_blank" rel="noreferrer">Korean Basic Dictionary (한국어기초사전)</a> © National Institute of Korean Language (국립국어원), <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" target="_blank" rel="noreferrer">CC BY-SA 2.0 KR</a>. Filtered and reformatted.</p>
+    <p class="lm-credit">Dictionary data: <a href="https://krdict.korean.go.kr" target="_blank" rel="noreferrer">Korean Basic Dictionary (한국어기초사전)</a> © National Institute of Korean Language (국립국어원), <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" target="_blank" rel="noreferrer">CC BY-SA 2.0 KR</a>. Filtered and reformatted. Japanese words: <a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noreferrer">JMdict</a> © EDRDG, CC BY-SA 4.0. Levels: Jonathan Waller, CC BY. Kana and kanji strokes: <a href="https://kanjivg.tagaini.net" target="_blank" rel="noreferrer">KanjiVG</a> © Ulrich Apel, CC BY-SA 3.0.</p>
   </section>
 
   <section class="case-section wrap case-intro-grid" id="architecture">
@@ -65,8 +66,9 @@ const releaseURL = '';
     <div class="case-long-copy">
       <p>Expo and React Native with TypeScript. Review history is stored as append-only events in a versioned SQLite database, so a retry cannot count an answer twice and the quiz schedule can be rebuilt from the history.</p>
       <p>A Python pipeline turns an openly licensed dictionary into the app's word pack. The app has no account, sync or analytics.</p>
+      <p>The two mascots, a sushi and a kimbap, are drawn and moved by code. They know 148 moves, each one flows into the next, and only the parts that move are redrawn.</p>
       <p>I direct the product and the engineering, working with AI coding assistants, and check the work with automated tests.</p>
-      <p>Still ahead: testing on real phones, screen-reader and large-text checks, audio, a fuller reader and a store release.</p>
+      <p>Still ahead: a full test on real phones with a screen reader, a check of the new texts by native speakers, and a store release.</p>
     </div>
   </section>
 </BaseLayout>
