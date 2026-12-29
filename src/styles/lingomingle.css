@@ -63,3 +63,59 @@ html .lm-hero .hero-visual.lm-hero-visual { grid-template-columns: minmax(0, 1fr
 html .lm-stage img.lm-phone { height: auto; min-height: 0; max-height: none; aspect-ratio: 585 / 1266; object-fit: cover; object-position: top; }
 html .lm-hero .hero-visual.lm-hero-visual { grid-column: 1 / -1; }
 .lm-hero .hero-visual .lm-stage { max-width: 760px; margin-inline: auto; }
+
+/* LingoMingle in the home carousel: the card's three screens, with Sushi and Kimbap beside them.
+   The stage is 1.8 to 4.4 times as wide as it is high, so everything in it is sized from its height. */
+html body main.is-home .project-carousel-slide.lingo-carousel-slide { background-image: radial-gradient(circle at 100% 0, rgba(242, 141, 179, .1), transparent 42%), radial-gradient(circle at 0 100%, rgba(136, 201, 236, .07), transparent 44%); }
+.lm-badge.lm-badge::before { background: radial-gradient(closest-side, rgba(242, 141, 179, .2), rgba(136, 201, 236, .08) 55%, transparent); }
+.lingo-carousel-slide .carousel-facts > div:nth-child(1)::before { background: #f28db3; }
+.lingo-carousel-slide .carousel-facts > div:nth-child(2)::before { background: linear-gradient(90deg, #f28db3, #88c9ec); }
+.lingo-carousel-slide .carousel-facts > div:nth-child(3)::before { background: #88c9ec; }
+html .lm-stage.lm-slide-stage { container-type: size; margin: 0; }
+html .lm-slide-stage img.lm-phone { --phone: min(27cqw, 66cqh); top: 11%; width: var(--phone); border-width: 2px; border-radius: calc(var(--phone) * .1); }
+html .lm-slide-stage .lm-p1 { left: calc(50% - var(--phone) * 1.47); }
+html .lm-slide-stage .lm-p2 { left: calc(50% - var(--phone) * .5); }
+html .lm-slide-stage .lm-p3 { left: calc(50% + var(--phone) * .47); }
+.lm-mascot { position: absolute; z-index: 3; bottom: 28px; width: min(25cqw, 52cqh); height: auto; overflow: visible; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .4)); }
+.lm-mascot-ja { left: max(1.5cqw, 50cqw - 128cqh); }
+.lm-mascot-ko { right: max(1.5cqw, 50cqw - 128cqh); }
+.lm-slide-stage figcaption { z-index: 2; }
+.lm-wave { transform-box: view-box; transform-origin: 34px 152px; }
+.lm-mascot-ko .lm-wave { transform-origin: 205px 146px; }
+.lm-eyes { transform-box: view-box; transform-origin: 120px 146px; }
+.lm-mascot-ko .lm-eyes { transform-origin: 112px 132px; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .lm-mascot { transition: transform .5s cubic-bezier(.34, 1.5, .64, 1); }
+  a:hover .lm-mascot-ja { transform: translateY(-7%) rotate(-4deg); }
+  a:hover .lm-mascot-ko { transform: translateY(-7%) rotate(4deg); }
+}
+
+/* Same words in the app's two languages. */
+.art-lingo { display: flex; align-items: center; gap: 10px; padding: 22px 14px 0; }
+.art-lingo b { flex: none; padding: 7px 12px; border-radius: 11px; font: 650 .92rem/1.2 system-ui, sans-serif; color: #33202a; background: linear-gradient(160deg, #ffd3e1, #f5a8c5); }
+.art-lingo b + i + b { color: #122a3a; background: linear-gradient(160deg, #cdeafb, #8ccbf0); }
+.art-lingo i { flex: 1; min-width: 10px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #f5a8c5, #8ccbf0); }
+
+/* When the slide comes in, the screens are dealt from the middle one, then the two pop up, wave and blink. Each move ends by itself. */
+@media (prefers-reduced-motion: no-preference) {
+  .lingo-carousel-slide.is-active .lm-phone { animation: lm-deal .9s cubic-bezier(.2, .8, .2, 1) .1s backwards; }
+  .lingo-carousel-slide.is-active .lm-p1 { --from: 96%; animation-delay: .24s; }
+  .lingo-carousel-slide.is-active .lm-p3 { --from: -96%; animation-delay: .3s; }
+  .lingo-carousel-slide.is-active .lm-mascot { animation: lm-pop .62s cubic-bezier(.34, 1.5, .64, 1) .78s backwards; }
+  .lingo-carousel-slide.is-active .lm-mascot-ko { animation-delay: .92s; }
+  .lingo-carousel-slide.is-active .lm-wave { --turn: -20deg; animation: lm-wave 2.3s ease-in-out 1.35s 2; }
+  .lingo-carousel-slide.is-active .lm-mascot-ko .lm-wave { --turn: 20deg; animation-delay: 1.75s; }
+  .lingo-carousel-slide.is-active .lm-eyes { animation: lm-blink .26s ease-in-out 2.7s 2; }
+  .lingo-carousel-slide.is-active .lm-mascot-ko .lm-eyes { animation-delay: 3.5s; }
+}
+@keyframes lm-deal { from { opacity: 0; transform: translate(var(--from, 0), 16%) scale(.94); } }
+@keyframes lm-pop { from { opacity: 0; transform: translateY(70%) scale(.8, 1.1); } }
+@keyframes lm-wave { 0%, 60%, 100% { transform: rotate(0); } 10%, 30%, 50% { transform: rotate(var(--turn)); } 20%, 40% { transform: rotate(calc(var(--turn) * -.35)); } }
+@keyframes lm-blink { 50% { transform: scaleY(.08); } }
+
+/* The stage takes the same room as the other slides' pictures. */
+main.is-home .lm-slide-stage.lm-slide-stage { aspect-ratio: 16 / 9; width: 100%; }
+@media (min-width: 1101px) {
+  main.is-home .project-carousel-slide .lm-slide-stage.lm-slide-stage { flex: 1 1 0; aspect-ratio: auto; min-height: 0; }
+}
