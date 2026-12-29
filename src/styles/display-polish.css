@@ -66,17 +66,6 @@
   overflow:hidden;
   box-shadow:0 26px 70px rgba(0,0,0,.20),inset 0 1px 0 rgba(255,255,255,.014);
 }
-.contact-panel::before {
-  content:"M/E";
-  position:absolute;
-  right:18px;
-  top:14px;
-  color:rgba(242,239,233,.035);
-  font-size:3.5rem;
-  font-weight:800;
-  letter-spacing:.04em;
-  pointer-events:none;
-}
 .contact-panel>div {
   position:relative;
   transition:background .18s ease,padding-left .18s ease;

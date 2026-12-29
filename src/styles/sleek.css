@@ -293,3 +293,54 @@ main.is-home .home-about-strip + .home-about-strip { border-radius: 0 0 22px 22p
 
 /* The dots' larger tap area was cut off by the row, so only 3 px could be tapped. */
 .project-carousel .carousel-dots.carousel-dots { overflow: visible; }
+
+/* 2026-12-29 clean-up, checked from 320 to 2560 px. */
+
+/* Checksums and commit ids are one long word: they pushed their cards past the screen edge and cut the text. */
+main :is(code, .skill-matrix p) { overflow-wrap: anywhere; }
+main .skill-matrix > div { min-width: 0; }
+
+/* The small ornament lines under headings, links and cards said nothing. The line that draws on scroll stays. */
+main :is(.case-section-heading, .case-title-block, .about-hero-copy, .project-tier-head, .text-link, .eyebrow)::after,
+main :is(.project-tier, .home-about-strip, .case-section)::before { content: none !important; }
+
+/* Two paddings of 120 px met between sections and left a hole. */
+html body main .case-section { padding-block: clamp(52px, 6vw, 88px); }
+
+/* A headline beside a data panel stays at a size that fits its column. */
+@media (min-width: 900px) { html body main .field-grid .case-section-heading h2 { font-size: clamp(2rem, 2.6vw, 2.7rem); } }
+
+/* The header lines up with the page below it on every width. */
+@media (min-width: 1000px) { .site-header { padding-inline: max(28px, calc((100% - var(--max)) / 2)); } }
+
+/* Tablets: five proof numbers in one row, not four and a lonely fifth. */
+@media (min-width: 700px) and (max-width: 999px) {
+  html body main.is-home .identity-proof { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+  html body main.is-home .identity-proof > div { grid-column: auto !important; }
+}
+
+/* Very small phones: the last slide stacked four full cards and stretched every slide with it. */
+@media (max-width: 379px) {
+  html body main.is-home .carousel-small-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+  html body main.is-home .carousel-small-card { padding: 12px !important; }
+  html body main.is-home .carousel-small-card h3 { font-size: 1rem; }
+  html body main.is-home .carousel-small-card .eyebrow { letter-spacing: 0 !important; }
+  html body main.is-home .carousel-small-card :is(p, .small-project-motif) { display: none; }
+}
+/* Phones: the label and its badge share one line only when both fit, and stay clear of the "05 / 05" counter. */
+@media (max-width: 480px) {
+  html body main.is-home .carousel-small-header .project-top { flex-wrap: wrap; gap: 8px; padding-right: 64px; }
+  html body main.is-home .carousel-small-header .eyebrow { flex: 0 0 100%; }
+  html body main.is-home .carousel-small-header .project-state { max-width: none; flex-shrink: 0; margin-right: -64px; }
+}
+@media (max-width: 480px) { .case-media-card figcaption { flex-wrap: wrap; gap: 2px 12px; } }
+
+/* Steps sit two by two where a row has no room for all of them. An arrow at the end of a row pointed at nothing, so it goes. */
+@media (max-width: 1239px) {
+  .pipeline-diagram { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  .pipeline-diagram > .pipe-arrow:nth-child(4n) { display: none; }
+  .pipeline-diagram > .pipe-step { height: 100%; }
+}
+:is(.pipeline-diagram:has(> :nth-child(9)), .case-hero .pipeline-diagram, .hero-visual .pipeline-diagram) { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+:is(.pipeline-diagram:has(> :nth-child(9)), .case-hero .pipeline-diagram, .hero-visual .pipeline-diagram) > .pipe-arrow:nth-child(4n) { display: none; }
+:is(.pipeline-diagram:has(> :nth-child(9)), .case-hero .pipeline-diagram, .hero-visual .pipeline-diagram) > .pipe-step { height: 100%; }
