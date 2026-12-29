@@ -72,10 +72,6 @@ main.is-home .clock-project .priority-screenshot { margin-top: auto; }
   .project-carousel-slide.is-active .carousel-slide-copy > :nth-child(4) { animation-delay: .21s; }
   .project-carousel-slide.is-active .carousel-visual-column { animation: apple-scale-in 1s var(--apple-out) .08s backwards; }
   .project-carousel-slide.is-active .carousel-shot img { animation: apple-drift 7.5s linear both; transform-origin: 50% 40%; }
-  .project-carousel-slide.is-active .carousel-small-card { animation: apple-rise .75s var(--apple-out) backwards; }
-  .project-carousel-slide.is-active .carousel-small-card:nth-child(2) { animation-delay: .06s; }
-  .project-carousel-slide.is-active .carousel-small-card:nth-child(3) { animation-delay: .12s; }
-  .project-carousel-slide.is-active .carousel-small-card:nth-child(4) { animation-delay: .18s; }
 
 }
 
@@ -144,16 +140,6 @@ main.is-home .project-carousel-slide:not(.retro-carousel-slide) .carousel-slide-
 html[lang="ja"] .carousel-facts span { font-size: .72rem; letter-spacing: .03em; }
 
 /* Domain motifs on the small-project cards */
-.small-project-motif i { position: relative; overflow: hidden; }
-.clock-motif i {
-  height: 14px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .24) 0 1px, transparent 1px 7px);
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
-}
-.clock-motif i::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(214, 255, 87, .5) 0 1px, transparent 1px 35px); }
-.gaptrace-motif b { color: #ffb86b; }
-.configtrace-motif .minus { color: #ff8f8f; }
-.configtrace-motif .plus { color: var(--accent); }
-.configtrace-motif i { flex: 1; }
 
 @media (prefers-reduced-motion: no-preference) {
   .project-carousel-slide.is-active .carousel-facts > div { animation: apple-rise .8s var(--apple-out) backwards; }
@@ -163,15 +149,7 @@ html[lang="ja"] .carousel-facts span { font-size: .72rem; letter-spacing: .03em;
 
   /* a data "packet" travels along each connector line */
   @keyframes motif-sweep { from { translate: -110% 0; } to { translate: 360% 0; } }
-  .small-project-motif i::after {
-    content: ""; position: absolute; inset: 0 auto 0 0; width: 28%;
-    background: linear-gradient(90deg, transparent, #d6ff57); translate: -110% 0;
-    animation: motif-sweep 3s var(--apple-ease) infinite;
-  }
-  .small-project-motif i:nth-of-type(2)::after { animation-delay: .9s; }
-  .clock-motif i::after { width: 2px; background: #d6ff57; box-shadow: 0 0 10px rgba(214, 255, 87, .8); animation-duration: 6s; animation-timing-function: linear; }
   @keyframes motif-blink { 50% { opacity: .35; } }
-  .gaptrace-motif b { animation: motif-blink 1.6s ease-in-out infinite; }
 }
 
 
@@ -229,7 +207,6 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
     linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px) 0 0 / 22px 22px,
     linear-gradient(160deg, #0f1416, #0a0d0f);
 }
-.card-art.in-carousel { height: 100px; max-width: 470px; margin-top: 22px; }
 .card-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .art-label { position: absolute; z-index: 3; left: 12px; top: 10px; font-size: .58rem; letter-spacing: .07em; color: #6b767a; }
 .art-label-r { left: auto; right: 12px; }
@@ -315,7 +292,6 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
 .art-config .add { background: rgba(214, 255, 87, .09); } .art-config .add i, .art-config .add code { color: #d6ff57; }
 .art-config .red code { color: #667177; }
 
-@media (max-width: 760px) { .card-art.in-carousel { display: none; } }
 
 @media (prefers-reduced-motion: no-preference) {
   @keyframes art-draw { 0% { stroke-dasharray: 1; stroke-dashoffset: 1; } 55%, 100% { stroke-dasharray: 1; stroke-dashoffset: 0; } }
@@ -330,12 +306,6 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
   .project:hover .art-easyflix .shelf > i { translate: 0 -7px; }
 }
 
-.card-art.in-carousel .shelf { bottom: -10px; }
-.card-art.in-carousel .shelf > i { flex-basis: 50px; height: 62px; }
-.card-art.in-carousel .shelf > i:nth-child(even) { height: 54px; }
-.card-art.in-carousel .shelf > i:nth-child(3n) { height: 58px; }
-.card-art.in-carousel .shelf s { display: none; }
-
 
 /* ======================================================================
    PASS 5 — RevDev slide (icon + screenshot, soft aura) and flagship art width
@@ -343,7 +313,6 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
 
 /* FIX 6: inside flex-column parents (the Retro card copy) an art box with only absolute children collapsed to 0 width. */
 .card-art { width: 100%; box-sizing: border-box; align-self: stretch; }
-.card-art.in-carousel { width: min(100%, 470px); align-self: flex-start; }
 
 /* RevDev carousel: icon badge above the capture. The aura is a big radial gradient that fades to fully transparent,
    sitting BEHIND everything (the old drop-shadow was clipped into a hard rectangle). */
@@ -482,7 +451,6 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
   main.is-home .carousel-small-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; overflow: visible !important; padding: 0 !important; }
   main.is-home .carousel-small-card { min-height: 0 !important; padding: 14px 12px !important; }
   main.is-home .carousel-small-card p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: .8rem; line-height: 1.4; }
-  main.is-home .carousel-small-card .small-project-motif { display: none; }
 }
 @media (max-width: 820px) {
   main.is-home .carousel-small-card h3 { font-size: clamp(.95rem, 4.3vw, 1.2rem) !important; overflow-wrap: normal; word-break: keep-all; hyphens: none; letter-spacing: -.03em; }
@@ -610,16 +578,7 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
 /* ======================================================================
    PASS 11 — project icons on every carousel slide (class names "revdev-badge/-column" are shared by all slides)
    ====================================================================== */
-/* The Retro console was a fixed 540px square; with the icon row above it, give it the height that is left (desktop). */
-@media (min-width: 821px) {
-  main.is-home .project-carousel-slide.retro-carousel-slide .carousel-visual-column .carousel-visual {
-    height: 410px !important; max-height: 410px !important; min-height: 0 !important; aspect-ratio: auto !important;
-  }
-}
 /* Phone: drop the decorative "FIELD NOTE / JP" tag that overlapped the last row of the Retro console */
-@media (max-width: 820px) {
-  .resale-carousel-visual::after { content: none !important; }
-}
 
 
 /* ======================================================================

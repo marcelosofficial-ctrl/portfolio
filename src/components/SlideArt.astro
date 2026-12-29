@@ -1,0 +1,50 @@
+---
+// What springs into action on a carousel slide, one scene per project. Shared by the English and Japanese pages.
+// Decoration only: the numbers and names in it come from the product captures behind it or from the slide itself.
+const { kind } = Astro.props as { kind: 'film' | 'scan' | 'relay' | 'shelf' | 'clock' | 'hash' | 'ping' | 'diff' };
+const posters = [
+  ['#5b35c9', '#160b3d', '<circle cx="36" cy="24" r="12" fill="#ffd9a0"/><path d="M0 58 16 40 28 53 42 36 54 50V80H0Z" fill="#2a1663"/><path d="M0 68 20 55 54 70V80H0Z" fill="#0d0626"/>'],
+  ['#ff9d4d', '#8c1f4a', '<circle cx="27" cy="38" r="18" fill="#ffe6ae"/><path d="M6 40h42v3H6ZM6 46h42v4H6ZM6 53h42v6H6Z" fill="#c2414b"/><path d="M0 62h54v18H0Z" fill="#4a1030"/>'],
+  ['#35dcc9', '#063b45', '<path d="M0 34q9-9 18 0t18 0 18 0V80H0Z" fill="#14a39b"/><path d="M0 48q9-9 18 0t18 0 18 0V80H0Z" fill="#0b6e74"/><path d="M0 62q9-9 18 0t18 0 18 0V80H0Z" fill="#053139"/>'],
+  ['#ff6b9f', '#4a0c2c', '<circle cx="21" cy="36" r="13" fill="#ffd1df"/><circle cx="34" cy="36" r="13" fill="#ff2f73" opacity=".78"/><path d="M12 62h30M18 68h18" stroke="#ffd1df" stroke-width="2.4" stroke-linecap="round"/>'],
+  ['#ffd36a', '#6b3a08', '<path d="M8 62 38 22" stroke="#fff3cf" stroke-width="3" stroke-linecap="round" opacity=".75"/><path d="M16 64 38 32M10 50 32 24" stroke="#fff3cf" stroke-width="1.6" stroke-linecap="round" opacity=".5"/><circle cx="39" cy="21" r="7" fill="#fff7de"/>'],
+  ['#5aa7ff', '#08204a', '<path d="M4 80V46h11v34ZM17 80V32h12v48ZM31 80V52h9v28ZM42 80V40h9v40Z" fill="#0a1734"/><path d="M20 38h2v3h-2ZM24 38h2v3h-2ZM20 45h2v3h-2ZM45 46h2v3h-2ZM7 52h2v3H7ZM24 52h2v3h-2ZM45 54h2v3h-2Z" fill="#ffd36a"/><circle cx="41" cy="18" r="6" fill="#dcecff"/>'],
+];
+// A second-hand shelf: spines of uneven height, one leaning, and three games turned to face you.
+const colours = ['#23303a', '#a33b3b', '#c9c4b4', '#2f6f86', '#1b2226', '#c08a35', '#3a4f8f', '#5c3f78', '#2c6b52'];
+const heights = [82, 96, 74, 88, 92, 70, 97, 80, 86, 100, 76, 90, 68, 94, 84, 78, 98, 72, 89, 81, 95, 73, 87, 99, 77, 91, 69, 85, 93, 79, 88];
+const covers = [
+  ['BUY', 'is-buy', '<path d="M0 0h40v60H0z" fill="#17324f"/><circle cx="27" cy="17" r="8" fill="#ffd36a"/><path d="M0 44 11 28l8 9 7-7 14 16v14H0z" fill="#2f7f97"/><path d="M0 50h40v10H0z" fill="#d6ff57"/>'],
+  ['MAYBE', 'is-maybe', '<path d="M0 0h40v60H0z" fill="#5a1f3a"/><path d="M-4 46 44 14v9L-4 55zM-4 34 44 2v5L-4 39z" fill="#ff8a5c"/><circle cx="20" cy="32" r="8" fill="#ffe6ae"/>'],
+  ['RESEARCH', 'is-research', '<path d="M0 0h40v60H0z" fill="#2a2350"/><path d="m20 13 4.6 10 11 1.2-8.2 7.3 2.3 10.8L20 36.8l-9.7 5.5 2.3-10.8-8.2-7.3 11-1.2z" fill="#f0c25a"/><path d="M0 50h40v10H0z" fill="#12102a"/>'],
+];
+const shelf = heights.flatMap((h, n) => { const at = [5, 15, 25].indexOf(n); const spine = { h, w: 7 + ((n * 23) % 6), c: colours[(n * 4 + (n >> 3)) % 9], b: 12 + ((n * 29) % 46), n }; return at < 0 ? [spine] : [{ cover: covers[at], at, n }, spine]; });
+const passed = ['EasyFlix', 'VektorDeck', 'Retro Vision'];
+---
+{kind === 'film' && <div class="sx sx-film" aria-hidden="true">
+  <i class="sx-bar"></i><i class="sx-bar"></i>
+  {posters.map(([a, b, art], n) => <svg class={`sx-poster ${n < 3 ? 'is-l' : 'is-r'}`} style={`--n:${n % 3}`} viewBox="0 0 54 80"><defs><linearGradient id={`sxf${n}`} x2=".4" y2="1"><stop stop-color={a} /><stop offset="1" stop-color={b} /></linearGradient><clipPath id={`sxc${n}`}><rect width="54" height="80" rx="5" /></clipPath></defs><g clip-path={`url(#sxc${n})`}><rect width="54" height="80" fill={`url(#sxf${n})`} /><g set:html={art} />{n % 3 === 2 && <g class="sx-seen"><path d="M6 73h42" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-linecap="round" /><path class="sx-seen-now" d={n < 3 ? 'M6 73h26' : 'M6 73h15'} stroke="#d6ff57" stroke-width="3" stroke-linecap="round" /></g>}</g><rect x=".5" y=".5" width="53" height="79" rx="4.6" fill="none" stroke="#fff" stroke-opacity=".2" /></svg>)}
+  <span class="sx-play"><svg viewBox="0 0 40 40"><path d="M15.5 11.6v16.8a1.6 1.6 0 0 0 2.4 1.4l13.6-8.4a1.6 1.6 0 0 0 0-2.8L17.9 10.2a1.6 1.6 0 0 0-2.4 1.4Z" fill="#0b0e10" /></svg></span><i class="sx-ring"></i>
+</div>}
+{kind === 'scan' && <div class="sx sx-scan" aria-hidden="true">
+  <svg class="sx-pulse" viewBox="0 0 400 100" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M0 66H60l6-4 6 8 6-4h50l7-34 8 56 7-22h46l6-5 6 9 6-4h26l8-58 9 82 8-24h70l6-4 6 8 6-4H400" /></svg>
+  <b class="sx-tag sx-wer">WER</b>
+  <span class="sx-lock"><svg viewBox="-30 -30 60 60"><circle r="15" /><path d="M0-25v13M0 12v13M-25 0h13M12 0h13" /><circle class="sx-dot" r="3.2" /></svg></span>
+  <b class="sx-tag sx-event">EVENT 1000</b>
+  <span class="sx-vital is-l"><small>CPU LOAD</small><strong>18<em>%</em></strong><u style="--v:.18"></u></span>
+  <span class="sx-vital is-r"><small>GPU HOTSPOT</small><strong>44<em>°C</em></strong><u style="--v:.44"></u></span>
+</div>}
+{kind === 'relay' && <div class="sx sx-relay" aria-hidden="true">
+  <div class="sx-wires"><svg viewBox="0 0 200 100" preserveAspectRatio="none">{[20, 50, 80].map((y) => <path vector-effect="non-scaling-stroke" d={`M0 ${y}C55 ${y} 60 50 100 50S145 ${y} 200 ${y}`} />)}</svg>{[1, 0, -1].map((y, n) => <i style={`--n:${n};--y:${y}`}><u></u></i>)}</div>
+  <div class="sx-queue is-l">{passed.map((name, n) => <span class="sx-task" style={`--n:${n}`}><i></i>{name}</span>)}</div>
+  <span class="sx-gate"><svg viewBox="0 0 40 40"><path d="M20 7 31 11v8c0 7-4.5 11.5-11 14-6.5-2.5-11-7-11-14v-8Z" fill="rgba(214,255,87,.14)" stroke="#d6ff57" stroke-width="2" stroke-linejoin="round" /><path class="sx-check" pathLength="1" d="m14.5 20 4 4 7.5-8" fill="none" stroke="#d6ff57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+  <div class="sx-queue is-r">{passed.map((name, n) => <span class="sx-task is-done" style={`--n:${n}`}><svg viewBox="0 0 12 12"><path d="m2.5 6.3 2.4 2.4 4.7-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>PASS</span>)}</div>
+</div>}
+{kind === 'shelf' && <div class="sx sx-shelf" aria-hidden="true">
+  <div class="sx-spines">{shelf.map((g) => 'cover' in g && g.cover ? <span class={`sx-find ${g.cover[1]}`} style={`--n:${g.n};--at:${g.at}`}><svg viewBox="0 0 40 60" preserveAspectRatio="xMidYMid slice" set:html={g.cover[2]} /><b>{g.cover[0]}</b></span> : <i class={g.n === 20 ? 'is-lean' : undefined} style={`--n:${g.n};--h:${g.h}%;--w:${g.w};--c:${g.c};--b:${g.b}%`}></i>)}</div>
+  <i class="sx-board"></i><i class="sx-beam"></i>
+</div>}
+{kind === 'clock' && <div class="sx-tool sx-clock mono" aria-hidden="true"><b data-clock="h">09</b><i>:</i><b data-clock="m">41</b><small data-clock="s">00</small></div>}
+{kind === 'hash' && <div class="sx-tool sx-hash" aria-hidden="true">{[0, 1].map(() => <span>{[3, 8, 5, 9, 4, 7, 6, 9, 3, 6].map((v) => <i style={`--v:${v}`}></i>)}</span>)}<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path pathLength="1" d="m7.5 12.3 3.1 3.1 6-6.4" /></svg></div>}
+{kind === 'ping' && <div class="sx-tool sx-ping" aria-hidden="true">{Array.from({ length: 18 }, (_, n) => <i class={n > 9 && n < 13 ? 'is-lost' : undefined} style={`--n:${n};--v:${45 + ((n * 31) % 50)}%`}></i>)}</div>}
+{kind === 'diff' && <div class="sx-tool sx-diff" aria-hidden="true"><span class="is-old"><b>−</b><i style="--w:46%"></i><i style="--w:22%"></i></span><span class="is-new"><b>+</b><i style="--w:46%"></i><i style="--w:34%"></i></span></div>}

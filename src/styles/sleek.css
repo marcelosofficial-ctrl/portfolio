@@ -98,9 +98,10 @@ main.is-home .active-project-grid .project > :first-child { flex-wrap: wrap; row
 .site-header { padding-inline: clamp(16px, 3vw, 40px); }
 
 /* Decorative loops end on their own (nothing moves beside text for more than a few seconds). */
-html body .card-art *, html body .small-project-motif b, html body .small-project-motif i::after,
-html body main .revdev-badge::before, html body main .carousel-peek::after { animation-iteration-count: 1 !important; }
-html body .art-retro .scanline, html body .small-project-motif i::after { animation-duration: 3s !important; }
+html body .card-art *,
+html body main .revdev-badge::before,
+html body main .carousel-peek::after { animation-iteration-count: 1 !important; }
+html body .art-retro .scanline { animation-duration: 3s !important; }
 html body main .identity-hero::before, html body .identity-dot { animation: none !important; }
 
 /* Scroll motion. Cards drift with the page (the timeline sits on the grid, so the phone swipe rail cannot capture it). */
@@ -127,10 +128,7 @@ html body main .identity-hero::before, html body .identity-dot { animation: none
 @keyframes word-rise { from { translate: 0 45%; } }
 
 /* In the narrow carousel the two art captions collided; the right one sits bottom-right there. */
-html body .card-art.in-carousel .art-label-r { top: auto; bottom: 6px; }
 /* A shorter art box so the long RevDev text no longer pushes it over the number tiles. */
-html body .card-art.in-carousel { height: 84px; margin-top: 12px; }
-@media (max-width: 760px) { html body .card-art.in-carousel { display: none; } }
 
 /* Open phone menu is solid, so the page does not show through it. */
 html body .mobile-nav { background: #0b0d0e; }
@@ -186,11 +184,9 @@ main .project-tier .project-tier-head p { text-align: left; }
 @media (min-width: 1101px) {
   main.is-home .project-carousel-slide:not(.carousel-small-projects-slide) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 16px; padding-bottom: 100px; }
   main.is-home .project-carousel-slide .carousel-visual-column { align-self: stretch; width: 100%; max-width: none; min-height: 0; }
-  main.is-home .project-carousel-slide :is(.carousel-visual, .carousel-console) { flex: 1 1 0; aspect-ratio: auto; width: 100%; max-width: none; min-height: 0 !important; height: auto !important; overflow: hidden; }
+  main.is-home .project-carousel-slide .carousel-visual { flex: 1 1 0; aspect-ratio: auto; width: 100%; max-width: none; min-height: 0 !important; height: auto !important; overflow: hidden; }
   main.is-home .project-carousel-slide .carousel-visual img { position: absolute; inset: 0; width: 100%; height: calc(100% - 30px); }
   main.is-home .project-carousel-slide .carousel-visual figcaption { min-height: 30px; padding: 0 14px; align-items: center; background: none; }
-  main.is-home .project-carousel-slide .carousel-console::after { display: none; }
-  main.is-home .project-carousel-slide .card-art.in-carousel { display: none; }
   main.is-home .project-carousel-slide .revdev-badge { position: absolute; top: 44px; right: 72px; width: 68px; height: 68px; grid-template-columns: 68px; }
   main.is-home .project-carousel-slide .revdev-badge img { width: 68px; height: 68px; }
 }
@@ -344,7 +340,7 @@ html body main .case-section { padding-block: clamp(52px, 6vw, 88px); }
   html body main.is-home .carousel-small-card { padding: 12px !important; }
   html body main.is-home .carousel-small-card h3 { font-size: 1rem; }
   html body main.is-home .carousel-small-card .eyebrow { letter-spacing: 0 !important; }
-  html body main.is-home .carousel-small-card :is(p, .small-project-motif) { display: none; }
+  html body main.is-home .carousel-small-card p { display: none; }
 }
 /* Phones: the label and its badge share one line only when both fit, and stay clear of the "05 / 05" counter. */
 @media (max-width: 480px) {

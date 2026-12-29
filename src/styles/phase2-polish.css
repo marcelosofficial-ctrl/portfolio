@@ -9,8 +9,7 @@
   .label,
   .about-profile-panel::before,
   .footer::before,
-  .carousel-small-meta,
-  .small-project-motif small {
+  .carousel-small-meta {
     font-size: max(0.72rem, 11.5px) !important;
     line-height: 1.35;
   }
