@@ -21,6 +21,8 @@ if (process.argv.includes('--write')) {
     'CrashScope and EasyFlix are released Windows products; VektorDeck is a public-source local-AI release. Their release and validation evidence makes them the clearest first examples.',
     'CrashScopeとEasyFlixはWindows製品として公開済み。VektorDeckはローカルAI向けの公開ソースリリースです。リリースと検証の根拠が明確な3つを最初に紹介します。',
     '03 · Local AI workstation', '03 · ローカルAIワークステーション',
+    // 2026-12-29, owner asked for a clean-up: same facts, shorter; the case study keeps the full hardware list.
+    'CrashScope 1.3 is the current development line; CrashScope 1.2.0 remains the public release with a native Windows desktop shell and 266/266 automated tests. Primary AMD validation and genuine second-PC validation on Windows 10 / Intel Core i5-3210M / Intel HD Graphics 4000 both passed; NVIDIA real-hardware validation remains outstanding.',
   ]);
   for (const [page, old] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
     const all = now[page] ? read(page).replace(/<[^>]+>/g, ' ') : ''; // all text, including one-character separators such as ·

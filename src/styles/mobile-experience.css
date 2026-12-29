@@ -97,8 +97,8 @@
   .mobile-nav-toggle:active { transform:scale(.975); }
   .mobile-nav-label {
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    font-size:.52rem;
-    letter-spacing:.12em;
+    font-size:.72rem;
+    letter-spacing:.07em;
   }
   .mobile-nav-icon {
     position:relative;
@@ -251,8 +251,8 @@
     padding:8px 4px 0;
     color:#576064;
     font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    font-size:.48rem;
-    letter-spacing:.10em;
+    font-size:.72rem;
+    letter-spacing:.05em;
     opacity:0;
     transform:translateY(6px);
   }
@@ -315,7 +315,7 @@
   }
   .identity-kicker {
     gap:8px 10px;
-    font-size:.56rem;
+    font-size:.72rem;
     line-height:1.45;
   }
   .identity-kicker-muted {
@@ -378,7 +378,7 @@
     grid-template-columns:repeat(3,minmax(0,1fr));
     gap:8px;
     margin-top:25px !important;
-    font-size:.47rem;
+    font-size:.72rem;
     line-height:1.45;
     text-align:left;
   }
@@ -399,12 +399,12 @@
     flex-basis:30px;
     border-radius:5px;
   }
-  .identity-author b { font-size:.50rem; }
-  .identity-author small { font-size:.44rem; }
+  .identity-author b { font-size:.72rem; }
+  .identity-author small { font-size:.72rem; }
   .identity-current {
     padding:24px 17px 22px;
   }
-  .identity-current > span { font-size:.50rem; }
+  .identity-current > span { font-size:.72rem; }
   .identity-current strong {
     margin:22px 0 8px;
     font-size:2rem;
@@ -428,7 +428,7 @@
     align-items:center;
     gap:8px;
     padding:7px 0;
-    font-size:.53rem;
+    font-size:.72rem;
   }
   .identity-project-log em { grid-column:auto !important; text-align:right; }
   .identity-contact {
@@ -466,7 +466,7 @@
   .identity-proof strong { font-size:1.48rem !important; }
   .identity-proof span {
     margin-top:7px;
-    font-size:.47rem !important;
+    font-size:.72rem !important;
     line-height:1.42;
   }
   .identity-proof div::before {
@@ -485,7 +485,7 @@
     display:inline-flex;
     align-items:center;
     padding:7px 10px;
-    font-size:.69rem;
+    font-size:.72rem;
   }
   .identity-skills::after {
     height:43px !important;
@@ -600,7 +600,7 @@
     min-height:27px;
     flex:0 0 auto;
     padding:6px 8px !important;
-    font-size:.50rem !important;
+    font-size:.72rem !important;
     border-radius:5px;
   }
   .project-title-row {
@@ -614,7 +614,7 @@
     border-radius:11px !important;
   }
   .status-note {
-    font-size:.68rem;
+    font-size:.72rem;
     line-height:1.55;
   }
   .project-tags {
@@ -626,7 +626,7 @@
     display:inline-flex;
     align-items:center;
     padding:6px 8px;
-    font-size:.64rem;
+    font-size:.72rem;
     border-radius:5px;
   }
   .text-link {
@@ -654,10 +654,10 @@
     grid-column:2 !important;
     justify-self:start !important;
   }
-  .decision-index { font-size:.54rem; }
+  .decision-index { font-size:.72rem; }
   .decision-item strong { font-size:.81rem; }
-  .decision-item small { font-size:.58rem; line-height:1.42; }
-  .integrity { font-size:.48rem; }
+  .decision-item small { font-size:.72rem; line-height:1.42; }
+  .integrity { font-size:.72rem; }
 
   .forge-visual,
   .active-build-visual,
@@ -665,11 +665,11 @@
     margin:20px 0 !important;
     padding:15px 0 !important;
   }
-  .forge-visual { font-size:.57rem !important; }
+  .forge-visual { font-size:.72rem !important; }
   .active-build-visual > div {
     min-height:35px !important;
     gap:12px;
-    font-size:.58rem;
+    font-size:.72rem;
   }
   .active-build-visual b { text-align:right; }
   .project-snapshot {
@@ -795,7 +795,7 @@
     gap:13px;
     padding:13px 0;
   }
-  .case-status-row span { font-size:.58rem; }
+  .case-status-row span { font-size:.72rem; }
   .case-status-row strong { font-size:.96rem; text-align:right; }
   .case-section-heading { margin-bottom:31px !important; }
   .case-intro-grid,
@@ -853,7 +853,7 @@
     padding:14px !important;
   }
   .field-console { padding:14px !important; }
-  .field-console > div { font-size:.60rem; }
+  .field-console > div { font-size:.72rem; }
   .field-console .field-health {
     grid-template-columns:1fr auto !important;
   }
@@ -902,7 +902,7 @@
     display:grid !important;
     grid-template-columns:1fr 1fr;
     gap:9px 12px !important;
-    font-size:.55rem !important;
+    font-size:.72rem !important;
   }
   .about-manifesto {
     padding:55px 0 60px !important;
@@ -1052,7 +1052,7 @@
     display:flex;
     align-items:center;
     border-bottom:1px solid rgba(255,255,255,.055);
-    font-size:.58rem;
+    font-size:.72rem;
   }
 
   /* Small phones. */

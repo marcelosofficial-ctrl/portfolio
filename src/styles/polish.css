@@ -36,7 +36,7 @@ body::before {
 .site-header { border-bottom:0; min-height:76px; }
 .brand { transition:opacity .2s ease; white-space:nowrap; }
 .brand:hover { opacity:.72; }
-.header-meta { color:#535b5f; font-size:.58rem; letter-spacing:.12em; margin-left:auto; margin-right:34px; }
+.header-meta { color:#535b5f; font-size:.72rem; letter-spacing:.08em; margin-left:auto; margin-right:34px; }
 .site-header nav a { position:relative; padding:28px 0; }
 .site-header nav a::after {
   content:"";
@@ -113,7 +113,7 @@ body::before {
   border-radius:50%;
   opacity:.45;
 }
-.field-note-mark { color:#596165; font-size:.6rem; letter-spacing:.14em; margin-bottom:22px; }
+.field-note-mark { color:#596165; font-size:.72rem; letter-spacing:.09em; margin-bottom:22px; }
 .field-note blockquote {
   margin:0;
   max-width:850px;
@@ -202,7 +202,7 @@ body::before {
 .footer { padding-top:34px; align-items:flex-start; }
 .footer strong { color:var(--text); font-size:.92rem; }
 .footer p { margin:7px 0 0; max-width:520px; line-height:1.6; }
-.footer-links { display:flex; gap:22px; font-size:.64rem; letter-spacing:.1em; padding-top:3px; }
+.footer-links { display:flex; gap:22px; font-size:.72rem; letter-spacing:.07em; padding-top:3px; }
 .footer-links a:hover { color:var(--text); }
 
 @media (prefers-reduced-motion: reduce) {

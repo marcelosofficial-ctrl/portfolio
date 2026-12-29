@@ -607,7 +607,7 @@ main .button.primary:hover {
 .pipeline-diagram { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 1.5rem 0; }
 .pipe-step { flex: 1 1 140px; background: #0e1214; border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: .9rem .8rem; display: flex; flex-direction: column; gap: 4px; }
 .pipe-step strong { font-size: .85rem; }
-.pipe-step small { color: #8b9498; font-size: .7rem; }
+.pipe-step small { color: #8b9498; font-size: .72rem; }
 .pipe-arrow { color: #d6ff57; font-size: 1.1rem; }
 
 
@@ -706,7 +706,7 @@ main .button.primary:hover {
   border-radius: 18px;
   box-shadow: 0 12px 32px -12px rgba(0,0,0,.5);
 }
-.revdev-icon-frame figcaption { margin-top: .5rem; font-size: .7rem; color: #8b9498; }
+.revdev-icon-frame figcaption { margin-top: .5rem; font-size: .72rem; color: #8b9498; }
 @media (max-width: 720px) {
   .revdev-visual { grid-template-columns: 1fr; text-align: center; }
   .revdev-icon-frame { justify-self: center; }
@@ -737,6 +737,6 @@ main .button.primary:hover {
 @media (max-width: 390px) {
   .small-project-motif small,
   .carousel-small-meta {
-    font-size: 0.68rem !important;
+    font-size: .72rem !important;
   }
 }
