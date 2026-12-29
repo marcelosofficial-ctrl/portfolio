@@ -344,3 +344,12 @@ html body main .case-section { padding-block: clamp(52px, 6vw, 88px); }
 :is(.pipeline-diagram:has(> :nth-child(9)), .case-hero .pipeline-diagram, .hero-visual .pipeline-diagram) { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
 :is(.pipeline-diagram:has(> :nth-child(9)), .case-hero .pipeline-diagram, .hero-visual .pipeline-diagram) > .pipe-arrow:nth-child(4n) { display: none; }
 :is(.pipeline-diagram:has(> :nth-child(9)), .case-hero .pipeline-diagram, .hero-visual .pipeline-diagram) > .pipe-step { height: 100%; }
+
+/* A flow longer than one row starts its next row with a step, not with an arrow in a wide empty cell. */
+@media (min-width: 1000px) {
+  html body main .architecture-flow { grid-template-columns: repeat(3, minmax(0, 1fr) auto) minmax(0, 1fr); }
+  html body main .architecture-flow > .arch-arrow:nth-child(8n) { display: none; }
+}
+
+/* A bar chart that is a section of its own starts at the page's left edge and uses the row. */
+html body main .case-section > .measured-bars { max-width: 860px; margin-inline: 0; }
