@@ -29,7 +29,7 @@ const projects: Record<string, Project> = {
     href: '',
     problem: '好きなものを通して、少しずつ日本語と韓国語を学べるアプリを作っています。',
     architecture: 'Expo、React Native、TypeScript。復習履歴は端末内のSQLiteに追記型のイベントとして保存し、クイズの予定は履歴から再構成します。辞書データはPythonのパイプラインで単語パックに変換します。アカウント、同期、解析はありません。',
-    evidence: '韓国語の見出し語5,909件、自動テスト756件成功(ローカル実行)、練習85件。スマートフォン実機での確認はまだです。',
+    evidence: '韓国語の見出し語5,909件、自動テスト790件成功(ローカル実行)、練習85件。スマートフォン実機での確認はまだです。',
     lessons: 'AIコーディングアシスタントを使いながら、製品と技術の方針を自分で決め、自動テストで確認しています。今後は実機テスト、アクセシビリティ確認、音声、ストア公開です。'
   },
   crashscope: {
@@ -173,7 +173,7 @@ const slug = Astro.params.slug as string;
 const project = projects[slug];
 const englishPath = `/projects/${slug}/`;
 const scanParts: Record<string, [string, string, string]> = {
-  lingomingle: ['課題', '構造', '756'],
+  lingomingle: ['課題', '構造', '790'],
   crashscope: ['課題', '構造', '266/266'],
   easyflix: ['課題', '手順', '219'],
   vektordeck: ['課題', '構造', 'CI 63'],
