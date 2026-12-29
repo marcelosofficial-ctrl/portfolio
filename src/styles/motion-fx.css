@@ -55,3 +55,8 @@
     @keyframes fx-parallax { from { translate: 0 2.5%; scale: 1.06; } to { translate: 0 -2.5%; scale: 1.06; } }
   }
 }
+
+/* Smooth scrolling: loops rest off screen, and small chips use a solid tint instead of a live blur inside the moving hero. */
+.fx-idle, .fx-idle::before, .fx-idle::after, .fx-idle *, .fx-idle *::before, .fx-idle *::after { animation-play-state: paused !important; }
+html body .carousel-side, html body main .project-state { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html body .carousel-side { background-color: rgba(18, 22, 24, .88); }

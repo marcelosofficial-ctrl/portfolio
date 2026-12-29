@@ -36,8 +36,8 @@ main:has(.identity-hero) .clock-project .priority-screenshot { margin-top: auto;
 
   /* individual properties `translate`/`scale` so the older `transform:none !important` rules can't freeze the motion */
   @keyframes apple-rise {
-    from { opacity: 0; translate: 0 34px; scale: .985; filter: blur(6px); }
-    to   { opacity: 1; translate: 0 0; scale: 1; filter: blur(0); }
+    from { opacity: 0; translate: 0 34px; scale: .985; }
+    to   { opacity: 1; translate: 0 0; scale: 1; }
   }
   @keyframes apple-fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes apple-scale-in {
@@ -213,15 +213,7 @@ html[lang="ja"] main:has(.identity-hero) .carousel-slide-copy h2 { letter-spacin
 /* Scroll-linked hero exit (progressive enhancement: Chrome/Edge/Safari 26+; Firefox simply skips it). */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    @keyframes apple-hero-exit { to { opacity: .35; translate: 0 -36px; scale: .985; } }
-    .identity-hero .identity-grid {
-      animation-name: apple-hero-exit;
-      animation-timing-function: linear;
-      animation-fill-mode: both;
-      animation-duration: 1ms;
-      animation-timeline: view();
-      animation-range: exit 15% exit 100%;
-    }
+    /* The hero scrolls exactly with the page: fading and shifting it on the way out felt like lag. */
   }
 }
 
@@ -331,12 +323,13 @@ html[lang="ja"] main:has(.identity-hero) .carousel-slide-copy h2 { letter-spacin
   @keyframes art-flow { to { stroke-dashoffset: -16; } }
   @keyframes art-halo { from { scale: .6; opacity: .9; } to { scale: 1.5; opacity: 0; } }
   @keyframes art-draw { 0% { stroke-dasharray: 1; stroke-dashoffset: 1; } 55%, 100% { stroke-dasharray: 1; stroke-dashoffset: 0; } }
-  @keyframes art-scan { 0%, 100% { left: 3%; } 50% { left: calc(97% - 2px); } }
+  @keyframes art-scan { 0%, 100% { transform: translateX(3cqw); } 50% { transform: translateX(calc(97cqw - 2px)); } }
   @keyframes art-cell { 50% { opacity: calc(var(--o) * .45); } }
   .art-revdev .flow { animation: art-flow 1.4s linear infinite; animation-delay: var(--d, 0s); }
   .art-revdev .halo { animation: art-halo 2.6s ease-out infinite; animation-delay: var(--d, 0s); }
   .art-crashscope .trace { animation: art-draw 4.5s cubic-bezier(.4, 0, .2, 1) infinite; }
-  .art-retro .scanline { animation: art-scan 6s cubic-bezier(.45, 0, .55, 1) infinite; }
+  .art-retro { container-type: inline-size; }
+  .art-retro .scanline { left: 0; animation: art-scan 6s cubic-bezier(.45, 0, .55, 1) infinite; }
   .art-vektordeck .cells .m { animation: art-cell 3.4s ease-in-out infinite; animation-delay: var(--d); }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {

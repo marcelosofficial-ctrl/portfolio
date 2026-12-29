@@ -49,6 +49,10 @@ if (!still) {
   }), { threshold: 0 }); // start on first pixel, so a heading is never shown and then hidden again
   document.querySelectorAll('[data-fx]').forEach((el) => seen.observe(el));
 
+  // Looping artwork only runs while it is on screen; off screen it made the whole page scroll less smoothly.
+  const loops = new IntersectionObserver((entries) => entries.forEach(({ isIntersecting, target }) => target.classList.toggle('fx-idle', !isIntersecting)));
+  document.querySelectorAll('[class*="art-"], .lm-stage, .carousel-window, .project-carousel, .project').forEach((el) => loops.observe(el));
+
   // Name only the pressed card, so no other card flies in from off screen on the next page.
   let named = [];
   addEventListener('click', (e) => {
