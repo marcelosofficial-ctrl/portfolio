@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="robots" content="noindex">
+<title>Clip</title>
+<!-- One YouTube video in YouTube's own player, for the app's clips. YouTube only plays inside a page with a real address,
+     so this is a file on the server and not text inside the app. The app calls show(), again() and slow(). -->
+<link rel="preconnect" href="https://www.youtube-nocookie.com"><link rel="preconnect" href="https://i.ytimg.com">
+<style>html,body,iframe{margin:0;border:0;width:100%;height:100%;display:block;overflow:hidden;background:#000}</style>
+<div id="w"></div>
+<script>
+var TIMES = 2; // it plays twice, then waits for you
+var player, ready = false, id = "", live = false, plays = 0;
+function tell(message) { message.id = id; message = JSON.stringify(message); window.ReactNativeWebView ? ReactNativeWebView.postMessage(message) : parent.postMessage(message, "*"); }
+// A video that is not live yet only gets ready: YouTube allows one playing video at a time, and only one you can see.
+function show(video, on) {
+  if (!/^[\w-]{11}$/.test(video)) return;
+  var fresh = video !== id; id = video; live = on;
+  if (!ready) return;
+  if (fresh) { plays = 0; player.setPlaybackRate(1); on ? player.loadVideoById(id) : player.cueVideoById(id); }
+  else on ? player.playVideo() : player.pauseVideo();
+}
+function again() { plays = 0; if (ready) { player.seekTo(0, true); player.playVideo(); } }
+function slow(on) { if (ready) player.setPlaybackRate(on ? 0.75 : 1); again(); }
+function onYouTubeIframeAPIReady() {
+  player = new YT.Player("w", {
+    host: "https://www.youtube-nocookie.com", width: "100%", height: "100%", playerVars: { playsinline: 1, rel: 0, iv_load_policy: 3, origin: location.origin },
+    events: {
+      onReady: function () { ready = true; var video = id; id = ""; if (video) show(video, live); },
+      onStateChange: function (event) {
+        if (event.data === 1 && !live) return player.pauseVideo();
+        if (event.data === 0 && live) return ++plays < TIMES ? (player.seekTo(0, true), player.playVideo()) : player.cueVideoById(id); // back to its picture, not to other videos
+        tell({ type: "state", state: event.data });
+      },
+      onError: function (event) { tell({ type: "error", code: event.data }); }
+    }
+  });
+}
+tell({ type: "ready" });
+</script>
+<script src="https://www.youtube.com/iframe_api" onerror="tell({type:'error',code:0})"></script>
+</html>

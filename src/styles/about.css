@@ -19,7 +19,8 @@
 .achievement-grid { grid-template-columns:repeat(2,1fr); }
 .achievement-grid article { min-height:260px; display:flex; flex-direction:column; }
 .achievement-grid strong { display:block; margin:44px 0 12px; font-size:1.8rem; letter-spacing:-.04em; }
-.current-focus-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+.current-focus-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+@media (max-width:1000px) { .current-focus-grid { grid-template-columns:1fr; } }
 .current-focus-grid a { min-height:290px; padding:28px; border:1px solid var(--line); background:linear-gradient(145deg,#111517,#0d1012); display:flex; flex-direction:column; transition:border-color .2s,transform .2s; }
 .current-focus-grid a:hover { border-color:#4a5256; transform:translateY(-2px); }
 .current-focus-grid span { color:#e5c96f; font-size:.72rem; letter-spacing:.07em; }
