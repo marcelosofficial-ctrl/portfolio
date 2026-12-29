@@ -370,7 +370,7 @@
   }
 
   /* Keep Selected Work close enough that a casual visitor reaches real projects quickly. */
-  main:has(.identity-hero) #work {
+  main.is-home #work {
     padding-top:62px !important;
   }
 
@@ -603,14 +603,14 @@
    -------------------------------------------------------------------------- */
 
 @media (max-width:820px) {
-  main:has(.identity-hero) .identity-main::before {
+  main.is-home .identity-main::before {
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 180' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23d6ff57' stroke-width='1'%3E%3Cpath opacity='.06' d='M0 28H720M0 68H720M0 108H720M0 148H720'/%3E%3Cpath opacity='.045' d='M88 0V180M208 0V180M328 0V180M448 0V180M568 0V180M688 0V180'/%3E%3Cpath opacity='.16' d='M0 109 C70 91 114 129 184 108 S298 78 370 106 S484 137 552 107 S654 89 720 104'/%3E%3Cpath opacity='.085' d='M0 119 C70 101 114 139 184 118 S298 88 370 116 S484 147 552 117 S654 99 720 114'/%3E%3C/g%3E%3C/svg%3E");
     background-repeat:no-repeat;
     background-size:100% 100%;
     background-position:center;
   }
 
-  main:has(.identity-hero) .identity-main::after {
+  main.is-home .identity-main::after {
     content:"" !important;
     top:52px;
     right:7%;

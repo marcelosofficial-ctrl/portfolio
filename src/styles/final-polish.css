@@ -252,17 +252,17 @@
 .identity-skills .pill:hover { background:rgba(214,255,87,.018); color:#eef0ec; }
 
 /* More breathing room before the portfolio starts, then a tighter internal rhythm. */
-main:has(.identity-hero) #work { padding-top:126px; }
-main:has(.identity-hero) .project-tier { margin-top:72px; }
-main:has(.identity-hero) .project-tier:first-of-type { margin-top:0; }
-main:has(.identity-hero) .project-tier-head { margin-bottom:26px; }
-main:has(.identity-hero) .project { transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
-main:has(.identity-hero) .project:hover {
+main.is-home #work { padding-top:126px; }
+main.is-home .project-tier { margin-top:72px; }
+main.is-home .project-tier:first-of-type { margin-top:0; }
+main.is-home .project-tier-head { margin-bottom:26px; }
+main.is-home .project { transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
+main.is-home .project:hover {
   transform:translateY(-2px);
   border-color:#424a4e;
   box-shadow:0 22px 54px rgba(0,0,0,.16);
 }
-main:has(.identity-hero) .project-state { backdrop-filter:blur(4px); }
+main.is-home .project-state { backdrop-filter:blur(4px); }
 
 /* The field note is the warm human pause, so give it more editorial breathing room. */
 .field-note { padding-top:clamp(88px,9vw,138px); padding-bottom:clamp(88px,9vw,138px); }
@@ -319,7 +319,7 @@ main:has(.identity-hero) .project-state { backdrop-filter:blur(4px); }
     margin-left:0;
   }
   .identity-name { max-width:700px; }
-  main:has(.identity-hero) #work { padding-top:100px; }
+  main.is-home #work { padding-top:100px; }
 }
 
 @media (max-width: 760px) {
@@ -338,8 +338,8 @@ main:has(.identity-hero) .project-state { backdrop-filter:blur(4px); }
   .project-snapshot::before { inset:22px 20px 62px; font-size:.56rem; }
   .project-snapshot::after { left:20px; right:20px; }
   .project-snapshot figcaption { display:grid; gap:4px; }
-  main:has(.identity-hero) #work { padding-top:84px; }
-  main:has(.identity-hero) .project-tier { margin-top:56px; }
+  main.is-home #work { padding-top:84px; }
+  main.is-home .project-tier { margin-top:56px; }
 }
 
 @media (prefers-reduced-motion:reduce) {
@@ -414,7 +414,7 @@ main:has(.identity-hero) .project-state { backdrop-filter:blur(4px); }
 /* Hero: replace the stray diagonal stroke with a restrained signal-wave motif.
    It occupies the negative space between the masthead and lab rail and fades at
    both ends so it never becomes a divider or crosses important copy. */
-main:has(.identity-hero) .identity-hero::after {
+main.is-home .identity-hero::after {
   content:"";
   position:absolute;
   z-index:-1;
@@ -461,7 +461,7 @@ main:has(.identity-hero) .identity-hero::after {
 }
 /* These paired cards keep their outer edges fixed on hover. Interaction happens
    through border, icon and internal readout changes instead of vertical movement. */
-main:has(.identity-hero) .active-project-grid > .project:hover {
+main.is-home .active-project-grid > .project:hover {
   transform:none;
   border-color:#424a4e;
   box-shadow:0 20px 50px rgba(0,0,0,.15),inset 0 1px 0 rgba(255,255,255,.012);
@@ -525,7 +525,7 @@ main:has(.identity-hero) .active-project-grid > .project:hover {
 }
 
 @media (max-width:1180px) {
-  main:has(.identity-hero) .identity-hero::after { display:none; }
+  main.is-home .identity-hero::after { display:none; }
   .active-project-grid > .project .project-title-row,
   .active-project-grid > .project > p,
   .active-project-grid > .project > .status-note:first-of-type { min-height:0; }
@@ -569,120 +569,120 @@ main:has(.identity-hero) .active-project-grid > .project:hover {
 
 /* Let the homepage breathe. The composition should feel designed before it
    feels informational. */
-main:has(.identity-hero) .identity-hero {
+main.is-home .identity-hero {
   padding-bottom: clamp(52px, 6vw, 78px);
 }
-main:has(.identity-hero) .identity-proof {
+main.is-home .identity-proof {
   border-top-color: rgba(255,255,255,.055);
   border-bottom-color: rgba(255,255,255,.055);
 }
-main:has(.identity-hero) .identity-proof > div {
+main.is-home .identity-proof > div {
   min-height: 74px;
   padding: 16px 20px;
 }
-main:has(.identity-hero) .identity-proof strong {
+main.is-home .identity-proof strong {
   letter-spacing: -.045em;
 }
 
 /* The project tier headers are labels, not competing headlines. */
-main:has(.identity-hero) .project-tier-head {
+main.is-home .project-tier-head {
   grid-template-columns: minmax(0,1fr) minmax(240px,.62fr);
   align-items:end;
   gap: 40px;
   padding-left: 2px;
 }
-main:has(.identity-hero) .project-tier-head h3 {
+main.is-home .project-tier-head h3 {
   letter-spacing: -.035em;
   font-weight: 520;
 }
-main:has(.identity-hero) .project-tier-head > p {
+main.is-home .project-tier-head > p {
   max-width: 440px;
   line-height: 1.65;
 }
 
 /* Cards use one quiet edge and one clear focal point instead of a box inside
    another box inside another box. */
-main:has(.identity-hero) .project {
+main.is-home .project {
   border-color: rgba(255,255,255,.075);
   background:
     radial-gradient(circle at 100% 0%, rgba(214,255,87,.035), transparent 34%),
     linear-gradient(145deg,#111517,#0e1113);
 }
-main:has(.identity-hero) .project::before {
+main.is-home .project::before {
   opacity: .34;
 }
-main:has(.identity-hero) .project:hover {
+main.is-home .project:hover {
   border-color: rgba(214,255,87,.22);
   box-shadow: 0 24px 64px rgba(0,0,0,.22);
 }
-main:has(.identity-hero) .project-top {
+main.is-home .project-top {
   margin-bottom: 20px;
 }
-main:has(.identity-hero) .project h3 {
+main.is-home .project h3 {
   text-wrap: balance;
 }
 
 /* Secondary copy is deliberately quieter. The case-study link remains the
    strongest action in each card. */
-main:has(.identity-hero) .project > p,
-main:has(.identity-hero) .project .status-note {
+main.is-home .project > p,
+main.is-home .project .status-note {
   color: #858e91;
 }
-main:has(.identity-hero) .project .status-note {
+main.is-home .project .status-note {
   border-left-color: rgba(214,255,87,.18);
 }
-main:has(.identity-hero) .project .text-link {
+main.is-home .project .text-link {
   margin-top: 26px;
   color: #e6e9e6;
 }
 
 /* Give the flagship project a magazine-like opening spread. */
-main:has(.identity-hero) .project-featured {
+main.is-home .project-featured {
   min-height: 470px;
 }
-main:has(.identity-hero) .project-featured .project-copy {
+main.is-home .project-featured .project-copy {
   max-width: 760px;
 }
-main:has(.identity-hero) .project-featured h3 {
+main.is-home .project-featured h3 {
   max-width: 720px;
   font-size: clamp(2.7rem, 5vw, 5.2rem);
   line-height: .94;
   letter-spacing: -.055em;
   font-weight: 500;
 }
-main:has(.identity-hero) .project-featured .status-note {
+main.is-home .project-featured .status-note {
   max-width: 610px;
 }
 
 /* Compact systems should read as a grid of instruments, not a wall of cards. */
-main:has(.identity-hero) .active-project-grid {
+main.is-home .active-project-grid {
   gap: 12px;
 }
-main:has(.identity-hero) .active-project-grid > .project {
+main.is-home .active-project-grid > .project {
   min-height: 100%;
 }
-main:has(.identity-hero) .active-build-visual {
+main.is-home .active-build-visual {
   border-color: rgba(255,255,255,.055);
   background: rgba(255,255,255,.012);
 }
-main:has(.identity-hero) .active-build-visual > div {
+main.is-home .active-build-visual > div {
   border-color: rgba(255,255,255,.055);
 }
 
 /* Keep the visual telemetry, but lower its contrast so it supports the story
    instead of becoming another headline. */
-main:has(.identity-hero) .resale-visual,
-main:has(.identity-hero) .forge-visual,
-main:has(.identity-hero) .clock-visual {
+main.is-home .resale-visual,
+main.is-home .forge-visual,
+main.is-home .clock-visual {
   border-color: rgba(255,255,255,.065);
   background-color: rgba(255,255,255,.008);
 }
 
 /* Editorial separators use the same signal language as the profile artwork. */
-main:has(.identity-hero) .project-tier + .project-tier {
+main.is-home .project-tier + .project-tier {
   position: relative;
 }
-main:has(.identity-hero) .project-tier + .project-tier::before {
+main.is-home .project-tier + .project-tier::before {
   content: "";
   display: block;
   width: 86px;
@@ -693,33 +693,33 @@ main:has(.identity-hero) .project-tier + .project-tier::before {
 }
 
 /* The closing area should feel like a destination, not another content card. */
-main:has(.identity-hero) .home-about-strip {
+main.is-home .home-about-strip {
   border-color: rgba(255,255,255,.06);
 }
-main:has(.identity-hero) .home-about-strip::before {
+main.is-home .home-about-strip::before {
   width: 86px;
   opacity: .66;
 }
-main:has(.identity-hero) .home-about-strip h3 {
+main.is-home .home-about-strip h3 {
   font-weight: 500;
 }
 
 /* Small screens: preserve the hierarchy without forcing the desktop density. */
 @media (max-width: 760px) {
-  main:has(.identity-hero) .project-tier-head {
+  main.is-home .project-tier-head {
     grid-template-columns: 1fr;
     gap: 12px;
   }
-  main:has(.identity-hero) .project-tier + .project-tier::before {
+  main.is-home .project-tier + .project-tier::before {
     margin-bottom: 48px;
   }
-  main:has(.identity-hero) .project-featured {
+  main.is-home .project-featured {
     min-height: 0;
   }
-  main:has(.identity-hero) .project-featured h3 {
+  main.is-home .project-featured h3 {
     font-size: clamp(2.45rem, 12vw, 4rem);
   }
-  main:has(.identity-hero) .identity-proof > div {
+  main.is-home .identity-proof > div {
     min-height: 0;
     padding: 14px 12px;
   }
@@ -1079,26 +1079,26 @@ main:has(.identity-hero) .home-about-strip h3 {
 
 
 /* Carousel r6: give the editorial copy and visual stage room to breathe. */
-main:has(.identity-hero) .identity-grid{
+main.is-home .identity-grid{
   grid-template-columns:minmax(0,1fr) minmax(500px,1fr);
   gap:clamp(36px,4vw,64px);
 }
-main:has(.identity-hero) .project-carousel{
+main.is-home .project-carousel{
   min-width:0;
 }
-main:has(.identity-hero) .project-carousel-window{
+main.is-home .project-carousel-window{
   min-height:560px;
 }
-main:has(.identity-hero) .project-carousel-slide{
+main.is-home .project-carousel-slide{
   grid-template-columns:minmax(0,1fr) minmax(440px,500px);
   gap:clamp(30px,4vw,64px);
   padding:32px clamp(28px,3vw,42px);
 }
-main:has(.identity-hero) .carousel-slide-copy{
+main.is-home .carousel-slide-copy{
   max-width:720px;
   overflow:visible;
 }
-main:has(.identity-hero) .carousel-slide-copy h2{
+main.is-home .carousel-slide-copy h2{
   font-size:clamp(3rem,5vw,5.4rem);
   line-height:.94;
   letter-spacing:-.055em;
@@ -1106,35 +1106,35 @@ main:has(.identity-hero) .carousel-slide-copy h2{
   word-break:normal;
   text-wrap:balance;
 }
-main:has(.identity-hero) .carousel-slide-copy p{
+main.is-home .carousel-slide-copy p{
   max-width:650px;
   font-size:clamp(.95rem,1.15vw,1.08rem);
   line-height:1.65;
 }
-main:has(.identity-hero) .carousel-visual-column{
+main.is-home .carousel-visual-column{
   width:min(100%,500px);
   justify-self:center;
 }
-main:has(.identity-hero) .carousel-visual{
+main.is-home .carousel-visual{
   width:100%;
   max-width:500px;
 }
-main:has(.identity-hero) .carousel-controls-inner,
-main:has(.identity-hero) .project-carousel-controls .carousel-timer{
+main.is-home .carousel-controls-inner,
+main.is-home .project-carousel-controls .carousel-timer{
   width:min(100%,500px);
 }
-main:has(.identity-hero) .carousel-shot{
+main.is-home .carousel-shot{
   overflow:hidden;
   background:#080b0c;
 }
-main:has(.identity-hero) .carousel-shot img{
+main.is-home .carousel-shot img{
   width:100%;
   height:100%;
   object-fit:cover!important;
   object-position:center center!important;
   background:#080b0c;
 }
-main:has(.identity-hero) .carousel-shot figcaption{
+main.is-home .carousel-shot figcaption{
   position:absolute;
   left:0;
   right:0;
@@ -1145,121 +1145,121 @@ main:has(.identity-hero) .carousel-shot figcaption{
   border-top:0;
   padding:24px 14px 10px;
 }
-main:has(.identity-hero) .easyflix-carousel-shot img{
+main.is-home .easyflix-carousel-shot img{
   object-fit:cover!important;
   object-position:center center!important;
 }
-main:has(.identity-hero) .focused-project-grid{
+main.is-home .focused-project-grid{
   display:grid!important;
   grid-template-columns:repeat(4,minmax(0,1fr))!important;
   grid-auto-flow:row!important;
   align-items:stretch!important;
   gap:16px!important;
 }
-main:has(.identity-hero) .focused-project-grid > .project{
+main.is-home .focused-project-grid > .project{
   width:auto!important;
   min-width:0!important;
   max-width:none!important;
   grid-column:auto!important;
   grid-row:auto!important;
 }
-main:has(.identity-hero) .focused-project-grid > .project h3{
+main.is-home .focused-project-grid > .project h3{
   font-size:clamp(1.45rem,1.8vw,2rem);
   line-height:1;
   overflow-wrap:anywhere;
 }
 @media(max-width:1280px){
-  main:has(.identity-hero) .identity-grid{
+  main.is-home .identity-grid{
     grid-template-columns:minmax(0,1fr) minmax(460px,1fr);
     gap:34px;
   }
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-slide{
     grid-template-columns:minmax(0,1fr) minmax(400px,460px);
     gap:28px;
   }
-  main:has(.identity-hero) .carousel-visual,
-  main:has(.identity-hero) .carousel-visual-column,
-  main:has(.identity-hero) .carousel-controls-inner,
-  main:has(.identity-hero) .project-carousel-controls .carousel-timer{
+  main.is-home .carousel-visual,
+  main.is-home .carousel-visual-column,
+  main.is-home .carousel-controls-inner,
+  main.is-home .project-carousel-controls .carousel-timer{
     width:min(100%,460px);
     max-width:460px;
   }
 }
 @media(max-width:1100px){
-  main:has(.identity-hero) .identity-grid{
+  main.is-home .identity-grid{
     grid-template-columns:1fr;
   }
-  main:has(.identity-hero) .project-carousel{
+  main.is-home .project-carousel{
     width:100%;
   }
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-slide{
     grid-template-columns:minmax(0,1fr) minmax(420px,500px);
   }
 }
 @media(max-width:900px){
-  main:has(.identity-hero) .project-carousel-window{
+  main.is-home .project-carousel-window{
     min-height:620px;
   }
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-slide{
     grid-template-columns:1fr;
     grid-template-rows:auto auto;
   }
-  main:has(.identity-hero) .carousel-visual-column{
+  main.is-home .carousel-visual-column{
     justify-self:center;
   }
 }
 @media(max-width:760px){
-  main:has(.identity-hero) .focused-project-grid{
+  main.is-home .focused-project-grid{
     grid-template-columns:1fr!important;
   }
 }
 
 /* Carousel r7: desktop readability, equal stages, and evidence-safe EasyFlix framing. */
-main:has(.identity-hero) .identity-grid{grid-template-columns:minmax(560px,.78fr) minmax(720px,1.22fr);gap:clamp(42px,4vw,72px)}
-main:has(.identity-hero) .project-carousel-window{min-height:600px}
-main:has(.identity-hero) .project-carousel-slide{grid-template-columns:minmax(0,1fr) minmax(500px,540px);gap:clamp(36px,3.5vw,58px);padding:36px clamp(30px,3vw,46px)}
-main:has(.identity-hero) .carousel-slide-copy{min-width:0;max-width:none;overflow:visible}
-main:has(.identity-hero) .carousel-slide-copy h2{max-width:100%;font-size:clamp(3.25rem,4.2vw,5.4rem);line-height:.94;letter-spacing:-.055em;overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
-main:has(.identity-hero) .carousel-slide-copy p{max-width:680px;font-size:clamp(1rem,1.05vw,1.12rem);line-height:1.62}
-main:has(.identity-hero) .carousel-visual-column{width:min(100%,540px);height:auto;justify-self:center}
-main:has(.identity-hero) .carousel-visual{width:100%;max-width:540px}
-main:has(.identity-hero) .carousel-shot{display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:stretch;aspect-ratio:1;background:#080b0c}
-main:has(.identity-hero) .carousel-shot img,main:has(.identity-hero) .easyflix-carousel-shot img{display:block;width:100%;height:100%;min-height:0!important;object-fit:contain!important;object-position:center center!important;background:#080b0c;filter:none!important}
-main:has(.identity-hero) .carousel-shot figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 14px 10px;min-height:38px;background:linear-gradient(180deg,transparent,rgba(5,8,9,.95) 34%);border-top:0}
-main:has(.identity-hero) .carousel-controls-inner,main:has(.identity-hero) .project-carousel-controls .carousel-timer{width:min(100%,540px)}
-main:has(.identity-hero) .focused-project-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:1fr!important;align-items:stretch!important;gap:16px!important}
-main:has(.identity-hero) .focused-project-grid > .project{min-width:0!important;width:auto!important;max-width:none!important;height:100%!important;min-height:0!important;grid-column:auto!important;grid-row:auto!important;display:flex!important;flex-direction:column!important}
-main:has(.identity-hero) .focused-project-grid > .project h3{font-size:clamp(1.45rem,1.65vw,1.95rem);line-height:1;overflow-wrap:normal!important;word-break:normal!important;hyphens:none}
-main:has(.identity-hero) .focused-project-grid > .project p{max-width:none}
-main:has(.identity-hero) .focused-project-grid > .project .text-link{margin-top:auto}
-main:has(.identity-hero) .revdev-icon-stage{min-height:0;height:170px;margin:0 0 12px;display:grid;place-items:center;overflow:hidden}
-main:has(.identity-hero) .revdev-icon-stage img{width:136px;height:136px;max-width:136px;max-height:136px;object-fit:contain;border-radius:18%;clip-path:none;filter:drop-shadow(0 0 8px rgba(214,255,87,.42)) drop-shadow(0 0 22px rgba(214,255,87,.20))}
+main.is-home .identity-grid{grid-template-columns:minmax(560px,.78fr) minmax(720px,1.22fr);gap:clamp(42px,4vw,72px)}
+main.is-home .project-carousel-window{min-height:600px}
+main.is-home .project-carousel-slide{grid-template-columns:minmax(0,1fr) minmax(500px,540px);gap:clamp(36px,3.5vw,58px);padding:36px clamp(30px,3vw,46px)}
+main.is-home .carousel-slide-copy{min-width:0;max-width:none;overflow:visible}
+main.is-home .carousel-slide-copy h2{max-width:100%;font-size:clamp(3.25rem,4.2vw,5.4rem);line-height:.94;letter-spacing:-.055em;overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
+main.is-home .carousel-slide-copy p{max-width:680px;font-size:clamp(1rem,1.05vw,1.12rem);line-height:1.62}
+main.is-home .carousel-visual-column{width:min(100%,540px);height:auto;justify-self:center}
+main.is-home .carousel-visual{width:100%;max-width:540px}
+main.is-home .carousel-shot{display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:stretch;aspect-ratio:1;background:#080b0c}
+main.is-home .carousel-shot img,main.is-home .easyflix-carousel-shot img{display:block;width:100%;height:100%;min-height:0!important;object-fit:contain!important;object-position:center center!important;background:#080b0c;filter:none!important}
+main.is-home .carousel-shot figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 14px 10px;min-height:38px;background:linear-gradient(180deg,transparent,rgba(5,8,9,.95) 34%);border-top:0}
+main.is-home .carousel-controls-inner,main.is-home .project-carousel-controls .carousel-timer{width:min(100%,540px)}
+main.is-home .focused-project-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:1fr!important;align-items:stretch!important;gap:16px!important}
+main.is-home .focused-project-grid > .project{min-width:0!important;width:auto!important;max-width:none!important;height:100%!important;min-height:0!important;grid-column:auto!important;grid-row:auto!important;display:flex!important;flex-direction:column!important}
+main.is-home .focused-project-grid > .project h3{font-size:clamp(1.45rem,1.65vw,1.95rem);line-height:1;overflow-wrap:normal!important;word-break:normal!important;hyphens:none}
+main.is-home .focused-project-grid > .project p{max-width:none}
+main.is-home .focused-project-grid > .project .text-link{margin-top:auto}
+main.is-home .revdev-icon-stage{min-height:0;height:170px;margin:0 0 12px;display:grid;place-items:center;overflow:hidden}
+main.is-home .revdev-icon-stage img{width:136px;height:136px;max-width:136px;max-height:136px;object-fit:contain;border-radius:18%;clip-path:none;filter:drop-shadow(0 0 8px rgba(214,255,87,.42)) drop-shadow(0 0 22px rgba(214,255,87,.20))}
 @media(max-width:1400px){
-  main:has(.identity-hero) .identity-grid{grid-template-columns:1fr;gap:32px}
-  main:has(.identity-hero) .project-carousel-slide{grid-template-columns:minmax(0,1fr) minmax(500px,560px)}
-  main:has(.identity-hero) .carousel-visual,main:has(.identity-hero) .carousel-visual-column,main:has(.identity-hero) .carousel-controls-inner,main:has(.identity-hero) .project-carousel-controls .carousel-timer{width:min(100%,560px);max-width:560px}
+  main.is-home .identity-grid{grid-template-columns:1fr;gap:32px}
+  main.is-home .project-carousel-slide{grid-template-columns:minmax(0,1fr) minmax(500px,560px)}
+  main.is-home .carousel-visual,main.is-home .carousel-visual-column,main.is-home .carousel-controls-inner,main.is-home .project-carousel-controls .carousel-timer{width:min(100%,560px);max-width:560px}
 }
 @media(max-width:1100px){
-  main:has(.identity-hero) .project-carousel-slide{grid-template-columns:minmax(0,1fr) minmax(420px,500px)}
-  main:has(.identity-hero) .carousel-visual,main:has(.identity-hero) .carousel-visual-column,main:has(.identity-hero) .carousel-controls-inner,main:has(.identity-hero) .project-carousel-controls .carousel-timer{width:min(100%,500px);max-width:500px}
-  main:has(.identity-hero) .focused-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  main.is-home .project-carousel-slide{grid-template-columns:minmax(0,1fr) minmax(420px,500px)}
+  main.is-home .carousel-visual,main.is-home .carousel-visual-column,main.is-home .carousel-controls-inner,main.is-home .project-carousel-controls .carousel-timer{width:min(100%,500px);max-width:500px}
+  main.is-home .focused-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
 @media(max-width:900px){
-  main:has(.identity-hero) .project-carousel-window{min-height:650px}
-  main:has(.identity-hero) .project-carousel-slide{grid-template-columns:1fr;grid-template-rows:auto auto;gap:28px}
-  main:has(.identity-hero) .carousel-visual-column{justify-self:center}
+  main.is-home .project-carousel-window{min-height:650px}
+  main.is-home .project-carousel-slide{grid-template-columns:1fr;grid-template-rows:auto auto;gap:28px}
+  main.is-home .carousel-visual-column{justify-self:center}
 }
-@media(max-width:760px){main:has(.identity-hero) .focused-project-grid{grid-template-columns:1fr!important}}
+@media(max-width:760px){main.is-home .focused-project-grid{grid-template-columns:1fr!important}}
 
 
 /* r8: preserve the complete 16:9 EasyFlix capture while making its square stage feel intentionally filled. */
-main:has(.identity-hero) .easyflix-carousel-shot{
+main.is-home .easyflix-carousel-shot{
   position:relative;
   isolation:isolate;
   overflow:hidden;
   background:#080b0c;
 }
-main:has(.identity-hero) .easyflix-carousel-shot::before{
+main.is-home .easyflix-carousel-shot::before{
   content:"";
   position:absolute;
   inset:-18px;
@@ -1271,7 +1271,7 @@ main:has(.identity-hero) .easyflix-carousel-shot::before{
   opacity:.58;
   transform:scale(1.04);
 }
-main:has(.identity-hero) .easyflix-carousel-shot img{
+main.is-home .easyflix-carousel-shot img{
   position:relative;
   z-index:1;
   display:block;
@@ -1281,8 +1281,8 @@ main:has(.identity-hero) .easyflix-carousel-shot img{
   object-position:center center!important;
   background:transparent!important;
 }
-main:has(.identity-hero) .easyflix-carousel-shot figcaption{z-index:2}
-main:has(.identity-hero) .revdev-mark-pending{display:none!important}
+main.is-home .easyflix-carousel-shot figcaption{z-index:2}
+main.is-home .revdev-mark-pending{display:none!important}
 
 
 /* --------------------------------------------------------------------------
@@ -1295,21 +1295,21 @@ main:has(.identity-hero) .revdev-mark-pending{display:none!important}
    outer geometry.
    -------------------------------------------------------------------------- */
 
-main:has(.identity-hero) .project-carousel-window{
+main.is-home .project-carousel-window{
   height:600px!important;
   min-height:600px!important;
   max-height:600px!important;
 }
-main:has(.identity-hero) .project-carousel-slide{
+main.is-home .project-carousel-slide{
   height:600px!important;
   min-height:600px!important;
   max-height:600px!important;
   box-sizing:border-box;
 }
-main:has(.identity-hero) .project-carousel-slide .carousel-visual-column{
+main.is-home .project-carousel-slide .carousel-visual-column{
   min-height:0;
 }
-main:has(.identity-hero) .project-carousel-slide .carousel-visual{
+main.is-home .project-carousel-slide .carousel-visual{
   flex:none;
   width:min(100%,540px);
   height:540px;
@@ -1317,13 +1317,13 @@ main:has(.identity-hero) .project-carousel-slide .carousel-visual{
   max-height:540px;
   aspect-ratio:1/1;
 }
-main:has(.identity-hero) .project-carousel-slide .carousel-shot{
+main.is-home .project-carousel-slide .carousel-shot{
   height:540px;
   max-height:540px;
 }
 
 /* Special full-width composition for the four focused projects. */
-main:has(.identity-hero) .carousel-small-projects-slide{
+main.is-home .carousel-small-projects-slide{
   display:flex!important;
   flex-direction:column!important;
   justify-content:center!important;
@@ -1331,30 +1331,30 @@ main:has(.identity-hero) .carousel-small-projects-slide{
   padding:34px clamp(30px,3vw,46px)!important;
   overflow:hidden!important;
 }
-main:has(.identity-hero) .carousel-small-header{
+main.is-home .carousel-small-header{
   display:flex;
   align-items:flex-end;
   justify-content:space-between;
   gap:28px;
   min-width:0;
 }
-main:has(.identity-hero) .carousel-small-header h2{
+main.is-home .carousel-small-header h2{
   margin:10px 0 8px;
   font-size:clamp(2.8rem,4vw,4.8rem);
   line-height:.94;
   letter-spacing:-.055em;
 }
-main:has(.identity-hero) .carousel-small-header p{
+main.is-home .carousel-small-header p{
   max-width:720px;
   margin:0;
   color:#a5ada9;
   line-height:1.55;
 }
-main:has(.identity-hero) .carousel-small-header > .carousel-link{
+main.is-home .carousel-small-header > .carousel-link{
   flex:none;
   align-self:flex-end;
 }
-main:has(.identity-hero) .carousel-small-grid{
+main.is-home .carousel-small-grid{
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
   gap:14px;
@@ -1362,7 +1362,7 @@ main:has(.identity-hero) .carousel-small-grid{
   flex:1;
   min-height:0;
 }
-main:has(.identity-hero) .carousel-small-card{
+main.is-home .carousel-small-card{
   min-width:0;
   min-height:0;
   display:flex;
@@ -1377,20 +1377,20 @@ main:has(.identity-hero) .carousel-small-card{
   text-decoration:none;
   transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease;
 }
-main:has(.identity-hero) .carousel-small-card:hover,
-main:has(.identity-hero) .carousel-small-card:focus-visible{
+main.is-home .carousel-small-card:hover,
+main.is-home .carousel-small-card:focus-visible{
   border-color:rgba(214,255,87,.28);
   transform:translateY(-3px);
   box-shadow:0 18px 40px rgba(0,0,0,.18);
   outline:none;
 }
-main:has(.identity-hero) .carousel-small-card .eyebrow{
+main.is-home .carousel-small-card .eyebrow{
   color:#687276;
   min-height:2.4em;
   display:block;
   line-height:1.2;
 }
-main:has(.identity-hero) .carousel-small-card h3{
+main.is-home .carousel-small-card h3{
   margin:14px 0 10px;
   font-size:clamp(1.15rem,1.45vw,1.55rem);
   line-height:1.05;
@@ -1399,23 +1399,23 @@ main:has(.identity-hero) .carousel-small-card h3{
   overflow-wrap:anywhere;
   word-break:normal;
 }
-main:has(.identity-hero) .carousel-small-card p{
+main.is-home .carousel-small-card p{
   margin:0;
   color:#919a97;
   line-height:1.48;
   font-size:.84rem;
 }
-main:has(.identity-hero) .carousel-small-meta{
+main.is-home .carousel-small-meta{
   margin-top:auto;
   padding-top:18px;
   color:var(--accent);
   font-size:.53rem;
   letter-spacing:.11em;
 }
-main:has(.identity-hero) .carousel-small-projects-slide .project-top{
+main.is-home .carousel-small-projects-slide .project-top{
   margin:0;
 }
-main:has(.identity-hero) .carousel-small-projects-slide .project-state{
+main.is-home .carousel-small-projects-slide .project-state{
   white-space:nowrap;
 }
 
@@ -1423,85 +1423,85 @@ main:has(.identity-hero) .carousel-small-projects-slide .project-state{
     desktop widths. Grid items are explicitly shrinkable, then the composition
     stacks before the copy becomes narrow enough to visually collide with the
     square stage. */
-main:has(.identity-hero) .carousel-slide-copy{
+main.is-home .carousel-slide-copy{
   min-width:0;
   max-width:100%;
 }
-main:has(.identity-hero) .carousel-visual-column{
+main.is-home .carousel-visual-column{
   position:relative;
   z-index:1;
   min-width:0;
 }
 @media(max-width:1000px){
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-slide{
     grid-template-columns:1fr;
     grid-template-rows:auto auto;
     gap:24px;
   }
-  main:has(.identity-hero) .carousel-slide-copy{
+  main.is-home .carousel-slide-copy{
     max-width:760px;
   }
-  main:has(.identity-hero) .carousel-visual-column{
+  main.is-home .carousel-visual-column{
     justify-self:center;
   }
 }
 
 @media(max-width:1400px){
-  main:has(.identity-hero) .project-carousel-window,
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-window,
+  main.is-home .project-carousel-slide{
     height:600px!important;
     min-height:600px!important;
     max-height:600px!important;
   }
 }
 @media(max-width:1100px){
-  main:has(.identity-hero) .project-carousel-window,
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-window,
+  main.is-home .project-carousel-slide{
     height:650px!important;
     min-height:650px!important;
     max-height:650px!important;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-visual,
-  main:has(.identity-hero) .project-carousel-slide .carousel-shot{
+  main.is-home .project-carousel-slide .carousel-visual,
+  main.is-home .project-carousel-slide .carousel-shot{
     width:min(100%,500px);
     height:500px;
     max-height:500px;
   }
-  main:has(.identity-hero) .carousel-small-grid{
+  main.is-home .carousel-small-grid{
     grid-template-columns:repeat(2,minmax(0,1fr));
   }
 }
 @media(max-width:900px){
-  main:has(.identity-hero) .project-carousel-window,
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-window,
+  main.is-home .project-carousel-slide{
     height:700px!important;
     min-height:700px!important;
     max-height:700px!important;
   }
-  main:has(.identity-hero) .carousel-small-projects-slide{
+  main.is-home .carousel-small-projects-slide{
     justify-content:flex-start!important;
   }
-  main:has(.identity-hero) .carousel-small-header{
+  main.is-home .carousel-small-header{
     display:block;
   }
-  main:has(.identity-hero) .carousel-small-header > .carousel-link{
+  main.is-home .carousel-small-header > .carousel-link{
     display:inline-block;
     margin-top:12px;
   }
 }
 @media(max-width:760px){
-  main:has(.identity-hero) .project-carousel-window,
-  main:has(.identity-hero) .project-carousel-slide{
+  main.is-home .project-carousel-window,
+  main.is-home .project-carousel-slide{
     height:760px!important;
     min-height:760px!important;
     max-height:760px!important;
   }
-  main:has(.identity-hero) .carousel-small-grid{
+  main.is-home .carousel-small-grid{
     grid-template-columns:1fr;
     overflow:auto;
     padding-right:4px;
   }
-  main:has(.identity-hero) .carousel-small-card{
+  main.is-home .carousel-small-card{
     min-height:126px;
   }
 }
@@ -1510,12 +1510,12 @@ main:has(.identity-hero) .carousel-visual-column{
 /* Explicit carousel rotation control: WAI guidance recommends a user-visible
    stop/start control for auto-rotating carousels. Keep it compact so it reads
    as a utility control rather than competing with the slide content. */
-main:has(.identity-hero) .carousel-controls-inner{
+main.is-home .carousel-controls-inner{
   display:flex;
   align-items:center;
   gap:10px;
 }
-main:has(.identity-hero) .carousel-rotation-toggle{
+main.is-home .carousel-rotation-toggle{
   flex:none;
   min-width:58px;
   height:32px;
@@ -1529,25 +1529,25 @@ main:has(.identity-hero) .carousel-rotation-toggle{
   cursor:pointer;
   transition:border-color .18s ease,color .18s ease,background .18s ease;
 }
-main:has(.identity-hero) .carousel-rotation-toggle:hover,
-main:has(.identity-hero) .carousel-rotation-toggle:focus-visible{
+main.is-home .carousel-rotation-toggle:hover,
+main.is-home .carousel-rotation-toggle:focus-visible{
   border-color:rgba(214,255,87,.34);
   color:var(--accent);
   background:rgba(20,25,27,.92);
   outline:none;
 }
 @media(max-width:760px){
-  main:has(.identity-hero) .carousel-controls-inner{
+  main.is-home .carousel-controls-inner{
     gap:7px;
   }
-  main:has(.identity-hero) .carousel-rotation-toggle{
+  main.is-home .carousel-rotation-toggle{
     min-width:54px;
   }
 }
 
 
 /* Screen-reader announcement channel for user-selected carousel slides. */
-main:has(.identity-hero) .carousel-live{
+main.is-home .carousel-live{
   position:absolute;
   width:1px;
   height:1px;
@@ -1625,21 +1625,21 @@ html[lang="ja"] .carousel-small-card p{
   .button:hover::after,
   .button:focus-visible::after{left:150%}
 
-  main:has(.identity-hero) .project{
+  main.is-home .project{
     transition:
       transform .32s cubic-bezier(.22,.7,.2,1),
       border-color .25s ease,
       box-shadow .32s ease,
       background .25s ease;
   }
-  main:has(.identity-hero) .project:hover{
+  main.is-home .project:hover{
     transform:translateY(-4px);
     box-shadow:0 26px 70px rgba(0,0,0,.17);
   }
-  main:has(.identity-hero) .project-carousel-slide.is-active .carousel-slide-copy{
+  main.is-home .project-carousel-slide.is-active .carousel-slide-copy{
     animation:portfolio-copy-in .48s cubic-bezier(.22,.7,.2,1) both;
   }
-  main:has(.identity-hero) .project-carousel-slide.is-active .carousel-visual-column{
+  main.is-home .project-carousel-slide.is-active .carousel-visual-column{
     animation:portfolio-visual-in .52s cubic-bezier(.22,.7,.2,1) both;
   }
   @keyframes portfolio-copy-in{
@@ -1653,23 +1653,23 @@ html[lang="ja"] .carousel-small-card p{
 }
 @media (prefers-reduced-motion:reduce){
   .button::after{display:none!important}
-  main:has(.identity-hero) .project{
+  main.is-home .project{
     transition:none!important;
   }
-  main:has(.identity-hero) .project-carousel-slide.is-active .carousel-slide-copy,
-  main:has(.identity-hero) .project-carousel-slide.is-active .carousel-visual-column{
+  main.is-home .project-carousel-slide.is-active .carousel-slide-copy,
+  main.is-home .project-carousel-slide.is-active .carousel-visual-column{
     animation:none!important;
   }
 }
 
 /* Japanese hero cards need slightly more breathing room for mixed kana/Latin labels. */
 @media (min-width:981px){
-  html[lang="ja"] main:has(.identity-hero) .active-project-grid > .project{
+  html[lang="ja"] main.is-home .active-project-grid > .project{
     min-height:760px;
   }
 }
 @media (max-width:980px){
-  html[lang="ja"] main:has(.identity-hero) .active-project-grid > .project{
+  html[lang="ja"] main.is-home .active-project-grid > .project{
     min-height:0;
   }
 }
@@ -1751,28 +1751,6 @@ body{
   font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,ui-sans-serif,system-ui,"Segoe UI",sans-serif;
 }
 
-@view-transition{
-  navigation:auto;
-}
-
-::view-transition-group(root){
-  animation-duration:.32s;
-  animation-timing-function:var(--ease-ui);
-}
-::view-transition-old(root){
-  animation:portfolio-page-out .20s var(--ease-ui) both;
-}
-::view-transition-new(root){
-  animation:portfolio-page-in .32s var(--ease-spring) both;
-}
-@keyframes portfolio-page-out{
-  to{opacity:0;transform:translateY(-3px) scale(.998)}
-}
-@keyframes portfolio-page-in{
-  from{opacity:0;transform:translateY(5px) scale(.998)}
-  to{opacity:1;transform:none}
-}
-
 .site-shell{
   background:rgba(11,13,14,.72);
   border-bottom-color:rgba(255,255,255,.065);
@@ -1826,7 +1804,7 @@ body{
 }
 
 @media (hover:hover) and (pointer:fine){
-  main:has(.identity-hero) .project{
+  main.is-home .project{
     transform:translateZ(0);
     transition:
       transform .30s var(--ease-ui),
@@ -1834,7 +1812,7 @@ body{
       box-shadow .30s ease,
       background .24s ease;
   }
-  main:has(.identity-hero) .project:hover{
+  main.is-home .project:hover{
     transform:translate3d(0,-2px,0);
     box-shadow:0 20px 54px rgba(0,0,0,.18);
   }
@@ -1862,48 +1840,48 @@ body{
   transform:scale(.997);
 }
 
-main:has(.identity-hero) .project-carousel-window{
+main.is-home .project-carousel-window{
   border-radius:22px;
   box-shadow:0 34px 92px rgba(0,0,0,.22);
 }
-main:has(.identity-hero) .project-carousel-slide{
+main.is-home .project-carousel-slide{
   transform:translate3d(8px,0,0) scale(.992);
   transition:
     opacity .38s ease,
     transform .50s var(--ease-spring),
     visibility .38s;
 }
-main:has(.identity-hero) .project-carousel-slide.is-active{
+main.is-home .project-carousel-slide.is-active{
   transform:none;
 }
-main:has(.identity-hero) .carousel-visual{
+main.is-home .carousel-visual{
   border-radius:18px;
   overflow:hidden;
 }
-main:has(.identity-hero) .carousel-shot img{
+main.is-home .carousel-shot img{
   transition:transform .65s var(--ease-spring),filter .35s ease;
 }
 @media (hover:hover) and (pointer:fine){
-  main:has(.identity-hero) .carousel-shot:hover img{
+  main.is-home .carousel-shot:hover img{
     transform:scale(1.008);
   }
 }
-main:has(.identity-hero) .carousel-controls-inner{
+main.is-home .carousel-controls-inner{
   gap:12px;
 }
-main:has(.identity-hero) .carousel-arrow,
-main:has(.identity-hero) .carousel-rotation-toggle{
+main.is-home .carousel-arrow,
+main.is-home .carousel-rotation-toggle{
   transition:
     transform .20s var(--ease-ui),
     border-color .20s ease,
     background .20s ease,
     color .20s ease;
 }
-main:has(.identity-hero) .carousel-arrow:hover,
-main:has(.identity-hero) .carousel-rotation-toggle:hover{
+main.is-home .carousel-arrow:hover,
+main.is-home .carousel-rotation-toggle:hover{
   transform:translateY(-1px);
 }
-main:has(.identity-hero) .carousel-shot img{
+main.is-home .carousel-shot img{
   aspect-ratio:2047/1151;
 }
 
@@ -1961,8 +1939,8 @@ main:has(.identity-hero) .carousel-shot img{
   display:none;
 }
 
-main:has(.identity-hero) .project-carousel-slide.is-active .carousel-slide-copy,
-main:has(.identity-hero) .project-carousel-slide.is-active .carousel-visual-column{
+main.is-home .project-carousel-slide.is-active .carousel-slide-copy,
+main.is-home .project-carousel-slide.is-active .carousel-visual-column{
   animation:none;
 }
 
@@ -1986,12 +1964,12 @@ main:has(.identity-hero) .project-carousel-slide.is-active .carousel-visual-colu
 
 /* CrashScope — diagnostic ruler / measurement language. */
 .crashscope-carousel-visual,
-main:has(.identity-hero) .crashscope-visual{
+main.is-home .crashscope-visual{
   position:relative;
   isolation:isolate;
 }
 .crashscope-carousel-visual::after,
-main:has(.identity-hero) .crashscope-visual::after{
+main.is-home .crashscope-visual::after{
   content:"";
   position:absolute;
   top:0;
@@ -2043,11 +2021,11 @@ main:has(.identity-hero) .crashscope-visual::after{
 .easyflix-carousel-shot::before{right:10px;left:auto;}
 
 /* RevDev — queue/mission/result rail. */
-main:has(.identity-hero) .revdev-visual{
+main.is-home .revdev-visual{
   position:relative;
   isolation:isolate;
 }
-main:has(.identity-hero) .revdev-visual::before{
+main.is-home .revdev-visual::before{
   content:"QUEUE  →  MISSION  →  RESULT";
   position:absolute;
   top:12px;
@@ -2056,7 +2034,7 @@ main:has(.identity-hero) .revdev-visual::before{
   font:500 .43rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   letter-spacing:.10em;
 }
-main:has(.identity-hero) .revdev-visual .revdev-track:first-of-type{
+main.is-home .revdev-visual .revdev-track:first-of-type{
   margin-top:20px;
 }
 
@@ -2213,66 +2191,66 @@ main:has(.identity-hero) .revdev-visual .revdev-track:first-of-type{
 /* Micro-interaction language: the object under the pointer subtly opens up,
    while the outer card stays anchored. */
 @media (hover:hover) and (pointer:fine){
-  main:has(.identity-hero) .project{
+  main.is-home .project{
     transform:translateZ(0);
   }
-  main:has(.identity-hero) .project:hover .priority-visual,
-  main:has(.identity-hero) .project:hover .resale-visual,
-  main:has(.identity-hero) .project:hover .forge-visual,
-  main:has(.identity-hero) .project:hover .priority-screenshot,
-  main:has(.identity-hero) .project:hover .project-snapshot{
+  main.is-home .project:hover .priority-visual,
+  main.is-home .project:hover .resale-visual,
+  main.is-home .project:hover .forge-visual,
+  main.is-home .project:hover .priority-screenshot,
+  main.is-home .project:hover .project-snapshot{
     transform:scale(1.008);
   }
-  main:has(.identity-hero) .priority-visual,
-  main:has(.identity-hero) .resale-visual,
-  main:has(.identity-hero) .forge-visual,
-  main:has(.identity-hero) .priority-screenshot,
-  main:has(.identity-hero) .project-snapshot{
+  main.is-home .priority-visual,
+  main.is-home .resale-visual,
+  main.is-home .forge-visual,
+  main.is-home .priority-screenshot,
+  main.is-home .project-snapshot{
     transition:transform .42s var(--ease-spring),border-color .28s ease,box-shadow .42s ease;
   }
-  main:has(.identity-hero) .project:hover .text-link{
+  main.is-home .project:hover .text-link{
     letter-spacing:.012em;
   }
-  main:has(.identity-hero) .text-link{
+  main.is-home .text-link{
     transition:letter-spacing .28s var(--ease-ui),color .22s ease;
   }
-  main:has(.identity-hero) .identity-skills .pill{
+  main.is-home .identity-skills .pill{
     transition:transform .25s var(--ease-ui),border-color .22s ease,background .22s ease;
   }
-  main:has(.identity-hero) .identity-skills .pill:hover{
+  main.is-home .identity-skills .pill:hover{
     transform:translateY(-2px);
     border-color:rgba(214,255,87,.24);
   }
 }
 
 /* Retro headline is intentionally editorial, not dominant. */
-main:has(.identity-hero) .retro-carousel-slide .carousel-slide-copy h2{
+main.is-home .retro-carousel-slide .carousel-slide-copy h2{
   max-width:560px;
   font-size:clamp(2.05rem,3.55vw,3.35rem);
   line-height:.96;
   letter-spacing:-.052em;
 }
-main:has(.identity-hero) .retro-carousel-slide .carousel-slide-copy p{
+main.is-home .retro-carousel-slide .carousel-slide-copy p{
   max-width:520px;
 }
-main:has(.identity-hero) .retro-carousel-slide .carousel-visual-column{
+main.is-home .retro-carousel-slide .carousel-visual-column{
   min-width:0;
 }
-main:has(.identity-hero) .retro-carousel-slide .carousel-console{
+main.is-home .retro-carousel-slide .carousel-console{
   min-height:0;
 }
 
 /* Keep all carousel content inside its fixed visual boundary. */
-main:has(.identity-hero) .project-carousel-slide .carousel-slide-copy,
-main:has(.identity-hero) .project-carousel-slide .carousel-visual-column{
+main.is-home .project-carousel-slide .carousel-slide-copy,
+main.is-home .project-carousel-slide .carousel-visual-column{
   min-width:0;
 }
-main:has(.identity-hero) .project-carousel-slide h2,
-main:has(.identity-hero) .project-carousel-slide p{
+main.is-home .project-carousel-slide h2,
+main.is-home .project-carousel-slide p{
   overflow-wrap:anywhere;
 }
 @media (max-width:1100px){
-  main:has(.identity-hero) .retro-carousel-slide .carousel-slide-copy h2{
+  main.is-home .retro-carousel-slide .carousel-slide-copy h2{
     font-size:clamp(1.9rem,5.3vw,3rem);
   }
 }
@@ -2285,11 +2263,11 @@ main:has(.identity-hero) .project-carousel-slide p{
   }
 }
 @media (prefers-reduced-motion:reduce){
-  main:has(.identity-hero) .priority-visual,
-  main:has(.identity-hero) .resale-visual,
-  main:has(.identity-hero) .forge-visual,
-  main:has(.identity-hero) .priority-screenshot,
-  main:has(.identity-hero) .project-snapshot{
+  main.is-home .priority-visual,
+  main.is-home .resale-visual,
+  main.is-home .forge-visual,
+  main.is-home .priority-screenshot,
+  main.is-home .project-snapshot{
     transition:none!important;
   }
 }
@@ -2483,21 +2461,21 @@ main:has(.identity-hero) .project-carousel-slide p{
 /* Unit 9 QA fixes: keep the desktop identity/carousel composition inside the
    existing content grid, and give the role line a deliberate mobile scale. */
 @media (min-width:1101px) {
-  main:has(.identity-hero) .identity-grid {
+  main.is-home .identity-grid {
     grid-template-columns: minmax(0,.98fr) minmax(0,1.02fr);
     gap: clamp(28px,3vw,42px);
   }
-  main:has(.identity-hero) .project-carousel-slide {
+  main.is-home .project-carousel-slide {
     grid-template-columns: minmax(0,1.05fr) minmax(220px,.95fr);
     gap: clamp(20px,2vw,28px);
     padding: 30px;
   }
-  main:has(.identity-hero) .carousel-slide-copy h2 {
+  main.is-home .carousel-slide-copy h2 {
     font-size: clamp(2.25rem,3vw,2.9rem);
     line-height: .98;
   }
-  main:has(.identity-hero) .carousel-visual-column,
-  main:has(.identity-hero) .carousel-visual {
+  main.is-home .carousel-visual-column,
+  main.is-home .carousel-visual {
     width: 100%;
     max-width: 300px;
     min-width: 0;
@@ -2530,27 +2508,27 @@ main:has(.identity-hero) .project-carousel-slide p{
 /* Unit 9: widen the evidence row without sacrificing copy or product imagery.
    The facts belong to the whole carousel panel, not just the screenshot column. */
 @media (min-width:1101px) {
-  main:has(.identity-hero) .project-carousel-slide {
+  main.is-home .project-carousel-slide {
     padding-bottom: 116px;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-slide-copy .project-top {
+  main.is-home .project-carousel-slide .carousel-slide-copy .project-top {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 9px;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-slide-copy .project-state {
+  main.is-home .project-carousel-slide .carousel-slide-copy .project-state {
     max-width: 100%;
     white-space: normal;
     text-align: left;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-visual-column {
+  main.is-home .project-carousel-slide .carousel-visual-column {
     position: static;
     align-self: center;
     height: auto;
     padding: 0;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-facts {
+  main.is-home .project-carousel-slide .carousel-facts {
     position: absolute;
     left: 30px;
     right: 30px;
@@ -2559,18 +2537,18 @@ main:has(.identity-hero) .project-carousel-slide p{
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-facts > div {
+  main.is-home .project-carousel-slide .carousel-facts > div {
     min-width: 0;
     padding: 13px 14px 11px;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-facts b {
+  main.is-home .project-carousel-slide .carousel-facts b {
     display: block;
     font-size: 1.1rem;
     line-height: 1.05;
     white-space: nowrap;
     overflow-wrap: normal;
   }
-  main:has(.identity-hero) .project-carousel-slide .carousel-facts span {
+  main.is-home .project-carousel-slide .carousel-facts span {
     font-size: .48rem;
     line-height: 1.35;
   }
@@ -2580,28 +2558,28 @@ main:has(.identity-hero) .project-carousel-slide p{
 /* Unit 9: give the long Retro title and the four-project slide enough editorial
    space at medium desktop widths. The large-desktop four-card row is retained. */
 @media (min-width:1101px) and (max-width:1599px) {
-  main:has(.identity-hero) .retro-carousel-slide .carousel-slide-copy h2 {
+  main.is-home .retro-carousel-slide .carousel-slide-copy h2 {
     font-size: clamp(1.85rem, 2.15vw, 2.15rem);
     line-height: .98;
     letter-spacing: -.045em;
   }
-  main:has(.identity-hero) .carousel-small-projects-slide {
+  main.is-home .carousel-small-projects-slide {
     gap: 16px !important;
     padding: 28px !important;
   }
-  main:has(.identity-hero) .carousel-small-grid {
+  main.is-home .carousel-small-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
-  main:has(.identity-hero) .carousel-small-card {
+  main.is-home .carousel-small-card {
     padding: 13px 15px;
   }
-  main:has(.identity-hero) .carousel-small-card .eyebrow {
+  main.is-home .carousel-small-card .eyebrow {
     min-height: 1.35em;
     font-size: .48rem;
   }
-  main:has(.identity-hero) .carousel-small-card h3 {
+  main.is-home .carousel-small-card h3 {
     margin: 7px 0 5px;
     font-size: 1.18rem;
     line-height: 1.05;
@@ -2610,11 +2588,11 @@ main:has(.identity-hero) .project-carousel-slide p{
     word-break: normal;
     hyphens: none;
   }
-  main:has(.identity-hero) .carousel-small-card p {
+  main.is-home .carousel-small-card p {
     font-size: .78rem;
     line-height: 1.38;
   }
-  main:has(.identity-hero) .carousel-small-meta {
+  main.is-home .carousel-small-meta {
     padding-top: 8px;
     font-size: .48rem;
   }
@@ -2625,62 +2603,62 @@ main:has(.identity-hero) .project-carousel-slide p{
    miniature case-study page. Preserve the real project names and status;
    remove tiny decorative motifs here so the four cards can breathe. */
 @media (min-width:1101px) and (max-width:2399px) {
-  main:has(.identity-hero) .carousel-small-projects-slide {
+  main.is-home .carousel-small-projects-slide {
     justify-content: flex-start !important;
     gap: 13px !important;
     padding: 24px !important;
   }
-  main:has(.identity-hero) .carousel-small-header {
+  main.is-home .carousel-small-header {
     display: grid;
     grid-template-columns: minmax(0,1fr);
     gap: 8px;
     align-items: start;
   }
-  main:has(.identity-hero) .carousel-small-projects-slide .project-top {
+  main.is-home .carousel-small-projects-slide .project-top {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
     gap: 6px 10px;
   }
-  main:has(.identity-hero) .carousel-small-projects-slide .project-state {
+  main.is-home .carousel-small-projects-slide .project-state {
     max-width: 100%;
     white-space: normal;
     font-size: .45rem;
     line-height: 1.25;
     text-align: left;
   }
-  main:has(.identity-hero) .carousel-small-header h2 {
+  main.is-home .carousel-small-header h2 {
     margin: 5px 0 5px;
     font-size: clamp(2.2rem,2.8vw,2.65rem);
     line-height: .98;
   }
-  main:has(.identity-hero) .carousel-small-header p {
+  main.is-home .carousel-small-header p {
     max-width: 100%;
     font-size: .76rem;
     line-height: 1.38;
   }
-  main:has(.identity-hero) .carousel-small-header > .carousel-link {
+  main.is-home .carousel-small-header > .carousel-link {
     display: none;
   }
-  main:has(.identity-hero) .carousel-small-grid {
+  main.is-home .carousel-small-grid {
     flex: 1;
     min-height: 0;
     grid-template-columns: repeat(2,minmax(0,1fr));
     grid-template-rows: repeat(2,minmax(0,1fr));
     gap: 10px;
   }
-  main:has(.identity-hero) .carousel-small-card {
+  main.is-home .carousel-small-card {
     min-height: 0;
     padding: 12px 14px 10px;
     overflow: hidden;
   }
-  main:has(.identity-hero) .carousel-small-card .eyebrow {
+  main.is-home .carousel-small-card .eyebrow {
     min-height: 0;
     font-size: .44rem;
     line-height: 1.25;
   }
-  main:has(.identity-hero) .carousel-small-card h3 {
+  main.is-home .carousel-small-card h3 {
     margin: 7px 0 5px;
     font-size: 1.08rem;
     line-height: 1.05;
@@ -2689,14 +2667,14 @@ main:has(.identity-hero) .project-carousel-slide p{
     word-break: normal;
     hyphens: none;
   }
-  main:has(.identity-hero) .carousel-small-card p {
+  main.is-home .carousel-small-card p {
     font-size: .69rem;
     line-height: 1.3;
   }
-  main:has(.identity-hero) .carousel-small-card .small-project-motif {
+  main.is-home .carousel-small-card .small-project-motif {
     display: none !important;
   }
-  main:has(.identity-hero) .carousel-small-meta {
+  main.is-home .carousel-small-meta {
     padding-top: 7px;
     font-size: .45rem;
     line-height: 1.2;
@@ -2707,11 +2685,11 @@ main:has(.identity-hero) .project-carousel-slide p{
 /* Unit 9 mobile carousel: stack all four focused tools in a true single
    column. A narrow two-column grid caused child-level horizontal overflow. */
 @media (max-width:760px) {
-  main:has(.identity-hero) .carousel-small-projects-slide {
+  main.is-home .carousel-small-projects-slide {
     justify-content: flex-start !important;
     gap: 12px !important;
   }
-  main:has(.identity-hero) .carousel-small-grid {
+  main.is-home .carousel-small-grid {
     grid-template-columns: minmax(0,1fr) !important;
     grid-template-rows: none !important;
     grid-auto-rows: minmax(112px,auto);
@@ -2720,20 +2698,20 @@ main:has(.identity-hero) .project-carousel-slide p{
     min-width: 0 !important;
     width: 100%;
   }
-  main:has(.identity-hero) .carousel-small-card {
+  main.is-home .carousel-small-card {
     min-width: 0 !important;
     width: 100%;
     min-height: 112px;
     padding: 12px 14px;
     overflow-wrap: anywhere;
   }
-  main:has(.identity-hero) .carousel-small-card h3,
-  main:has(.identity-hero) .carousel-small-card p,
-  main:has(.identity-hero) .carousel-small-meta {
+  main.is-home .carousel-small-card h3,
+  main.is-home .carousel-small-card p,
+  main.is-home .carousel-small-meta {
     max-width: 100%;
     overflow-wrap: anywhere;
   }
-  main:has(.identity-hero) .carousel-small-card .small-project-motif {
+  main.is-home .carousel-small-card .small-project-motif {
     display: none !important;
   }
 }

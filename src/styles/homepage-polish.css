@@ -4,31 +4,31 @@
 
 /* Active Builds: neutralize the older editorial stagger so paired cards share one baseline. */
 @media (min-width:981px) {
-  main:has(.identity-hero) .active-project-grid .project:nth-child(2),
-  main:has(.identity-hero) .active-project-grid .project:nth-child(2):hover {
+  main.is-home .active-project-grid .project:nth-child(2),
+  main.is-home .active-project-grid .project:nth-child(2):hover {
     transform:none !important;
   }
-  main:has(.identity-hero) .active-project-grid {
+  main.is-home .active-project-grid {
     align-items:stretch;
   }
-  main:has(.identity-hero) .active-project-grid > .project {
+  main.is-home .active-project-grid > .project {
     align-self:stretch;
     margin-top:0 !important;
   }
 }
 
 /* The original diagonal hero route is retired. The signal motif lives below the skills. */
-main:has(.identity-hero) .identity-hero::after {
+main.is-home .identity-hero::after {
   display:none !important;
 }
 
 /* Dedicated signal strip. Vector paths remain crisp at high DPI and ultrawide resolutions. */
-main:has(.identity-hero) .identity-skills {
+main.is-home .identity-skills {
   position:relative;
   margin-top:22px;
   padding-bottom:84px;
 }
-main:has(.identity-hero) .identity-skills::after {
+main.is-home .identity-skills::after {
   content:"";
   position:absolute;
   left:0;
@@ -44,7 +44,7 @@ main:has(.identity-hero) .identity-skills::after {
   -webkit-mask-image:linear-gradient(90deg,transparent 0,black 5%,black 95%,transparent 100%);
   mask-image:linear-gradient(90deg,transparent 0,black 5%,black 95%,transparent 100%);
 }
-main:has(.identity-hero) .identity-skills::before {
+main.is-home .identity-skills::before {
   content:"";
   position:absolute;
   left:0;
@@ -56,7 +56,7 @@ main:has(.identity-hero) .identity-skills::before {
 }
 
 /* Hero-to-work handoff. */
-main:has(.identity-hero) #work {
+main.is-home #work {
   padding-top:108px;
 }
 
@@ -73,18 +73,18 @@ main:has(.identity-hero) #work {
   width:100%;
 }
 @media (min-width:981px) {
-  main:has(.identity-hero) .active-project-grid > .project::before {
+  main.is-home .active-project-grid > .project::before {
     opacity:.72;
   }
 }
 
 /* Selected Work opens like an editorial chapter. */
-main:has(.identity-hero) #work > .section-head {
+main.is-home #work > .section-head {
   position:relative;
   padding-left:20px;
   align-items:start;
 }
-main:has(.identity-hero) #work > .section-head::before {
+main.is-home #work > .section-head::before {
   content:"";
   position:absolute;
   left:0;
@@ -94,7 +94,7 @@ main:has(.identity-hero) #work > .section-head::before {
   background:linear-gradient(to bottom,var(--accent),rgba(214,255,87,.08));
   opacity:.68;
 }
-main:has(.identity-hero) #work > .section-head::after {
+main.is-home #work > .section-head::after {
   content:"PORTFOLIO / SELECTED SYSTEMS";
   position:absolute;
   right:0;
@@ -106,12 +106,12 @@ main:has(.identity-hero) #work > .section-head::after {
 }
 
 /* Tier headers act as chapter dividers. */
-main:has(.identity-hero) .project-tier-head {
+main.is-home .project-tier-head {
   position:relative;
   padding-top:8px;
   padding-bottom:18px;
 }
-main:has(.identity-hero) .project-tier-head::after {
+main.is-home .project-tier-head::after {
   content:"";
   position:absolute;
   left:0;
@@ -121,16 +121,16 @@ main:has(.identity-hero) .project-tier-head::after {
   background:linear-gradient(90deg,var(--accent),rgba(214,255,87,0));
   opacity:.54;
 }
-main:has(.identity-hero) .project-tier-head > p {
+main.is-home .project-tier-head > p {
   max-width:470px;
   color:#858e91;
 }
-main:has(.identity-hero) .project-tier-head h3 {
+main.is-home .project-tier-head h3 {
   font-weight:540;
 }
 
 /* Status plates share one physical language. */
-main:has(.identity-hero) .project-state {
+main.is-home .project-state {
   min-height:28px;
   display:inline-flex;
   align-items:center;
@@ -140,49 +140,49 @@ main:has(.identity-hero) .project-state {
   box-shadow:inset 0 1px 0 rgba(255,255,255,.018);
   white-space:nowrap;
 }
-main:has(.identity-hero) .project:hover .project-state {
+main.is-home .project:hover .project-state {
   border-color:rgba(214,255,87,.34);
   background:rgba(214,255,87,.026);
 }
 
 /* Flagship cards read like case-study covers. */
-main:has(.identity-hero) .project-featured,
-main:has(.identity-hero) .project-showcase {
+main.is-home .project-featured,
+main.is-home .project-showcase {
   box-shadow:0 24px 70px rgba(0,0,0,.14),inset 0 1px 0 rgba(255,255,255,.015);
 }
-main:has(.identity-hero) .project-featured:hover,
-main:has(.identity-hero) .project-showcase:hover {
+main.is-home .project-featured:hover,
+main.is-home .project-showcase:hover {
   box-shadow:0 30px 80px rgba(0,0,0,.20),inset 0 1px 0 rgba(255,255,255,.022);
 }
-main:has(.identity-hero) .resale-visual,
-main:has(.identity-hero) .project-snapshot {
+main.is-home .resale-visual,
+main.is-home .project-snapshot {
   transition:border-color .24s ease,box-shadow .24s ease;
 }
-main:has(.identity-hero) .project-featured:hover .resale-visual,
-main:has(.identity-hero) .project-showcase:hover .project-snapshot {
+main.is-home .project-featured:hover .resale-visual,
+main.is-home .project-showcase:hover .project-snapshot {
   border-color:rgba(214,255,87,.16);
   box-shadow:inset 0 0 0 1px rgba(214,255,87,.018),0 22px 50px rgba(0,0,0,.15);
 }
 
 /* VektorDeck becomes a split cover on large displays. */
 @media (min-width:1100px) {
-  main:has(.identity-hero) .project-showcase {
+  main.is-home .project-showcase {
     display:grid;
     grid-template-columns:minmax(0,.92fr) minmax(430px,1.08fr);
     gap:clamp(30px,3.4vw,52px);
     align-items:stretch;
     min-height:540px;
   }
-  main:has(.identity-hero) .project-showcase-copy {
+  main.is-home .project-showcase-copy {
     min-width:0;
     display:flex;
     flex-direction:column;
   }
-  main:has(.identity-hero) .project-showcase-copy .text-link {
+  main.is-home .project-showcase-copy .text-link {
     margin-top:auto;
     padding-top:26px;
   }
-  main:has(.identity-hero) .project-showcase .project-snapshot {
+  main.is-home .project-showcase .project-snapshot {
     align-self:stretch;
     min-height:100%;
     margin:0;
@@ -190,26 +190,26 @@ main:has(.identity-hero) .project-showcase:hover .project-snapshot {
 }
 
 /* Readout panels share one spacing rhythm. */
-main:has(.identity-hero) .forge-visual,
-main:has(.identity-hero) .active-build-visual,
-main:has(.identity-hero) .clock-visual {
+main.is-home .forge-visual,
+main.is-home .active-build-visual,
+main.is-home .clock-visual {
   border-color:rgba(255,255,255,.09);
 }
-main:has(.identity-hero) .forge-visual > div:not(.meter),
-main:has(.identity-hero) .active-build-visual > div {
+main.is-home .forge-visual > div:not(.meter),
+main.is-home .active-build-visual > div {
   min-height:29px;
   align-items:center;
 }
 
-main:has(.identity-hero) .project .text-link {
+main.is-home .project .text-link {
   color:#d5d9d6;
   font-weight:520;
 }
-main:has(.identity-hero) .project .text-link::after { opacity:.72; }
-main:has(.identity-hero) .project:hover .text-link::after { opacity:1; }
+main.is-home .project .text-link::after { opacity:.72; }
+main.is-home .project:hover .text-link::after { opacity:1; }
 
 /* Recruiter-facing closing strips form an editorial coda. */
-main:has(.identity-hero) .home-about-strip {
+main.is-home .home-about-strip {
   position:relative;
   display:grid;
   grid-template-columns:minmax(260px,.82fr) minmax(0,1.18fr);
@@ -218,8 +218,8 @@ main:has(.identity-hero) .home-about-strip {
   padding:48px 0 50px;
   border-top:1px solid rgba(255,255,255,.085);
 }
-main:has(.identity-hero) .home-about-strip + .home-about-strip { margin-top:0; }
-main:has(.identity-hero) .home-about-strip::before {
+main.is-home .home-about-strip + .home-about-strip { margin-top:0; }
+main.is-home .home-about-strip::before {
   content:"";
   position:absolute;
   left:0;
@@ -229,7 +229,7 @@ main:has(.identity-hero) .home-about-strip::before {
   background:var(--accent);
   opacity:.52;
 }
-main:has(.identity-hero) .home-about-strip h3 {
+main.is-home .home-about-strip h3 {
   margin:9px 0 0;
   max-width:520px;
   font-size:clamp(1.55rem,2.7vw,2.6rem);
@@ -238,23 +238,23 @@ main:has(.identity-hero) .home-about-strip h3 {
   font-weight:530;
   text-wrap:balance;
 }
-main:has(.identity-hero) .home-about-strip > div:last-child > p {
+main.is-home .home-about-strip > div:last-child > p {
   margin-top:2px;
   max-width:690px;
   color:#929a9d;
   line-height:1.72;
 }
-main:has(.identity-hero) .home-about-strip .hero-actions { margin-top:24px; }
-main:has(.identity-hero) .home-about-strip .button { background:rgba(255,255,255,.004); }
-main:has(.identity-hero) .home-about-strip .button.primary { background:var(--text); }
+main.is-home .home-about-strip .hero-actions { margin-top:24px; }
+main.is-home .home-about-strip .button { background:rgba(255,255,255,.004); }
+main.is-home .home-about-strip .button.primary { background:var(--text); }
 
 /* MinimalClock stays intentionally compact without feeling stranded. */
-main:has(.identity-hero) .focused-project-grid { grid-template-columns:minmax(0,620px); }
-main:has(.identity-hero) .clock-project { min-height:390px; }
-main:has(.identity-hero) .clock-project .clock-visual { margin-top:auto; }
+main.is-home .focused-project-grid { grid-template-columns:minmax(0,620px); }
+main.is-home .clock-project { min-height:390px; }
+main.is-home .clock-project .clock-visual { margin-top:auto; }
 
-main:has(.identity-hero) .project-tier-head,
-main:has(.identity-hero) .home-about-strip {
+main.is-home .project-tier-head,
+main.is-home .home-about-strip {
   transform:none !important;
 }
 
@@ -284,9 +284,9 @@ main:has(.identity-hero) .home-about-strip {
 
 /* Progressive rendering optimization for long pages. Browsers without support simply ignore it. */
 @supports (content-visibility:auto) {
-  main:has(.identity-hero) .project-tier,
-  main:has(.identity-hero) .field-note,
-  main:has(.identity-hero) .home-about-strip,
+  main.is-home .project-tier,
+  main.is-home .field-note,
+  main.is-home .home-about-strip,
   .case-section,
   .about-manifesto,
   .resume-section,
@@ -333,16 +333,16 @@ main:has(.identity-hero) .home-about-strip {
 }
 
 @media (max-width:1099px) {
-  main:has(.identity-hero) .project-showcase .project-snapshot { margin-top:26px; }
+  main.is-home .project-showcase .project-snapshot { margin-top:26px; }
 }
 
 @media (max-width:980px) {
-  main:has(.identity-hero) .identity-skills { padding-bottom:64px; }
-  main:has(.identity-hero) .identity-skills::after { height:48px; opacity:.56; }
-  main:has(.identity-hero) #work { padding-top:88px; }
-  main:has(.identity-hero) #work > .section-head { padding-left:16px; }
-  main:has(.identity-hero) #work > .section-head::after { display:none; }
-  main:has(.identity-hero) .home-about-strip {
+  main.is-home .identity-skills { padding-bottom:64px; }
+  main.is-home .identity-skills::after { height:48px; opacity:.56; }
+  main.is-home #work { padding-top:88px; }
+  main.is-home #work > .section-head { padding-left:16px; }
+  main.is-home #work > .section-head::after { display:none; }
+  main.is-home .home-about-strip {
     grid-template-columns:1fr;
     gap:20px;
     padding:40px 0 42px;
@@ -350,46 +350,46 @@ main:has(.identity-hero) .home-about-strip {
 }
 
 @media (max-width:760px) {
-  main:has(.identity-hero) .identity-skills { padding-bottom:48px; }
-  main:has(.identity-hero) .identity-skills::after { height:36px; opacity:.42; }
-  main:has(.identity-hero) #work { padding-top:78px; }
-  main:has(.identity-hero) #work > .section-head { padding-left:12px; }
-  main:has(.identity-hero) #work > .section-head::before { width:1px; height:58px; }
-  main:has(.identity-hero) .project-tier-head { padding-top:4px; }
-  main:has(.identity-hero) .project-tier-head::after { width:48px; }
-  main:has(.identity-hero) .home-about-strip { padding:34px 0 36px; }
-  main:has(.identity-hero) .focused-project-grid { grid-template-columns:1fr; }
+  main.is-home .identity-skills { padding-bottom:48px; }
+  main.is-home .identity-skills::after { height:36px; opacity:.42; }
+  main.is-home #work { padding-top:78px; }
+  main.is-home #work > .section-head { padding-left:12px; }
+  main.is-home #work > .section-head::before { width:1px; height:58px; }
+  main.is-home .project-tier-head { padding-top:4px; }
+  main.is-home .project-tier-head::after { width:48px; }
+  main.is-home .home-about-strip { padding:34px 0 36px; }
+  main.is-home .focused-project-grid { grid-template-columns:1fr; }
   .site-header nav a[aria-current="page"]::before,
   .site-header nav a[aria-current="page"]::after { display:none; }
 }
 
 @media (prefers-reduced-motion:reduce) {
   .active-project-grid > .project { transform:none !important; }
-  main:has(.identity-hero) .resale-visual,
-  main:has(.identity-hero) .project-snapshot { transition:none !important; }
+  main.is-home .resale-visual,
+  main.is-home .project-snapshot { transition:none !important; }
 }
 
 
 /* Portfolio visual acceptance pass: these rules intentionally live in the final
    homepage layer because older homepage/mobile layers otherwise override them. */
 @media (min-width:981px){
-  main:has(.identity-hero) .focused-project-grid{
+  main.is-home .focused-project-grid{
     display:grid !important;
     grid-template-columns:repeat(4,minmax(0,1fr)) !important;
     gap:14px !important;
     width:100% !important;
   }
-  main:has(.identity-hero) .focused-project-grid > .project{
+  main.is-home .focused-project-grid > .project{
     min-width:0;
     width:100%;
   }
-  main:has(.identity-hero) .project-tier:has(> .project-tier-head h3){
+  main.is-home .project-tier:has(> .project-tier-head h3){
     min-width:0;
   }
-  main:has(.identity-hero) .project-tier .project-tier-head{
+  main.is-home .project-tier .project-tier-head{
     grid-template-columns:minmax(0,1fr) minmax(240px,.62fr);
   }
-  main:has(.identity-hero) .project-tier .project-tier-head > div{
+  main.is-home .project-tier .project-tier-head > div{
     min-width:0;
   }
 }

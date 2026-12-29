@@ -30,6 +30,15 @@ const effects = {
   }),
   type: (el) => run(el, 70, (t, s) => [t.slice(0, s), t.slice(s), s >= t.length]),
   blur: (el) => el.classList.add('fx-blur-in'),
+  wave: (el) => {
+    const [text, show] = stage(el);
+    show.className = 'fx-wave';
+    show.append(...[...text].map((c, i) => {
+      const letter = Object.assign(document.createElement('span'), { textContent: c });
+      letter.style.setProperty('--i', i);
+      return letter;
+    }));
+  },
 };
 
 if (!still) {
@@ -39,6 +48,25 @@ if (!still) {
     effects[target.dataset.fx](target);
   }), { threshold: 0 }); // start on first pixel, so a heading is never shown and then hidden again
   document.querySelectorAll('[data-fx]').forEach((el) => seen.observe(el));
+
+  // Looping artwork only runs while it is on screen; off screen it made the whole page scroll less smoothly.
+  const loops = new IntersectionObserver((entries) => entries.forEach(({ isIntersecting, target }) => target.classList.toggle('fx-idle', !isIntersecting)));
+  document.querySelectorAll('[class*="art-"], .lm-stage, .carousel-window, .project-carousel, .project').forEach((el) => loops.observe(el));
+
+  // Name only the pressed card, so no other card flies in from off screen on the next page.
+  let named = [];
+  addEventListener('click', (e) => {
+    const card = e.target.closest('a[href*="/projects/"]');
+    if (!card) return;
+    named.forEach((el) => { el.style.viewTransitionName = ''; });
+    named = [['h2, h3', 'case-title'], ['.priority-screenshot img, .carousel-visual img, .lm-stage', 'case-shot']].flatMap(([part, name]) => {
+      const el = card.querySelector(part);
+      if (!el) return [];
+      el.style.viewTransitionName = name;
+      if (name === 'case-title') el.style.width = 'fit-content'; // same shape as the h1, so the text scales cleanly
+      return [el];
+    });
+  });
 
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
     document.querySelectorAll('main .project').forEach((card) => {
