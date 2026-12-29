@@ -3,7 +3,7 @@
    No new palette, no new sections, no motion library. */
 
 /* The hiring line should read as intent, not as faint metadata. */
-main:has(.identity-hero) .identity-target-roles {
+main.is-home .identity-target-roles {
   max-width: 40rem;
   margin: -4px 0 22px;
   padding: 1px 0 1px 12px;
@@ -17,32 +17,32 @@ main:has(.identity-hero) .identity-target-roles {
 
 /* Status is said in words AND in treatment. Same lime hue, different weight.
    Released is the only solid chip. In-progress stays an outline. */
-main:has(.identity-hero) .project-state.is-released {
+main.is-home .project-state.is-released {
   color: #14180c;
   background: var(--accent);
   border-color: var(--accent);
 }
-main:has(.identity-hero) .project-state.is-mixed {
+main.is-home .project-state.is-mixed {
   color: #edf6d4;
   background: rgba(214, 255, 87, .08);
   border-color: rgba(214, 255, 87, .55);
   box-shadow: inset 3px 0 0 var(--accent);
 }
-main:has(.identity-hero) .project-state.is-progress {
+main.is-home .project-state.is-progress {
   color: #d5decc;
   background: transparent;
   border-color: rgba(214, 255, 87, .38);
 }
-main:has(.identity-hero) .project-state.is-field,
-main:has(.identity-hero) .project-state.is-source,
-main:has(.identity-hero) .project-state.is-shipped {
+main.is-home .project-state.is-field,
+main.is-home .project-state.is-source,
+main.is-home .project-state.is-shipped {
   color: #dfe6d8;
   background: rgba(214, 255, 87, .045);
   border-color: rgba(214, 255, 87, .28);
 }
 
 /* Let the real product show. The caption fade eases in instead of cutting the shot in half. */
-main:has(.identity-hero) .carousel-shot figcaption {
+main.is-home .carousel-shot figcaption {
   background: linear-gradient(
     180deg,
     rgba(5, 8, 9, 0) 0%,
@@ -53,11 +53,11 @@ main:has(.identity-hero) .carousel-shot figcaption {
 }
 
 /* Buttons stay one line. The existing 320px rule may wrap the longest label on purpose. */
-main:has(.identity-hero) .hero-actions .button {
+main.is-home .hero-actions .button {
   white-space: nowrap;
 }
 @media (max-width: 355px) {
-  main:has(.identity-hero) .identity-main .hero-actions .button {
+  main.is-home .identity-main .hero-actions .button {
     white-space: normal;
   }
 }
@@ -100,7 +100,7 @@ kbd {
 }
 
 @media (max-width: 760px) {
-  main:has(.identity-hero) .identity-target-roles {
+  main.is-home .identity-target-roles {
     margin-top: 0;
     margin-bottom: 16px;
     font-size: .72rem;
@@ -108,8 +108,8 @@ kbd {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  main:has(.identity-hero) .project-state,
-  main:has(.identity-hero) .button {
+  main.is-home .project-state,
+  main.is-home .button {
     transition: none;
   }
 }
@@ -217,8 +217,8 @@ html[lang="en"] .about-signature::after {
 }
 
 /* These two controls had removed the keyboard focus ring. Put it back. */
-main:has(.identity-hero) .carousel-small-card:focus-visible,
-main:has(.identity-hero) .carousel-rotation-toggle:focus-visible {
+main.is-home .carousel-small-card:focus-visible,
+main.is-home .carousel-rotation-toggle:focus-visible {
   outline: 1px solid var(--accent);
   outline-offset: 3px;
 }

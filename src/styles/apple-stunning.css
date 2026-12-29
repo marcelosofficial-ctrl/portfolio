@@ -566,7 +566,7 @@ main .button.primary:hover {
 /* Side gutters so arrows never cover slide text, screenshots, or stats.
    14px inset + 44px arrow + ≥18px gap = 76px. */
 @media (min-width: 821px) {
-  main:has(.identity-hero) .project-carousel-slide {
+  main.is-home .project-carousel-slide {
     padding-left: 76px !important;
     padding-right: 76px !important;
   }
@@ -721,7 +721,7 @@ main .button.primary:hover {
   .carousel-small-meta,
   .about-profile-panel::before,
   .footer::before,
-  main:has(.identity-hero) #work > .section-head::after {
+  main.is-home #work > .section-head::after {
     font-size: 0.72rem !important;
     line-height: 1.3;
     color: #a8b0b4;

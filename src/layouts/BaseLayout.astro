@@ -359,11 +359,11 @@ const websiteSchema = {
       /* Mobile hero identity field: same signal/grid language as the desktop rail and banner,
          but integrated behind the opening typography so it adds identity without adding scroll. */
       @media (max-width: 820px) {
-        main:has(.identity-hero) .identity-main {
+        main.is-home .identity-main {
           position:relative;
           isolation:isolate;
         }
-        main:has(.identity-hero) .identity-main::before {
+        main.is-home .identity-main::before {
           content:"";
           position:absolute;
           z-index:0;
@@ -380,7 +380,7 @@ const websiteSchema = {
           mask-image:linear-gradient(90deg,transparent 0,black 12%,black 90%,transparent 100%);
           /* Static field treatment: the signal remains atmospheric without running a perpetual animation. */
         }
-        main:has(.identity-hero) .identity-main::after {
+        main.is-home .identity-main::after {
           content:"M/E · SIGNAL / 01";
           position:absolute;
           z-index:1;
@@ -392,10 +392,10 @@ const websiteSchema = {
           letter-spacing:.13em;
           pointer-events:none;
         }
-        main:has(.identity-hero) .identity-kicker,
-        main:has(.identity-hero) .identity-name,
-        main:has(.identity-hero) .identity-statement,
-        main:has(.identity-hero) .identity-actions {
+        main.is-home .identity-kicker,
+        main.is-home .identity-name,
+        main.is-home .identity-statement,
+        main.is-home .identity-actions {
           position:relative;
           z-index:2;
         }
@@ -437,7 +437,7 @@ const websiteSchema = {
         {hasLocalizedPair && <a href={withBase(languageHref)} hreflang={languageTarget} data-language-choice={languageTarget} data-language-target={languageTarget}>{languageAria}</a>}
       </nav>
     </div>
-    <main id="main-content" tabindex="-1">
+    <main id="main-content" tabindex="-1" class:list={{ 'is-home': localPath === '/' || localPath === '/ja' }}>
       <slot />
     </main>
     <footer class="site-footer">

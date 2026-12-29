@@ -181,26 +181,26 @@
 
 @media (min-width:981px) {
   /* The signal wave is intentionally irregular. Do not frame it with a symmetric baseline. */
-  main:has(.identity-hero) .identity-skills::before {
+  main.is-home .identity-skills::before {
     content:none !important;
     display:none !important;
   }
 
   /* Closing strips need a deliberate inset so the headlines do not sit on the frame edge. */
-  main:has(.identity-hero) .home-about-strip {
+  main.is-home .home-about-strip {
     padding-left:clamp(28px,2.2vw,42px) !important;
     padding-right:clamp(28px,2.2vw,42px) !important;
   }
-  main:has(.identity-hero) .home-about-strip::before {
+  main.is-home .home-about-strip::before {
     left:clamp(28px,2.2vw,42px) !important;
   }
 
   /* Keep the button signal inside its own box at rest. Animation is transform-only. */
-  main:has(.identity-hero) .home-about-strip .button {
+  main.is-home .home-about-strip .button {
     overflow:hidden !important;
     contain:paint;
   }
-  main:has(.identity-hero) .home-about-strip .button::after {
+  main.is-home .home-about-strip .button::after {
     left:0 !important;
     right:auto !important;
     bottom:0 !important;
@@ -209,15 +209,15 @@
     transform-origin:left center;
     transition:transform .28s ease !important;
   }
-  main:has(.identity-hero) .home-about-strip .button:hover::after,
-  main:has(.identity-hero) .home-about-strip .button:focus-visible::after {
+  main.is-home .home-about-strip .button:hover::after,
+  main.is-home .home-about-strip .button:focus-visible::after {
     left:0 !important;
     transform:scaleX(1);
   }
 
   /* VektorDeck control deck: every visual now represents real release evidence.
      Remove ambiguous progress bars and turn the existing glow into a release beacon. */
-  main:has(.identity-hero) .project-snapshot {
+  main.is-home .project-snapshot {
     background:
       radial-gradient(circle at 84% 22%,rgba(214,255,87,.105),transparent 24%),
       linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),
@@ -225,13 +225,13 @@
       #0b0f10 !important;
     background-size:auto,28px 28px,28px 28px,auto !important;
   }
-  main:has(.identity-hero) .project-snapshot::before {
+  main.is-home .project-snapshot::before {
     content:"VEKTORDECK  /  CONTROL DECK\A\A CPU   RAM   GPU   VRAM\A LIVE TELEMETRY  ·  SAFE RUNTIME OWNERSHIP\A\A MODEL PACKAGE\A QWEN 27B · IQ3_XS  /  11.15 GB\A\A SMART LAUNCH\A 8K · EXPERIMENTAL\A\A RELEASE READINESS\A 0 BLOCKERS" !important;
     white-space:pre-wrap !important;
     inset:28px 190px 66px 26px !important;
     line-height:1.72 !important;
   }
-  main:has(.identity-hero) .project-snapshot::after {
+  main.is-home .project-snapshot::after {
     content:"1.0.0\A SHIPPED" !important;
     white-space:pre-line !important;
     left:auto !important;
@@ -262,7 +262,7 @@
 }
 
 @media (prefers-reduced-motion:reduce) {
-  main:has(.identity-hero) .home-about-strip .button::after {
+  main.is-home .home-about-strip .button::after {
     transition:none !important;
   }
 }

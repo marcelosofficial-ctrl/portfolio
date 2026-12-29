@@ -107,8 +107,8 @@
 
 /* Homepage cover: registration geometry ties person to lab. The previous diagonal
    signal route was retired; the approved signal motif now lives below the skills. */
-main:has(.identity-hero) .identity-hero { position:relative; isolation:isolate; }
-main:has(.identity-hero) .identity-hero::before {
+main.is-home .identity-hero { position:relative; isolation:isolate; }
+main.is-home .identity-hero::before {
   content:"";
   position:absolute;
   z-index:-1;
@@ -123,8 +123,8 @@ main:has(.identity-hero) .identity-hero::before {
     linear-gradient(transparent calc(50% - .5px),rgba(242,239,233,.10) 50%,transparent calc(50% + .5px)),
     radial-gradient(circle at center,transparent 0 35%,rgba(214,255,87,.10) 35.4%,transparent 35.9% 49%,rgba(242,239,233,.055) 49.4%,transparent 49.9%);
 }
-main:has(.identity-hero) .identity-main { position:relative; }
-main:has(.identity-hero) .identity-main::after {
+main.is-home .identity-main { position:relative; }
+main.is-home .identity-main::after {
   content:"M/E · FIELD SYSTEM 01";
   position:absolute;
   right:0;
@@ -138,8 +138,8 @@ main:has(.identity-hero) .identity-main::after {
 }
 
 /* Evidence reads like a measured instrument rather than four generic statistics. */
-main:has(.identity-hero) .identity-proof div { position:relative; transition:background .22s ease,border-color .22s ease; }
-main:has(.identity-hero) .identity-proof div::before {
+main.is-home .identity-proof div { position:relative; transition:background .22s ease,border-color .22s ease; }
+main.is-home .identity-proof div::before {
   position:absolute;
   right:12px;
   top:9px;
@@ -148,19 +148,19 @@ main:has(.identity-hero) .identity-proof div::before {
   font-size:.48rem;
   letter-spacing:.12em;
 }
-main:has(.identity-hero) .identity-proof div:nth-child(1)::before { content:"01 / SHIP"; }
-main:has(.identity-hero) .identity-proof div:nth-child(2)::before { content:"02 / TEST"; }
-main:has(.identity-hero) .identity-proof div:nth-child(3)::before { content:"03 / PERF"; }
-main:has(.identity-hero) .identity-proof div:nth-child(4)::before { content:"04 / FIELD"; }
-main:has(.identity-hero) .identity-proof div:hover { background:rgba(255,255,255,.012); }
-main:has(.identity-hero) .identity-proof div:hover strong { color:var(--accent); }
-main:has(.identity-hero) .identity-proof strong { transition:color .2s ease; }
+main.is-home .identity-proof div:nth-child(1)::before { content:"01 / SHIP"; }
+main.is-home .identity-proof div:nth-child(2)::before { content:"02 / TEST"; }
+main.is-home .identity-proof div:nth-child(3)::before { content:"03 / PERF"; }
+main.is-home .identity-proof div:nth-child(4)::before { content:"04 / FIELD"; }
+main.is-home .identity-proof div:hover { background:rgba(255,255,255,.012); }
+main.is-home .identity-proof div:hover strong { color:var(--accent); }
+main.is-home .identity-proof strong { transition:color .2s ease; }
 
 /* Project icons behave like physical identity plates, not floating app badges. */
-main:has(.identity-hero) .project-brand-icon {
+main.is-home .project-brand-icon {
   transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease,background .24s ease;
 }
-main:has(.identity-hero) .project:hover .project-brand-icon {
+main.is-home .project:hover .project-brand-icon {
   transform:translateY(-2px);
   border-color:rgba(214,255,87,.23);
   background:#0b0f10;
@@ -168,13 +168,13 @@ main:has(.identity-hero) .project:hover .project-brand-icon {
 }
 
 /* Every project keeps MARCELO/LAB, but gets a distinct visual fingerprint. */
-main:has(.identity-hero) .project[href*="/projects/reseller-ai/"] {
+main.is-home .project[href*="/projects/reseller-ai/"] {
   background:
     radial-gradient(circle at 82% 20%,rgba(214,255,87,.045),transparent 24%),
     linear-gradient(90deg,transparent 0 73%,rgba(214,255,87,.028) 73% 73.15%,transparent 73.15%),
     linear-gradient(145deg,rgba(19,23,25,.96),rgba(13,16,18,.99));
 }
-main:has(.identity-hero) .project[href*="/projects/reseller-ai/"]::before {
+main.is-home .project[href*="/projects/reseller-ai/"]::before {
   content:"FIELD / PROVENANCE";
   position:absolute;
   right:9px;
@@ -186,17 +186,17 @@ main:has(.identity-hero) .project[href*="/projects/reseller-ai/"]::before {
   writing-mode:vertical-rl;
   pointer-events:none;
 }
-main:has(.identity-hero) .project[href*="/projects/reseller-ai/"]:hover .decision-item:nth-of-type(2) { transform:translateX(2px); }
-main:has(.identity-hero) .project[href*="/projects/reseller-ai/"]:hover .decision-item:nth-of-type(3) { transform:translateX(4px); }
-main:has(.identity-hero) .decision-item { transition:transform .24s ease,border-color .24s ease; }
+main.is-home .project[href*="/projects/reseller-ai/"]:hover .decision-item:nth-of-type(2) { transform:translateX(2px); }
+main.is-home .project[href*="/projects/reseller-ai/"]:hover .decision-item:nth-of-type(3) { transform:translateX(4px); }
+main.is-home .decision-item { transition:transform .24s ease,border-color .24s ease; }
 
-main:has(.identity-hero) .project[href*="/projects/vektordeck/"] {
+main.is-home .project[href*="/projects/vektordeck/"] {
   background:
     repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 32px) right top / 220px 100% no-repeat,
     linear-gradient(90deg,transparent 0 78%,rgba(214,255,87,.02) 78% 78.2%,transparent 78.2%),
     linear-gradient(145deg,rgba(18,22,24,.96),rgba(12,15,17,.99));
 }
-main:has(.identity-hero) .project[href*="/projects/vektordeck/"]::before {
+main.is-home .project[href*="/projects/vektordeck/"]::before {
   content:"MODEL / RUNTIME";
   position:absolute;
   right:9px;
@@ -208,17 +208,17 @@ main:has(.identity-hero) .project[href*="/projects/vektordeck/"]::before {
   writing-mode:vertical-rl;
   pointer-events:none;
 }
-main:has(.identity-hero) .project[href*="/projects/vektordeck/"] .meter i { transition:filter .24s ease,opacity .24s ease; }
-main:has(.identity-hero) .project[href*="/projects/vektordeck/"]:hover .meter i { filter:brightness(1.16); }
+main.is-home .project[href*="/projects/vektordeck/"] .meter i { transition:filter .24s ease,opacity .24s ease; }
+main.is-home .project[href*="/projects/vektordeck/"]:hover .meter i { filter:brightness(1.16); }
 
-main:has(.identity-hero) .project[href*="/projects/crashscope/"] {
+main.is-home .project[href*="/projects/crashscope/"] {
   background:
     repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 1px,transparent 1px 36px) right top / 136px 100% no-repeat,
     linear-gradient(90deg,transparent 0 88%,rgba(214,255,87,.055) 88% 88.12%,transparent 88.12%),
     radial-gradient(circle at 88% 16%,rgba(214,255,87,.035),transparent 21%),
     linear-gradient(145deg,rgba(18,22,24,.96),rgba(12,15,17,.99));
 }
-main:has(.identity-hero) .project[href*="/projects/crashscope/"]::before {
+main.is-home .project[href*="/projects/crashscope/"]::before {
   content:"INCIDENT / TRACE";
   position:absolute;
   right:9px;
@@ -230,17 +230,17 @@ main:has(.identity-hero) .project[href*="/projects/crashscope/"]::before {
   writing-mode:vertical-rl;
   pointer-events:none;
 }
-main:has(.identity-hero) .project[href*="/projects/crashscope/"] .active-build-visual div { transition:transform .22s ease,color .22s ease; }
-main:has(.identity-hero) .project[href*="/projects/crashscope/"]:hover .active-build-visual div:nth-child(2) { transform:translateX(2px); }
-main:has(.identity-hero) .project[href*="/projects/crashscope/"]:hover .active-build-visual div:nth-child(3) { transform:translateX(4px); }
+main.is-home .project[href*="/projects/crashscope/"] .active-build-visual div { transition:transform .22s ease,color .22s ease; }
+main.is-home .project[href*="/projects/crashscope/"]:hover .active-build-visual div:nth-child(2) { transform:translateX(2px); }
+main.is-home .project[href*="/projects/crashscope/"]:hover .active-build-visual div:nth-child(3) { transform:translateX(4px); }
 
-main:has(.identity-hero) .project[href*="/projects/reelshelf/"] {
+main.is-home .project[href*="/projects/reelshelf/"] {
   background:
     repeating-linear-gradient(0deg,rgba(242,239,233,.055) 0 5px,transparent 5px 17px) right 13px top / 5px 100% no-repeat,
     linear-gradient(90deg,transparent 0 84%,rgba(255,255,255,.02) 84% 84.12%,transparent 84.12%),
     linear-gradient(145deg,rgba(18,22,24,.96),rgba(12,15,17,.99));
 }
-main:has(.identity-hero) .project[href*="/projects/reelshelf/"]::before {
+main.is-home .project[href*="/projects/reelshelf/"]::before {
   content:"LIBRARY / SOURCE";
   position:absolute;
   right:24px;
@@ -252,15 +252,15 @@ main:has(.identity-hero) .project[href*="/projects/reelshelf/"]::before {
   writing-mode:vertical-rl;
   pointer-events:none;
 }
-main:has(.identity-hero) .project[href*="/projects/reelshelf/"] .active-build-visual b { transition:color .22s ease; }
-main:has(.identity-hero) .project[href*="/projects/reelshelf/"]:hover .active-build-visual div:nth-child(2) b { color:#e1e5e2; }
+main.is-home .project[href*="/projects/reelshelf/"] .active-build-visual b { transition:color .22s ease; }
+main.is-home .project[href*="/projects/reelshelf/"]:hover .active-build-visual div:nth-child(2) b { color:#e1e5e2; }
 
-main:has(.identity-hero) .project[href*="/projects/rainmeter-clock/"] {
+main.is-home .project[href*="/projects/rainmeter-clock/"] {
   background:
     repeating-linear-gradient(90deg,rgba(242,239,233,.055) 0 1px,transparent 1px 24px) left bottom / 100% 42px no-repeat,
     linear-gradient(145deg,rgba(18,22,24,.96),rgba(12,15,17,.99));
 }
-main:has(.identity-hero) .project[href*="/projects/rainmeter-clock/"]::before {
+main.is-home .project[href*="/projects/rainmeter-clock/"]::before {
   content:"TIME / OVERHEAD";
   position:absolute;
   right:9px;
@@ -272,14 +272,14 @@ main:has(.identity-hero) .project[href*="/projects/rainmeter-clock/"]::before {
   writing-mode:vertical-rl;
   pointer-events:none;
 }
-main:has(.identity-hero) .clock-visual strong { transition:letter-spacing .24s ease,transform .24s ease; }
-main:has(.identity-hero) .clock-project:hover .clock-visual strong { letter-spacing:-.045em; transform:translateX(2px); }
+main.is-home .clock-visual strong { transition:letter-spacing .24s ease,transform .24s ease; }
+main.is-home .clock-project:hover .clock-visual strong { letter-spacing:-.045em; transform:translateX(2px); }
 
 /* Editorial asymmetry: keep differing column proportions, but paired Active Builds
    now share one top edge. The previous 24px/20px stagger was intentionally removed. */
 @media (min-width:981px) {
-  main:has(.identity-hero) .project-tier-head { position:relative; }
-  main:has(.identity-hero) .project-tier-head::before {
+  main.is-home .project-tier-head { position:relative; }
+  main.is-home .project-tier-head::before {
     content:"M/E";
     position:absolute;
     left:-42px;
@@ -289,11 +289,11 @@ main:has(.identity-hero) .clock-project:hover .clock-visual strong { letter-spac
     font-size:.46rem;
     letter-spacing:.12em;
   }
-  main:has(.identity-hero) .active-project-grid { grid-template-columns:1.06fr .94fr; }
+  main.is-home .active-project-grid { grid-template-columns:1.06fr .94fr; }
 }
 
 /* Field note becomes the deliberate human interruption in the engineering rhythm. */
-main:has(.identity-hero) .field-note::after {
+main.is-home .field-note::after {
   content:"M/E · 2026 / HUMAN IN THE LOOP";
   position:absolute;
   width:auto;
@@ -328,8 +328,8 @@ main:has(.identity-hero) .field-note::after {
   .about-portrait { align-self:flex-start; width:min(100%,420px); }
   .about-manifesto-inner { grid-template-columns:1fr; gap:18px; }
   .about-manifesto-label { padding-top:0; }
-  main:has(.identity-hero) .identity-main::after { display:none; }
-  main:has(.identity-hero) .identity-hero::before { width:160px; height:160px; left:-90px; opacity:.22; }
+  main.is-home .identity-main::after { display:none; }
+  main.is-home .identity-hero::before { width:160px; height:160px; left:-90px; opacity:.22; }
 }
 
 @media (max-width:760px) {
@@ -348,10 +348,10 @@ main:has(.identity-hero) .field-note::after {
   .about-factline { display:grid; gap:9px; }
   .site-header nav a[href^="https://github.com"],
   .site-header nav a[href^="https://www.linkedin.com"] { font-family:inherit; font-size:inherit; letter-spacing:normal; }
-  main:has(.identity-hero) .identity-hero::before,
-  main:has(.identity-hero) .project::before { display:none; }
-  main:has(.identity-hero) .identity-proof div::before { right:7px; top:7px; font-size:.42rem; }
-  main:has(.identity-hero) .field-note::after { display:none; }
+  main.is-home .identity-hero::before,
+  main.is-home .project::before { display:none; }
+  main.is-home .identity-proof div::before { right:7px; top:7px; font-size:.42rem; }
+  main.is-home .field-note::after { display:none; }
 }
 
 @media (prefers-reduced-motion:reduce) {

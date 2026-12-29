@@ -502,7 +502,7 @@
   /* ------------------------------------------------------------------------
      Portfolio chapters + cards.
      ------------------------------------------------------------------------ */
-  main:has(.identity-hero) #work {
+  main.is-home #work {
     padding-top:72px !important;
   }
   .section,
@@ -527,10 +527,10 @@
     font-size:.94rem;
     line-height:1.67;
   }
-  main:has(.identity-hero) #work > .section-head {
+  main.is-home #work > .section-head {
     padding-left:12px !important;
   }
-  main:has(.identity-hero) #work > .section-head::before {
+  main.is-home #work > .section-head::before {
     width:1px !important;
     height:60px !important;
   }
