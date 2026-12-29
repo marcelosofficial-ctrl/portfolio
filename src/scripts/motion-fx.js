@@ -73,6 +73,23 @@ if (!still) {
   });
 
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    // Cards passing under a resting mouse ran every hover effect mid-scroll, which kept the graphics chip busy.
+    // A clear sheet takes the mouse while the page moves; a click on it goes to what is underneath.
+    const sheet = Object.assign(document.createElement('div'), { hidden: true });
+    sheet.style.cssText = 'position:fixed;inset:0;z-index:70';
+    document.body.append(sheet);
+    let rest;
+    addEventListener('scroll', () => {
+      if (sheet.hidden) sheet.hidden = false;
+      clearTimeout(rest);
+      rest = setTimeout(() => { sheet.hidden = true; }, 140);
+    }, { passive: true });
+    addEventListener('pointermove', (e) => { if (e.movementX || e.movementY) sheet.hidden = true; }, { passive: true });
+    sheet.addEventListener('click', (e) => {
+      sheet.hidden = true;
+      document.elementFromPoint(e.clientX, e.clientY)?.closest('a, button')?.click();
+    });
+
     document.querySelectorAll('main .project').forEach((card) => {
       const glow = Object.assign(document.createElement('span'), { className: 'fx-glow' });
       glow.setAttribute('aria-hidden', 'true');
