@@ -1,15 +1,11 @@
-/* LingoMingle card and case page. Colours follow the app (sage and ivory). */
+/* LingoMingle card and case page: the same dark surface as its neighbours, with a trace of the app's pink and blue. */
 html body main.is-home .active-project-grid > .project.lingomingle-project {
-  background: radial-gradient(circle at 88% 8%, rgba(143, 196, 160, .2), transparent 46%), radial-gradient(circle at 6% 62%, rgba(255, 140, 118, .12), transparent 44%), linear-gradient(160deg, #16201b, #0d1110);
-  border-color: rgba(159, 208, 174, .34);
+  background: radial-gradient(circle at 100% 0, rgba(242, 141, 179, .055), transparent 36%), linear-gradient(145deg, #111517, #0e1113);
 }
-.lingomingle-project h3 { background: linear-gradient(100deg, #f7f4ef 20%, #9fd0ae 60%, #ffb09c); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.lingomingle-project h3 { padding-bottom: .14em; } /* gradient text is clipped to the box, which cut the g */
-.lingomingle-project h3 * { color: #f7f4ef; }
-.project-state.is-lingo { color: #9fd0ae; border-color: rgba(159, 208, 174, .42); }
+.project-state.is-lingo { color: #f5bdd0; border-color: rgba(242, 141, 179, .32); }
 
 /* Three fanned screens with floating letters. */
-.lm-stage { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 16 / 11; width: 100%; margin: 14px 0 2px; border: 1px solid rgba(159, 208, 174, .2); border-radius: 14px; background: linear-gradient(150deg, #24352b, #101614 70%); }
+.lm-stage { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 16 / 11; width: 100%; margin: 14px 0 2px; border: 1px solid rgba(255, 255, 255, .07); border-radius: 14px; background: radial-gradient(circle at 12% 0, rgba(136, 201, 236, .1), transparent 52%), radial-gradient(circle at 92% 8%, rgba(242, 141, 179, .09), transparent 48%), linear-gradient(150deg, #181c20, #0c0f11 72%); }
 .lm-stage .lm-phone { position: absolute; top: 12%; width: 29%; height: auto; border-radius: 12px; border: 3px solid #070908; box-shadow: 0 16px 34px rgba(0, 0, 0, .45); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
 .lm-p1 { left: 9%; transform: rotate(-8deg) translateY(5%); }
 .lm-p2 { left: 35.5%; z-index: 2; transform: translateY(-3%); }
@@ -19,20 +15,20 @@ html body main.is-home .active-project-grid > .project.lingomingle-project {
   a:hover .lm-p2 { transform: translateY(-7%); }
   a:hover .lm-p3 { transform: rotate(11deg) translate(7%, 2%); }
 }
-.lm-glyph { position: absolute; z-index: -1; font: 700 clamp(3rem, 7vw, 5.5rem)/1 system-ui, sans-serif; color: rgba(247, 244, 239, .1); animation: lm-float 7s ease-in-out 3 alternate; }
+.lm-glyph { position: absolute; z-index: -1; font: 700 clamp(3rem, 7vw, 5.5rem)/1 system-ui, sans-serif; color: rgba(242, 239, 233, .08); animation: lm-float 5s ease-in-out 2 alternate; }
 .lm-g1 { left: 2%; top: 2%; }
-.lm-g2 { right: 3%; top: 6%; color: rgba(255, 176, 156, .2); animation-delay: -2s; }
-.lm-g3 { left: 46%; top: -3%; color: rgba(159, 208, 174, .18); animation-delay: -4s; }
+.lm-g2 { right: 3%; top: 6%; color: rgba(242, 141, 179, .17); animation-delay: -2s; }
+.lm-g3 { left: 46%; top: -3%; color: rgba(136, 201, 236, .16); animation-delay: -4s; }
 @keyframes lm-float { to { transform: translateY(14px) rotate(6deg); } }
-.lm-stage figcaption { position: absolute; z-index: 3; inset: auto 0 0 0; display: flex; justify-content: space-between; gap: 8px; padding: 18px 12px 9px; font-size: .55rem; letter-spacing: .1em; color: #c9d6cd; background: linear-gradient(transparent, rgba(8, 11, 10, .92)); }
-.lm-credit { display: block; margin-top: 10px; font-size: .62rem; line-height: 1.5; color: #8d9a93; }
+.lm-stage figcaption { position: absolute; z-index: 3; inset: auto 0 0 0; display: flex; justify-content: space-between; gap: 8px; padding: 34px 12px 10px; font-size: .625rem; letter-spacing: .08em; color: #b9bfc2; background: linear-gradient(transparent, #0b0d10 58%); }
+.lm-credit { display: block; margin-top: 10px; font-size: .69rem; line-height: 1.5; color: #8b9398; }
 .lm-credit a { text-decoration: underline; }
 
 .lm-hero .lm-hero-visual .lm-stage { max-width: 760px; margin-inline: auto; }
 .lm-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
 .lm-shot { margin: 0; }
-.lm-shot img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(159, 208, 174, .25); }
-.lm-shot figcaption { margin-top: 8px; font-size: .62rem; letter-spacing: .1em; color: #9fd0ae; }
+.lm-shot img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(255, 255, 255, .1); }
+.lm-shot figcaption { margin-top: 8px; font-size: .69rem; letter-spacing: .08em; color: #a3abaf; }
 
 /* VektorDeck card art: its real pipeline. */
 .art-vekto { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 0 12px; font-size: .56rem; letter-spacing: .08em; }

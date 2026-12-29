@@ -49,9 +49,13 @@ if (!still) {
   }), { threshold: 0 }); // start on first pixel, so a heading is never shown and then hidden again
   document.querySelectorAll('[data-fx]').forEach((el) => seen.observe(el));
 
-  // Looping artwork only runs while it is on screen; off screen it made the whole page scroll less smoothly.
-  const loops = new IntersectionObserver((entries) => entries.forEach(({ isIntersecting, target }) => target.classList.toggle('fx-idle', !isIntersecting)));
-  document.querySelectorAll('[class*="art-"], .lm-stage, .carousel-window, .project-carousel, .project').forEach((el) => loops.observe(el));
+  // Card artwork plays once, starting when it is first seen. Switching it on and off restyled hundreds of elements while scrolling.
+  const loops = new IntersectionObserver((entries) => entries.forEach(({ isIntersecting, target }) => {
+    if (!isIntersecting) return;
+    loops.unobserve(target);
+    target.classList.remove('fx-idle');
+  }));
+  document.querySelectorAll('.card-art, .small-project-motif, .lm-stage').forEach((el) => { el.classList.add('fx-idle'); loops.observe(el); });
 
   // Name only the pressed card, so no other card flies in from off screen on the next page.
   let named = [];
@@ -69,6 +73,23 @@ if (!still) {
   });
 
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    // Cards passing under a resting mouse ran every hover effect mid-scroll, which kept the graphics chip busy.
+    // A clear sheet takes the mouse while the page moves; a click on it goes to what is underneath.
+    const sheet = Object.assign(document.createElement('div'), { hidden: true });
+    sheet.style.cssText = 'position:fixed;inset:0;z-index:70';
+    document.body.append(sheet);
+    let rest;
+    addEventListener('scroll', () => {
+      if (sheet.hidden) sheet.hidden = false;
+      clearTimeout(rest);
+      rest = setTimeout(() => { sheet.hidden = true; }, 140);
+    }, { passive: true });
+    addEventListener('pointermove', (e) => { if (e.movementX || e.movementY) sheet.hidden = true; }, { passive: true });
+    sheet.addEventListener('click', (e) => {
+      sheet.hidden = true;
+      document.elementFromPoint(e.clientX, e.clientY)?.closest('a, button')?.click();
+    });
+
     document.querySelectorAll('main .project').forEach((card) => {
       const glow = Object.assign(document.createElement('span'), { className: 'fx-glow' });
       glow.setAttribute('aria-hidden', 'true');
@@ -95,7 +116,7 @@ if (captures.length) {
     img.replaceWith(open);
     open.append(img);
     open.addEventListener('click', () => {
-      Object.assign(zoom.lastElementChild, { src: img.currentSrc || img.src, alt: img.alt });
+      Object.assign(zoom.lastElementChild, { src: img.src, alt: img.alt });
       zoom.showModal();
     });
   });

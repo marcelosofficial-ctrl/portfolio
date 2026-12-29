@@ -632,7 +632,8 @@ main.is-home .project .status-note {
   border-left-color: rgba(214,255,87,.18);
 }
 main.is-home .project .text-link {
-  margin-top: 26px;
+  margin-top: auto;
+  padding-top: 26px;
   color: #e6e9e6;
 }
 
@@ -915,7 +916,7 @@ main.is-home .home-about-strip h3 {
 .easyflix-product-shot::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(5,7,8,.02) 38%,rgba(5,7,8,.76) 100%)}
 .easyflix-product-shot img{display:block;width:100%;height:auto;aspect-ratio:2047/1151;object-fit:contain;transition:transform .45s cubic-bezier(.22,.7,.2,1),filter .35s ease}
 .easyflix-product-shot:hover img{transform:scale(1.012);filter:saturate(1.04) contrast(1.015)}
-.easyflix-shot-overlay{position:absolute;z-index:2;left:16px;right:16px;bottom:47px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 11px;border:1px solid rgba(255,255,255,.10);background:rgba(7,10,11,.72);backdrop-filter:blur(8px);color:#8e999a;font-size:.48rem;letter-spacing:.11em}
+.easyflix-shot-overlay{position:absolute;z-index:2;left:16px;right:16px;bottom:47px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 11px;border:1px solid rgba(255,255,255,.10);background:rgba(7,10,11,.86);color:#8e999a;font-size:.48rem;letter-spacing:.11em}
 .easyflix-shot-overlay>span{color:var(--accent)}
 .easyflix-shot-overlay>div{display:flex;align-items:center;gap:8px}
 .easyflix-shot-overlay i{width:14px;height:1px;background:rgba(214,255,87,.35);display:block}
@@ -1258,18 +1259,6 @@ main.is-home .easyflix-carousel-shot{
   isolation:isolate;
   overflow:hidden;
   background:#080b0c;
-}
-main.is-home .easyflix-carousel-shot::before{
-  content:"";
-  position:absolute;
-  inset:-18px;
-  z-index:0;
-  background-image:var(--easyflix-backdrop);
-  background-position:center;
-  background-size:cover;
-  filter:blur(18px) saturate(.86);
-  opacity:.58;
-  transform:scale(1.04);
 }
 main.is-home .easyflix-carousel-shot img{
   position:relative;
@@ -2004,22 +1993,6 @@ main.is-home .crashscope-visual::after{
   position:relative;
   isolation:isolate;
 }
-.easyflix-product-shot::after,
-.easyflix-carousel-shot::before{
-  content:"";
-  position:absolute;
-  inset:10px auto 10px 10px;
-  width:5px;
-  z-index:3;
-  pointer-events:none;
-  opacity:.55;
-  background:
-    repeating-linear-gradient(to bottom,
-      rgba(214,255,87,.55) 0 7px,
-      transparent 7px 15px);
-}
-.easyflix-carousel-shot::before{right:10px;left:auto;}
-
 /* RevDev — queue/mission/result rail. */
 main.is-home .revdev-visual{
   position:relative;

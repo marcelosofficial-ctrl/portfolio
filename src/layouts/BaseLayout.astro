@@ -504,6 +504,7 @@ const websiteSchema = {
         let index = Math.max(0, slides.findIndex((slide) => slide.classList.contains('is-active')));
         let timer = 0;
         let userPaused = false;
+        let onScreen = true;
 
         const resetProgress = () => {
           if (!progressBar) return;
@@ -541,7 +542,7 @@ const websiteSchema = {
         };
 
         const scheduleAuto = () => {
-          if (reduceMotion.matches || userPaused || document.hidden || slides.length < 2) return;
+          if (reduceMotion.matches || userPaused || !onScreen || document.hidden || slides.length < 2) return;
           if (shouldPauseForHover() || shouldPauseForFocus()) return;
           if (timer) window.clearTimeout(timer);
           resetProgress();
@@ -627,6 +628,14 @@ const websiteSchema = {
           else scheduleAuto();
         });
 
+        // No slide changes or timer bar while the carousel is scrolled away.
+        if ('IntersectionObserver' in window) new IntersectionObserver(([entry]) => {
+          if (entry.isIntersecting === onScreen) return;
+          onScreen = entry.isIntersecting;
+          if (onScreen) scheduleAuto();
+          else stopAuto();
+        }).observe(carousel);
+
         updateRotationToggle();
         render(index, false);
         scheduleAuto();
@@ -647,7 +656,7 @@ const websiteSchema = {
               io.unobserve(entry.target);
             }
           });
-        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        }, { threshold: 0 });
         targets.forEach((el) => io.observe(el));
       })();
     </script>

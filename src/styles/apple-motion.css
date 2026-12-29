@@ -26,8 +26,6 @@ main .project-carousel .carousel-shot { aspect-ratio: 16 / 9; }
 /* FIX 2: VektorDeck card: the old generic snapshot hid its <img> and drew placeholder bars. Show the real capture, uncropped. */
 main .project-snapshot.vektordeck-card-evidence { padding: 0; gap: 0; justify-content: center; }
 main .project-snapshot.vektordeck-card-evidence > img { display: block; width: 100%; height: auto; }
-/* FIX 3: shadows/glow on lifted cards were clipped by content-visibility:auto on the tier wrapper. */
-main.is-home .project-tier { content-visibility: visible; }
 main.is-home .clock-project .priority-screenshot { margin-top: auto; }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -36,7 +34,7 @@ main.is-home .clock-project .priority-screenshot { margin-top: auto; }
 
   /* individual properties `translate`/`scale` so the older `transform:none !important` rules can't freeze the motion */
   @keyframes apple-rise {
-    from { opacity: 0; translate: 0 34px; scale: .985; }
+    from { opacity: 0; translate: 0 20px; scale: .985; }
     to   { opacity: 1; translate: 0 0; scale: 1; }
   }
   @keyframes apple-fade { from { opacity: 0; } to { opacity: 1; } }
@@ -51,8 +49,8 @@ main.is-home .clock-project .priority-screenshot { margin-top: auto; }
   main .reveal-ready { opacity: 0; transform: none; }
   main .reveal-ready.reveal-in {
     opacity: 1;
-    animation: apple-rise .95s var(--apple-out) backwards;   /* `backwards`: after it ends, hover transforms work normally */
-    animation-delay: calc(var(--i, 0) * 85ms);
+    animation: apple-rise .6s var(--apple-out) backwards;   /* `backwards`: after it ends, hover transforms work normally */
+    animation-delay: calc(var(--i, 0) * 60ms);
   }
   main :is(.active-project-grid, .principle-grid, .focused-project-grid, .project-grid, .about-story-grid, .achievement-grid) > :nth-child(2) { --i: 1; }
   main :is(.active-project-grid, .principle-grid, .focused-project-grid, .project-grid, .about-story-grid, .achievement-grid) > :nth-child(3) { --i: 2; }
@@ -320,14 +318,10 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
 @media (max-width: 760px) { .card-art.in-carousel { display: none; } }
 
 @media (prefers-reduced-motion: no-preference) {
-  @keyframes art-flow { to { stroke-dashoffset: -16; } }
-  @keyframes art-halo { from { scale: .6; opacity: .9; } to { scale: 1.5; opacity: 0; } }
   @keyframes art-draw { 0% { stroke-dasharray: 1; stroke-dashoffset: 1; } 55%, 100% { stroke-dasharray: 1; stroke-dashoffset: 0; } }
   @keyframes art-scan { 0%, 100% { transform: translateX(3cqw); } 50% { transform: translateX(calc(97cqw - 2px)); } }
   @keyframes art-cell { 50% { opacity: calc(var(--o) * .45); } }
-  .art-revdev .flow { animation: art-flow 1.4s linear infinite; animation-delay: var(--d, 0s); }
-  .art-revdev .halo { animation: art-halo 2.6s ease-out infinite; animation-delay: var(--d, 0s); }
-  .art-crashscope .trace { animation: art-draw 4.5s cubic-bezier(.4, 0, .2, 1) infinite; }
+  .art-crashscope .trace { animation: art-draw 2.4s cubic-bezier(.4, 0, .2, 1) infinite; }
   .art-retro { container-type: inline-size; }
   .art-retro .scanline { left: 0; animation: art-scan 6s cubic-bezier(.45, 0, .55, 1) infinite; }
   .art-vektordeck .cells .m { animation: art-cell 3.4s ease-in-out infinite; animation-delay: var(--d); }
@@ -632,9 +626,7 @@ html[lang="ja"] main.is-home .carousel-slide-copy h2 { letter-spacing: 0; }   /*
    PASS 12 — phone card compaction + Core swipe rail + pager dots; desktop carousel hints; filmstrip only on EasyFlix
    ====================================================================== */
 
-/* The EasyFlix "filmstrip" edge was inherited by the CrashScope and RevDev screenshots (it showed up as chunky olive squares). */
-main .crashscope-project .easyflix-product-shot::after,
-main .revdev-project .easyflix-product-shot::after { content: none !important; }
+main .easyflix-product-shot::after { content: none !important; }
 
 /* Slide counter, shown on every screen size */
 .carousel-count { position: absolute; z-index: 7; top: 18px; right: 22px; font-size: .58rem; letter-spacing: .16em; color: #6f797d; pointer-events: none; }
