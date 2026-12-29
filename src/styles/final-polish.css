@@ -632,7 +632,8 @@ main.is-home .project .status-note {
   border-left-color: rgba(214,255,87,.18);
 }
 main.is-home .project .text-link {
-  margin-top: 26px;
+  margin-top: auto;
+  padding-top: 26px;
   color: #e6e9e6;
 }
 
