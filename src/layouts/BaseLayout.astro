@@ -20,6 +20,7 @@ import '../styles/motion-fx.css';
 import '../styles/sleek.css';
 import '../styles/lingomingle.css';
 import '../styles/slide-motion.css';
+import '../styles/page-motion.css';
 
 interface Props {
   title?: string;
@@ -343,6 +344,7 @@ const websiteSchema = {
         opacity:.82;
       }
       html[lang="ja"] .language-toggle > i { transform:translateX(100%); }
+      html[lang="ja"] .language-toggle > i::after { content:none; } /* the label fills the pill, the dot would sit on its last letter */
       .language-toggle:hover,
       .language-toggle:focus-visible {
         border-color:rgba(214,255,87,.27);
@@ -500,8 +502,9 @@ const websiteSchema = {
         const liveRegion = carousel.querySelector('[data-carousel-live]');
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
         const intervalMs = 6500;
-        const playLabel = document.documentElement.lang === 'ja' ? '自動切り替えを開始' : 'Start automatic slide rotation';
-        const pauseLabel = document.documentElement.lang === 'ja' ? '自動切り替えを停止' : 'Stop automatic slide rotation';
+        const playLabel = document.documentElement.lang === 'ja' ? '自動切り替えを再生' : 'Play automatic slide rotation';
+        const pauseLabel = document.documentElement.lang === 'ja' ? '自動切り替えを停止' : 'Pause automatic slide rotation';
+        const [playText, pauseText] = document.documentElement.lang === 'ja' ? ['再生', '停止'] : ['PLAY', 'PAUSE'];
         let index = Math.max(0, slides.findIndex((slide) => slide.classList.contains('is-active')));
         let timer = 0;
         let userPaused = false;
@@ -532,7 +535,7 @@ const websiteSchema = {
         const updateRotationToggle = () => {
           if (!rotationToggle) return;
           rotationToggle.setAttribute('aria-label', userPaused ? playLabel : pauseLabel);
-          rotationToggle.textContent = userPaused ? 'PLAY' : 'PAUSE';
+          rotationToggle.textContent = userPaused ? playText : pauseText;
         };
 
         const finePointerHover = window.matchMedia('(hover: hover) and (pointer: fine)');
@@ -647,7 +650,7 @@ const websiteSchema = {
       (() => {
         const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
         if (reduce.matches) return;
-        const targets = document.querySelectorAll('main .case-section, main .project, main .about-story-grid > *, main .principle-grid > *');
+        const targets = document.querySelectorAll('main .case-section, main .project, main :is(.about-story-grid, .principle-grid, .achievement-grid, .bento-proof, .model-grid, .failure-grid, .field-grid, .skill-matrix, .current-focus-grid, .lm-gallery, .field-note, .about-manifesto, .about-contact) > *, main .section-head, main .pipeline-diagram, main .architecture-flow, main .rules-table');
         if (!targets.length || !('IntersectionObserver' in window)) return;
         targets.forEach((el) => el.classList.add('reveal-ready'));
         const io = new IntersectionObserver((entries) => {

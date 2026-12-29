@@ -57,6 +57,9 @@ if (!still) {
   }));
   document.querySelectorAll('.card-art, .lm-stage').forEach((el) => { el.classList.add('fx-idle'); loops.observe(el); });
 
+  // Scrolled down, the header is out of sight: its line and pill must not fly in from there. See page-motion.css.
+  ['pageswap', 'pagereveal'].forEach((when) => addEventListener(when, () => document.documentElement.classList.toggle('vt-deep', scrollY > 40)));
+
   // Name only the pressed card, so no other card flies in from off screen on the next page.
   let named = [];
   addEventListener('click', (e) => {

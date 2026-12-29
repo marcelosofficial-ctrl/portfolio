@@ -36,7 +36,7 @@ const releaseURL = '';
         <p>All of this is in the code, covered by tests and shown here from a web preview. The app opens on an iPhone in Expo Go. A full test on phones is still ahead.</p>
       </article>
       <article class="bento-card"><span class="mono">WORDS</span><strong>12,696</strong><small>6,859 Japanese, 5,837 Korean</small></article>
-      <article class="bento-card"><span class="mono">TESTS</span><strong>816</strong><small>passed · local run</small></article>
+      <article class="bento-card"><span class="mono">TESTS</span><strong>836</strong><small>passed · local run</small></article>
       <article class="bento-card"><span class="mono">CONVERSATIONS</span><strong>54</strong><small>27 in each language</small></article>
     </div>
   </section>
@@ -48,12 +48,14 @@ const releaseURL = '';
       <p>Captured from the current build running in a browser.</p>
     </div>
     <div class="lm-gallery">
-      <figure class="lm-shot"><img src={baseURL + 'lingomingle/learn.webp'} alt="Learn screen: the course path, the library and a review tile" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">LEARN</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/learn.webp'} alt="Learn screen: the course path, everyday words, the library and a review tile" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">LEARN</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/everyday.webp'} alt="Korean word card for hada, to do, with buttons to hear it, see clips and write it" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">EVERYDAY WORDS</figcaption></figure>
       <figure class="lm-shot"><img src={baseURL + 'lingomingle/draw.webp'} alt="Writing screen: the letter あ is drawn stroke by stroke" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">WRITING</figcaption></figure>
       <figure class="lm-shot"><img src={baseURL + 'lingomingle/chat.webp'} alt="Korean chat: three possible answers to an offer of tangerines" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">CONVERSATION</figcaption></figure>
       <figure class="lm-shot"><img src={baseURL + 'lingomingle/story-japanese.webp'} alt="Japanese story with readings above the kanji" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">STORIES</figcaption></figure>
       <figure class="lm-shot"><img src={baseURL + 'lingomingle/library.webp'} alt="Korean word library in sets of twelve" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">LIBRARY</figcaption></figure>
       <figure class="lm-shot"><img src={baseURL + 'lingomingle/progress.webp'} alt="Progress screen with both mascots" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">PROGRESS</figcaption></figure>
+      <figure class="lm-shot"><img src={baseURL + 'lingomingle/room.webp'} alt="The mascots' room: looks and things to unlock by passing levels" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">REWARDS</figcaption></figure>
     </div>
     <p class="lm-credit">Dictionary data: <a href="https://krdict.korean.go.kr" target="_blank" rel="noreferrer">Korean Basic Dictionary (한국어기초사전)</a> © National Institute of Korean Language (국립국어원), <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" target="_blank" rel="noreferrer">CC BY-SA 2.0 KR</a>. Filtered and reformatted. Japanese words: <a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noreferrer">JMdict</a> © EDRDG, CC BY-SA 4.0. Levels: Jonathan Waller, CC BY. Kana and kanji strokes: <a href="https://kanjivg.tagaini.net" target="_blank" rel="noreferrer">KanjiVG</a> © Ulrich Apel, CC BY-SA 3.0.</p>
   </section>
@@ -66,6 +68,7 @@ const releaseURL = '';
     <div class="case-long-copy">
       <p>Expo and React Native with TypeScript. Review history is stored as append-only events in a versioned SQLite database, so a retry cannot count an answer twice and the quiz schedule can be rebuilt from the history.</p>
       <p>A Python pipeline turns an openly licensed dictionary into the app's word pack. The app has no account, sync or analytics.</p>
+      <p>The first words are the ones people say most: 264 in each language, ranked by how often they appear in film and series subtitles.</p>
       <p>The two mascots, a sushi and a kimbap, are drawn and moved by code. They know 148 moves, each one flows into the next, and only the parts that move are redrawn. Change the language and one spins round into the other.</p>
       <p>I direct the product and the engineering, working with AI coding assistants, and check the work with automated tests.</p>
       <p>Still ahead: a full test on real phones with a screen reader, a check of the new texts by native speakers, and a store release.</p>

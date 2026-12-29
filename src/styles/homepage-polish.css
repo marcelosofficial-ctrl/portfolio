@@ -282,20 +282,6 @@ main.is-home .home-about-strip {
   scroll-margin-top:96px;
 }
 
-/* Progressive rendering optimization for long pages. Browsers without support simply ignore it. */
-@supports (content-visibility:auto) {
-  .case-section,
-  .about-manifesto,
-  .resume-section,
-  .contact-paths,
-  .about-contact {
-    content-visibility:auto;
-    contain-intrinsic-size:auto 620px;
-  }
-  .case-section { contain-intrinsic-size:auto 760px; }
-  .resume-section { contain-intrinsic-size:auto 360px; }
-}
-
 /* Respect users who explicitly ask their OS/browser for stronger contrast. */
 @media (prefers-contrast:more) {
   :root {

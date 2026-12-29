@@ -66,7 +66,6 @@ main.is-home .hero-actions .button {
 .mono,
 .eyebrow,
 .project-state,
-.identity-proof strong,
 .active-build-visual,
 .active-build-visual b,
 .decision-item b,
@@ -84,6 +83,8 @@ code,
 kbd {
   font-variant-numeric: slashed-zero tabular-nums;
 }
+
+.identity-proof strong { font-variant-numeric: tabular-nums; } /* large figures read as figures, not as code */
 
 /* Small interface labels stay medium, never hairline. Focus rings stay. */
 .art-label,

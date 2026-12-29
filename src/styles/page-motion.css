@@ -1,0 +1,41 @@
+/* Motion for every page but the carousel: openings, card rows, diagrams, header and phone menu.
+   Each piece arrives once, in reading order, then rests. Only opacity, translate and scale, so nothing on the page shifts. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Openings: words one after another, the panel springs in beside them, then its rows light up from top to bottom. */
+  :is(.case-title-block, .about-hero-copy, .resume-head, .contact-hero > div:first-child, .case-status-panel, .contact-panel, .about-profile-panel) { animation: none; } /* phones moved the whole block at once */
+  :is(.case-title-block, .about-hero-copy, .resume-head, .contact-hero > div:first-child) > * { animation: page-in .6s var(--apple-out) calc(var(--n, 0) * 55ms) backwards; }
+  :is(.case-status-panel, .contact-panel, .about-profile-panel) { animation: page-panel .8s var(--apple-spring, var(--apple-out)) .14s backwards; }
+  :is(.case-status-panel, .contact-panel, .about-card) > div { animation: page-row .45s var(--apple-out) calc(.3s + var(--n, 0) * 50ms) backwards; }
+  .case-hero > .hero-visual:not(.lm-hero-visual), .easyflix-hero-showcase { animation: page-panel .9s var(--apple-spring, var(--apple-out)) .2s backwards; }
+
+  /* Card rows come in piece by piece (BaseLayout watches each card); the number lands just after its card. */
+  main :is(.bento-proof, .model-grid, .failure-grid, .field-grid, .skill-matrix, .current-focus-grid, .lm-gallery) > * { --i: var(--n, 0); }
+  .bento-card.reveal-in > strong { transform-origin: 0 100%; animation: page-land .55s var(--apple-spring, var(--apple-out)) calc(.16s + var(--n, 0) * 60ms) backwards; }
+
+  /* Diagrams: each step waits for the one before it, so the order of the flow is visible. */
+  :is(.pipeline-diagram, .architecture-flow).reveal-in > * { animation: page-in .45s var(--apple-out) calc(.08s + var(--n, 0) * 70ms) backwards; }
+  :is(.pipeline-diagram, .architecture-flow).reveal-in > :is(.pipe-arrow, .arch-arrow) { animation-name: page-arrow; }
+  .rules-table.reveal-in > .rule-row { animation: page-row .45s var(--apple-out) calc(var(--n, 0) * 45ms) backwards; }
+
+  :is(.case-title-block, .about-hero-copy, .resume-head, .contact-hero > div:first-child, .case-status-panel, .contact-panel, .about-card, .bento-proof, .model-grid, .failure-grid, .field-grid, .skill-matrix, .current-focus-grid, .lm-gallery, .pipeline-diagram, .architecture-flow, .rules-table) {
+    > :nth-child(2) { --n: 1; } > :nth-child(3) { --n: 2; } > :nth-child(4) { --n: 3; } > :nth-child(5) { --n: 4; } > :nth-child(6) { --n: 5; }
+    > :nth-child(7) { --n: 6; } > :nth-child(8) { --n: 7; } > :nth-child(9) { --n: 8; } > :nth-child(n + 10) { --n: 9; }
+  }
+
+  /* Phone menu: it drops from its button and the lines follow. */
+  .mobile-nav { transform-origin: calc(100% - 26px) 0; animation: page-menu .26s var(--apple-out); }
+  .mobile-nav nav > a { animation: page-in .3s var(--apple-out) calc(var(--n, 0) * 28ms) backwards; }
+  .mobile-nav nav > :nth-child(2) { --n: 1; } .mobile-nav nav > :nth-child(3) { --n: 2; } .mobile-nav nav > :nth-child(4) { --n: 3; } .mobile-nav nav > :nth-child(5) { --n: 4; }
+
+  /* Header, from page to page: the green line glides to the new item, the language pill slides across. */
+  :root:not(.vt-deep) .site-header nav > a[aria-current="page"]::after { view-transition-name: nav-line; }
+  :root:not(.vt-deep) .language-toggle > i { view-transition-name: lang-pill; }
+  ::view-transition-group(nav-line), ::view-transition-group(lang-pill) { animation-duration: .42s; animation-timing-function: var(--apple-spring, cubic-bezier(.16, 1, .3, 1)); }
+
+  @keyframes page-in { from { opacity: 0; translate: 0 14px; } }
+  @keyframes page-panel { from { opacity: 0; translate: 0 18px; scale: .97; } }
+  @keyframes page-row { from { opacity: 0; translate: 12px 0; } }
+  @keyframes page-land { from { opacity: 0; scale: .8; } }
+  @keyframes page-arrow { from { opacity: 0; translate: -10px 0; } }
+  @keyframes page-menu { from { opacity: 0; scale: .96; translate: 0 -6px; } }
+}

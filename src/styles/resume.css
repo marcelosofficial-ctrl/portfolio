@@ -33,16 +33,6 @@
 
 /* Supporting-pages cohesion pass */
 .resume-page { position:relative; }
-.resume-page::before {
-  content:"RÉSUMÉ / PROFESSIONAL PROFILE";
-  position:absolute;
-  right:0;
-  top:28px;
-  color:#414a4e;
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  font-size:.47rem;
-  letter-spacing:.15em;
-}
 .resume-toolbar {
   padding-bottom:18px;
   border-bottom:1px solid rgba(255,255,255,.075);
@@ -258,16 +248,6 @@
   .resume-variant span { font-size:.72rem !important; }
   .resume-variant strong { font-size:.83rem !important; }
   .resume-variant small { font-size:.72rem !important; line-height:1.36 !important; }
-  .resume-variant.active::before {
-    content:"CURRENT";
-    position:absolute;
-    right:10px;
-    top:10px;
-    color:#83905f;
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    font-size:.42rem;
-    letter-spacing:.1em;
-  }
 
   .resume-section {
     padding:24px 0 !important;
