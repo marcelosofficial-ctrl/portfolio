@@ -29,8 +29,8 @@ const projects: Record<string, Project> = {
     href: '',
     problem: '好きなものを通して、少しずつ日本語と韓国語を学べるアプリを作っています。',
     architecture: 'Expo、React Native、TypeScript。復習履歴は端末内のSQLiteに追記型のイベントとして保存し、クイズの予定は履歴から再構成します。辞書データはPythonのパイプラインで単語パックに変換します。アカウント、同期、解析はありません。',
-    evidence: '単語12,696語(日本語6,859語、韓国語5,837語)、会話54本、自動テスト813件成功(ローカル実行)。iPhoneのExpo Goで起動しますが、実機での本格的な確認はこれからです。',
-    lessons: 'AIコーディングアシスタントを使いながら、製品と技術の方針を自分で決め、自動テストで確認しています。二つのマスコットはコードで描いて動かしており、148種類の動きが途切れずにつながります。今後は実機とスクリーンリーダーでの確認、ネイティブスピーカーによる文章の確認、ストア公開です。'
+    evidence: '単語12,696語(日本語6,859語、韓国語5,837語)、会話54本、自動テスト816件成功(ローカル実行)。iPhoneのExpo Goで起動しますが、実機での本格的な確認はこれからです。',
+    lessons: 'AIコーディングアシスタントを使いながら、製品と技術の方針を自分で決め、自動テストで確認しています。二つのマスコットはコードで描いて動かしており、148種類の動きが途切れずにつながります。言語を切り替えると、片方がくるりと回ってもう片方に変わります。今後は実機とスクリーンリーダーでの確認、ネイティブスピーカーによる文章の確認、ストア公開です。'
   },
   crashscope: {
     title: 'CrashScope',
@@ -173,7 +173,7 @@ const slug = Astro.params.slug as string;
 const project = projects[slug];
 const englishPath = `/projects/${slug}/`;
 const scanParts: Record<string, [string, string, string]> = {
-  lingomingle: ['課題', '構造', '813'],
+  lingomingle: ['課題', '構造', '816'],
   crashscope: ['課題', '構造', '266/266'],
   easyflix: ['課題', '手順', '219'],
   vektordeck: ['課題', '構造', 'CI 63'],
