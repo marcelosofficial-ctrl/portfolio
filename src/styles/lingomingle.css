@@ -15,7 +15,7 @@ html body main.is-home .active-project-grid > .project.lingomingle-project {
   a:hover .lm-p2 { transform: translateY(-7%); }
   a:hover .lm-p3 { transform: rotate(11deg) translate(7%, 2%); }
 }
-.lm-glyph { position: absolute; z-index: -1; font: 700 clamp(3rem, 7vw, 5.5rem)/1 system-ui, sans-serif; color: rgba(242, 239, 233, .08); animation: lm-float 7s ease-in-out 3 alternate; }
+.lm-glyph { position: absolute; z-index: -1; font: 700 clamp(3rem, 7vw, 5.5rem)/1 system-ui, sans-serif; color: rgba(242, 239, 233, .08); animation: lm-float 5s ease-in-out 2 alternate; }
 .lm-g1 { left: 2%; top: 2%; }
 .lm-g2 { right: 3%; top: 6%; color: rgba(242, 141, 179, .17); animation-delay: -2s; }
 .lm-g3 { left: 46%; top: -3%; color: rgba(136, 201, 236, .16); animation-delay: -4s; }

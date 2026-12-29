@@ -299,11 +299,11 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
     ) : slug === 'easyflix' ? (
       <div class="easyflix-case-media-grid">
         <figure class="case-media-card">
-          <img src={`${baseURL}easyflix/home.webp`} alt="EasyFlixの実際のホーム画面" width="3838" height="2158" loading="eager" decoding="async" />
+          <img src={`${baseURL}easyflix/home.webp`} srcset={`${baseURL}easyflix/home-1920.webp 1920w, ${baseURL}easyflix/home.webp 3838w`} sizes="(min-width: 1240px) 1180px, 96vw" alt="EasyFlixの実際のホーム画面" width="3838" height="2158" loading="eager" decoding="async" />
           <figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>HOME · 3838×2158</b></figcaption>
         </figure>
         <figure class="case-media-card">
-          <img src={`${baseURL}easyflix/library.webp`} alt="EasyFlixの実際のライブラリ画面" width="3838" height="2158" loading="lazy" decoding="async" />
+          <img src={`${baseURL}easyflix/library.webp`} srcset={`${baseURL}easyflix/library-1920.webp 1920w, ${baseURL}easyflix/library.webp 3838w`} sizes="(min-width: 1240px) 1180px, 96vw" alt="EasyFlixの実際のライブラリ画面" width="3838" height="2158" loading="lazy" decoding="async" />
           <figcaption class="mono"><span>REAL PRODUCT CAPTURE</span><b>LIBRARY · 3838×2158</b></figcaption>
         </figure>
       </div>

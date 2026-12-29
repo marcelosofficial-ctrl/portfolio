@@ -100,7 +100,6 @@ main.is-home .active-project-grid .project > :first-child { flex-wrap: wrap; row
 /* Decorative loops end on their own (nothing moves beside text for more than a few seconds). */
 html body .card-art *, html body .small-project-motif b, html body .small-project-motif i::after,
 html body main .revdev-badge::before, html body main .carousel-peek::after { animation-iteration-count: 1 !important; }
-html body .art-revdev .flow { animation-iteration-count: 3 !important; }
 html body .art-retro .scanline, html body .small-project-motif i::after { animation-duration: 3s !important; }
 html body main .identity-hero::before, html body .identity-dot { animation: none !important; }
 

@@ -284,9 +284,6 @@ main.is-home .home-about-strip {
 
 /* Progressive rendering optimization for long pages. Browsers without support simply ignore it. */
 @supports (content-visibility:auto) {
-  main.is-home .project-tier,
-  main.is-home .field-note,
-  main.is-home .home-about-strip,
   .case-section,
   .about-manifesto,
   .resume-section,
@@ -382,9 +379,6 @@ main.is-home .home-about-strip {
   main.is-home .focused-project-grid > .project{
     min-width:0;
     width:100%;
-  }
-  main.is-home .project-tier:has(> .project-tier-head h3){
-    min-width:0;
   }
   main.is-home .project-tier .project-tier-head{
     grid-template-columns:minmax(0,1fr) minmax(240px,.62fr);
