@@ -30,3 +30,10 @@ The supplied demos looped and rebuilt the DOM. Here each plays once, keeps its s
 - https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations
 - https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
 - https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/motion
+
+## Second motion pass (branch design/motion2-2026-12-28, not merged)
+- Layout fixes: phone closing panels and quote padding, tier heading alignment, slide 05 counter overlap.
+- Desktop hero carousel is one column, so the capture is large.
+- Card to case study: the pressed card's title (all pages) and capture (EN, desktop) travel to the case hero.
+- LingoMingle card title: letters hop in once.
+- Open: phone-size headless Chrome sometimes skips the page transition ("opt-in disabled"), also on main; not checked on a real phone.

@@ -106,8 +106,11 @@ html body main .identity-hero::before, html body .identity-dot { animation: none
 
 /* Scroll motion. Cards drift with the page (the timeline sits on the grid, so the phone swipe rail cannot capture it). */
 @media (prefers-reduced-motion: no-preference) {
-  .easyflix-project .priority-screenshot img, .easyflix-hero-showcase img { view-transition-name: easyflix-shot; }
-  ::view-transition-group(easyflix-shot) { animation-duration: .5s; animation-timing-function: cubic-bezier(.16, 1, .3, 1); }
+  /* The pressed card's title and capture fly into the case study (the card side is named in motion-fx.js). */
+  .case-hero h1 { width: fit-content; view-transition-name: case-title; }
+  /* Phones keep the capture below the first screen, so only the title travels there. */
+  @media (min-width: 761px) { .case-hero :is(.case-shot, .easyflix-hero-showcase img, .lm-stage) { view-transition-name: case-shot; } }
+  ::view-transition-group(case-title), ::view-transition-group(case-shot) { animation-duration: .5s; animation-timing-function: cubic-bezier(.16, 1, .3, 1); }
 
   @supports (animation-timeline: view()) {
     main :is(.project, .priority-screenshot) { overflow: clip; }
@@ -169,3 +172,30 @@ html body main:has(.identity-hero) .project-state.is-split { display: flex; flex
 .project-state.is-split > i { display: none; }
 .project-state.is-split > span { white-space: nowrap; padding: 6px 10px; border: 1px solid rgba(214, 255, 87, .3); border-radius: 980px; background: rgba(214, 255, 87, .04); }
 .project-state.is-split > span:first-child { border-color: rgba(229, 201, 111, .42); color: #e5c96f; }
+
+/* Broken layouts (2026-12-28 screenshot pass). */
+/* The closing strips have a box border but the phone rules removed their side padding. */
+main:has(.identity-hero) .home-about-strip { padding-inline: clamp(18px, 2.2vw, 32px) !important; }
+/* The phone rule zeroed the quote's side margins, so the opening quote mark left the screen. */
+.field-note.wrap { margin-inline: auto; }
+/* The tier label and intro were right-aligned, leaving the label floating mid-row. */
+main .project-tier .project-tier-head p { text-align: left; }
+/* The 05 slide's pill ran under the slide counter. */
+.carousel-small-projects-slide .project-top { padding-right: 64px; }
+
+/* Desktop hero carousel: one column, so the capture is large instead of a 216px thumbnail beside 3-word lines. */
+@media (min-width: 1101px) {
+  main:has(.identity-hero) .project-carousel-slide:not(.carousel-small-projects-slide) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 16px; padding-bottom: 100px; }
+  main:has(.identity-hero) .project-carousel-slide .carousel-visual-column { align-self: stretch; width: 100%; max-width: none; min-height: 0; }
+  main:has(.identity-hero) .project-carousel-slide :is(.carousel-visual, .carousel-console) { flex: 1 1 0; aspect-ratio: auto; width: 100%; max-width: none; min-height: 0 !important; height: auto !important; overflow: hidden; }
+  main:has(.identity-hero) .project-carousel-slide .carousel-visual img { position: absolute; inset: 0; width: 100%; height: calc(100% - 30px); }
+  main:has(.identity-hero) .project-carousel-slide .carousel-visual figcaption { min-height: 30px; padding: 0 14px; align-items: center; background: none; }
+  main:has(.identity-hero) .project-carousel-slide .carousel-console::after { display: none; }
+  main:has(.identity-hero) .project-carousel-slide .card-art.in-carousel { display: none; }
+  main:has(.identity-hero) .project-carousel-slide .revdev-badge { position: absolute; top: 44px; right: 72px; width: 68px; height: 68px; grid-template-columns: 68px; }
+  main:has(.identity-hero) .project-carousel-slide .revdev-badge img { width: 68px; height: 68px; }
+}
+
+/* Case-study hero capture, at the top of the status card (was a 2560px screenshot squeezed into a 96px icon). */
+.case-shot { display: block; width: 100%; height: auto; margin-bottom: 16px; border: 1px solid var(--line-soft); border-radius: 10px; }
+.case-hero .hero-visual:has(> .revdev-providers:only-child) { grid-template-columns: minmax(0, 1fr); }
