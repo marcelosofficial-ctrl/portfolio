@@ -122,7 +122,6 @@ main .project-snapshot {
 }
 
 
-
 /* Mobile menu: lock scroll and dim the page when open */
 @media (max-width: 820px) {
   body.nav-open { overflow: hidden; }
@@ -215,8 +214,6 @@ main .project-snapshot {
     from { opacity: 0; transform: translateY(-8px); }
     to { opacity: 1; transform: none; }
   }
-
-
 
 
 }
@@ -716,7 +713,6 @@ main .button.primary:hover {
    Raise unreadable meta labels (previously ~6.7px) to a minimum 11.5px on small screens,
    improve contrast, and tighten spacing rhythm for Apple-grade mobile polish. */
 @media (max-width: 820px) {
-  .small-project-motif small,
   .carousel-small-card small,
   .carousel-small-meta,
   .about-profile-panel::before,
@@ -726,16 +722,12 @@ main .button.primary:hover {
     line-height: 1.3;
     color: #a8b0b4;
   }
-  .small-project-motif small {
-    letter-spacing: 0.04em;
-  }
   /* Slightly more air under hero and between cards on mobile */
   .identity-hero { padding-bottom: 24px; }
   .project-tier { margin-top: 48px; }
   .carousel-small-grid { gap: 12px; }
 }
 @media (max-width: 390px) {
-  .small-project-motif small,
   .carousel-small-meta {
     font-size: .72rem !important;
   }

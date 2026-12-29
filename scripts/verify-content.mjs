@@ -25,6 +25,8 @@ if (process.argv.includes('--write')) {
     'CrashScope 1.3 is the current development line; CrashScope 1.2.0 remains the public release with a native Windows desktop shell and 266/266 automated tests. Primary AMD validation and genuine second-PC validation on Windows 10 / Intel Core i5-3210M / Intel HD Graphics 4000 both passed; NVIDIA real-hardware validation remains outstanding.',
     // 2026-12-29, LingoMingle joined the home carousel: the same slides, one number further.
     '/ 05', '03 · Developer infrastructure', '04 · Computer vision / resale', '05 · Focused tools', '03 · 開発インフラ', '04 · コンピュータビジョン / リセール', '05 · 小さなツール',
+    // 2026-12-29, owner asked for a moving scene on every slide: the Retro table became a shelf with the same numbers, the small tools show their job.
+    'FIELD / DECISION PIPELINE', 'INPUT', 'INVENTORY', 'PRICE EVIDENCE', '49 PHYSICAL COPIES', '48 DIRECTLY READABLE', '55 COMPATIBLE OBS.', 'NOW', 'RAINMETER', 'MANIFEST / MATCH', '− OLD', '+ NEW',
   ]);
   for (const [page, old] of Object.entries(JSON.parse(readFileSync(file, 'utf8')))) {
     const all = now[page] ? read(page).replace(/<[^>]+>/g, ' ') : ''; // all text, including one-character separators such as ·

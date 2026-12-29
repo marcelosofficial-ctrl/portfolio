@@ -92,10 +92,6 @@ html .lm-slide-stage .lm-p3 { left: calc(50% + var(--phone) * .47); }
 }
 
 /* Same words in the app's two languages. */
-.art-lingo { display: flex; align-items: center; gap: 10px; padding: 22px 14px 0; }
-.art-lingo b { flex: none; padding: 7px 12px; border-radius: 11px; font: 650 .92rem/1.2 system-ui, sans-serif; color: #33202a; background: linear-gradient(160deg, #ffd3e1, #f5a8c5); }
-.art-lingo b + i + b { color: #122a3a; background: linear-gradient(160deg, #cdeafb, #8ccbf0); }
-.art-lingo i { flex: 1; min-width: 10px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #f5a8c5, #8ccbf0); }
 
 /* When the slide comes in, the screens are dealt from the middle one, then the two pop up, wave and blink. Each move ends by itself. */
 @media (prefers-reduced-motion: no-preference) {

@@ -55,7 +55,7 @@ if (!still) {
     loops.unobserve(target);
     target.classList.remove('fx-idle');
   }));
-  document.querySelectorAll('.card-art, .small-project-motif, .lm-stage').forEach((el) => { el.classList.add('fx-idle'); loops.observe(el); });
+  document.querySelectorAll('.card-art, .lm-stage').forEach((el) => { el.classList.add('fx-idle'); loops.observe(el); });
 
   // Name only the pressed card, so no other card flies in from off screen on the next page.
   let named = [];
