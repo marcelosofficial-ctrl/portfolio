@@ -105,3 +105,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 73b | Language toggle labels fixed in layout style | pushed c4953f9 |
 
 | 74 | Clearer mobile header and menu | pushed 637a058 | UNIT_74_MOBILE_MENU_2027-01-01.md |
+
+| 75 | Mobile home hero less cramped | pushed 7e4d7a1 | UNIT_75_MOBILE_HERO_2027-01-01.md |
