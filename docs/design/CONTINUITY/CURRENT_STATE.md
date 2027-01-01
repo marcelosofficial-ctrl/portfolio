@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 70 Japanese About/Contact headlines pushed (`9f41eb6`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Japanese tracking confirmed. Unit 69 bento copy pushed (`ce74257`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 67 did not change computed Japanese name tracking. Unit 68 forces it (`a863a45`). Preservation remains 6c42fcf.
 **Latest:** Unit 67 Japanese tracking reset pushed (`4e7f11a`). LinkedIn still parked. Preservation remains 6c42fcf.
