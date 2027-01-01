@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 62 proof tables and chips pushed (`55bbc7d`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** LinkedIn owner step parked (dates/titles). Unit 61 Contact material pushed (`70781e0`). Preservation remains 6c42fcf.
 **Latest:** Unit 60 About story and résumé cadence pushed (`481eb23`). Preservation remains 6c42fcf.
 **Latest:** Footer wordmark confirmed clear of the edge. Unit 59 principles and case headings pushed (`a2fa230`). Preservation remains 6c42fcf.
