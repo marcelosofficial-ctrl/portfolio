@@ -111,3 +111,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 76 | Mobile case-study hero opened | pushed b00a7d9 | UNIT_76_MOBILE_CASE_HERO_2027-01-01.md |
 
 | 76b | Mobile status panel room forced | pushed e010be5 |
+
+| 77 | Mobile About headline and story opened | pushed c1e1b67 | UNIT_77_MOBILE_ABOUT_2027-01-01.md |

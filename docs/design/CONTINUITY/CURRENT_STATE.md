@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 77 mobile About pushed (`c1e1b67`). Real-phone check still open. LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 76 mobile case hero pushed (`b00a7d9`). Real-phone check still open. LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 75 mobile hero pushed (`7e4d7a1`). Real-phone check still open. LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Toggle labels confirmed. Unit 74 mobile menu pushed (`637a058`). LinkedIn still parked. Preservation remains 6c42fcf.
