@@ -95,3 +95,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 69 | Brighter bento proof copy | pushed ce74257 | UNIT_69_BENTO_COPY_2027-01-01.md |
 
 | 70 | Japanese About and Contact headlines opened | pushed 9f41eb6 | UNIT_70_JA_ABOUT_CONTACT_2027-01-01.md |
+
+| 71 | Japanese résumé labels opened, dates brighter | pushed d3c8fab | UNIT_71_RESUME_CADENCE_2027-01-01.md |
