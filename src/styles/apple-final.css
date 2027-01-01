@@ -198,3 +198,20 @@ main.is-home .carousel-small-card p {
     padding-bottom: 72px;
   }
 }
+
+/* Unit 67: Japanese display type.
+   Japanese headlines were still tracked tight. Apple sets Japanese tracking to 0. */
+html[lang="ja"] main .identity-name,
+html[lang="ja"] main h1,
+html[lang="ja"] main .carousel-slide-copy h2,
+html[lang="ja"] main .section-head h2,
+html[lang="ja"] main .project h3,
+html[lang="ja"] main .case-section-heading h2,
+html[lang="ja"] main .carousel-small-header h2,
+html[lang="ja"] main .carousel-small-card h3 {
+  letter-spacing: 0;
+}
+html[lang="ja"] main .identity-name,
+html[lang="ja"] main h1 {
+  line-height: 1.12;
+}
