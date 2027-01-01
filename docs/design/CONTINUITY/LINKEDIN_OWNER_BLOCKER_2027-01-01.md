@@ -6,7 +6,6 @@
 ## What is ready
 - `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`
 - `docs/design/LINKEDIN_PASTE_READY_2026-12-25.md`
-- `docs/design/LINKEDIN_5MIN_OVERHAUL_2026-12-25.md`
 
 Kit is prepared and reconciled to the live site and public GitHub. No LinkedIn account was accessed or changed.
 
