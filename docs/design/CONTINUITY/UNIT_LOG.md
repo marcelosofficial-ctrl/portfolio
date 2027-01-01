@@ -65,3 +65,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 54 | Case hero air, larger home display, quieter card lift | pushed afc5441 | UNIT_54_HERO_CADENCE_CARD_HOVER_2027-01-01.md |
 
 | 55 | Soft material shadows on portrait and screenshot frames | pushed fe675f3 | UNIT_55_FRAME_SHADOWS_2027-01-01.md |
+
+| 56 | Footer air and clearer current nav | pushed 4928d6b | UNIT_56_FOOTER_NAV_2027-01-01.md |

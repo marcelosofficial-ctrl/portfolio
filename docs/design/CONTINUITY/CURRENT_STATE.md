@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 55 frame shadows confirmed live. Unit 56 footer air and current nav pushed (`4928d6b`). Preservation remains 6c42fcf.
 **Latest:** Unit 55 frame shadows pushed (`fe675f3`). Unit 54 card lift confirmed in live CSS. Preservation remains 6c42fcf.
 **Latest:** Unit 54 confirmed live (case hero 72px air, home name 77.76px at 1440, card lift ready). Main `298d0fa`. Preservation remains 6c42fcf.
 **Checkpoint date:** 2027-01-01
