@@ -143,5 +143,5 @@ The supplied profile URL could not be opened via public lookup. Search surfaced 
 
 ---
 
-**Updated 2026-12-25:** The full 5-minute copy-paste overhaul (synced to live site and GitHub) is in `docs/design/LINKEDIN_5MIN_OVERHAUL_2026-12-25.md`. Assets are in `docs/design/linkedin-assets/`.
+**Updated 2026-12-25:** Assets are in `docs/design/linkedin-assets/`.
 
