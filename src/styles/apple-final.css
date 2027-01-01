@@ -329,9 +329,10 @@ html[lang="ja"] .resume-section h2 {
     line-height: 1.02 !important;
     margin-bottom: 16px;
   }
-  .case-status-panel {
-    padding: 16px 14px;
-    border-radius: 14px;
+  .case-status-panel,
+  .crashscope-hero .case-status-panel {
+    padding: 16px 14px !important;
+    border-radius: 14px !important;
   }
   .case-status-row {
     gap: 10px 14px;
