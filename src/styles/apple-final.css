@@ -21,3 +21,34 @@ footer.site-footer::after {
     padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* Unit 59: principles cadence and case-study section headings.
+   Footer wordmark confirmed clear of the edge (about 55px). */
+.principles h2 {
+  margin-bottom: 18px;
+  letter-spacing: -.034em;
+  line-height: .96;
+}
+.principles h3 {
+  letter-spacing: -.03em;
+  font-weight: 560;
+}
+.principles p:not(.eyebrow) {
+  color: #b4bbb7;
+  line-height: 1.7;
+  max-width: 36rem;
+}
+@media (min-width: 821px) {
+  .case-section-heading h2,
+  .case-intro-grid h2 {
+    letter-spacing: -.034em;
+    font-weight: 560;
+    line-height: 1.02;
+    margin-bottom: 16px;
+  }
+  .case-section-heading > p:last-child,
+  .case-long-copy p {
+    color: #b0b8b4;
+    line-height: 1.7;
+  }
+}
