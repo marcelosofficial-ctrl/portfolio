@@ -244,3 +244,12 @@ html[lang="ja"] .about-story-grid h3 {
   letter-spacing: 0 !important;
   line-height: 1.16;
 }
+
+/* Unit 71: résumé cadence in both languages.
+   Japanese section labels were still tracked open. Meta dates were quiet. */
+html[lang="ja"] .resume-section h2 {
+  letter-spacing: 0 !important;
+}
+.resume-section article span {
+  color: #b4bbb7;
+}
