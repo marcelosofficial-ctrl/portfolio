@@ -840,3 +840,22 @@ main .case-hero .revdev-visual img {
     box-shadow: 0 14px 32px -18px rgba(0,0,0,.5);
   }
 }
+
+/* Unit 56: footer endpoint and clearer current nav.
+   The page should end with a little air, and the current link should be easy to see. */
+.footer {
+  padding-bottom: 48px;
+  border-top-color: rgba(255,255,255,.08);
+}
+.footer-links a {
+  color: #9aa3a6;
+}
+.footer-links a:hover {
+  color: #f2f4f0;
+}
+.site-header nav > a[aria-current="page"] {
+  color: #f4f6f3;
+}
+@media (max-width: 820px) {
+  .footer { padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px)); }
+}
