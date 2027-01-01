@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Toggle labels confirmed. Unit 74 mobile menu pushed (`637a058`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Footer line live. Unit 73 language toggle labels pushed (`6fd9fd9`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Footer wordmark already matched. Unit 72 footer line and toggle pushed (`cd402f0`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 71 résumé cadence pushed (`d3c8fab`). LinkedIn still parked. Preservation remains 6c42fcf.
