@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 53 header glass confirmed live. Unit 54 hero cadence and card lift pushed (`afc5441`). Preservation remains 6c42fcf.
 **Checkpoint date:** 2027-01-01
 **Latest:** Unit 52 sticky header confirmed live at 1440px. Unit 53 denser glass pushed (`51d8fd6`). Preservation remains 6c42fcf.  
 **Current status:** Live main is `b5ec235` plus a regenerated software-résumé PDF. The PDF is 2 pages and matches the HTML proof line. Preservation remains `6c42fcf`. Do not invent facts.
