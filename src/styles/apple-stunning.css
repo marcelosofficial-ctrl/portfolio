@@ -859,3 +859,35 @@ main .case-hero .revdev-visual img {
 @media (max-width: 820px) {
   .footer { padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* Unit 57: real footer air and home tier cadence.
+   The live footer is .site-footer, not .footer. Tiers already have 72px;
+   a little more desktop space makes the work sequence feel like product sections. */
+.site-footer {
+  padding-bottom: 28px;
+  border-top-color: rgba(255,255,255,.08);
+}
+.site-footer a {
+  color: #b4bcb8;
+}
+.site-footer a:hover {
+  color: #f2f4f0;
+}
+.site-footer::after {
+  padding-bottom: 18px;
+}
+@media (min-width: 821px) {
+  main.is-home .project-tier {
+    margin-top: 96px;
+  }
+  main.is-home .project-tier-head {
+    margin-bottom: 34px;
+  }
+  main.is-home .project-tier-head h3 {
+    letter-spacing: -.038em;
+    font-weight: 560;
+  }
+}
+@media (max-width: 820px) {
+  .site-footer { padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+}
