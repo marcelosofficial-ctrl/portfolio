@@ -131,3 +131,15 @@ footer.site-footer::after {
   border: 1px solid rgba(255,255,255,.12);
   color: #e6ebe7;
 }
+
+/* Unit 63: home project-card titles and status copy.
+   Card body was #858e91. Titles were 700, heavier than the rest of the page. */
+main.is-home .project h3 {
+  font-weight: 600;
+  letter-spacing: -.034em;
+}
+main.is-home .project > p,
+main.is-home .project .status-note {
+  color: #b7beb9;
+  line-height: 1.62;
+}
