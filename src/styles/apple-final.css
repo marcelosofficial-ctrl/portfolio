@@ -1,0 +1,23 @@
+/* Last layer. Imported after every other sheet so Apple polish wins.
+   Do not put page-specific experiments here. */
+
+/* Unit 58: footer air that actually applies.
+   sleek.css comes after apple-stunning and resets .site-footer padding to 0. */
+footer.site-footer {
+  padding-bottom: 28px;
+  border-top-color: rgba(255,255,255,.08);
+}
+footer.site-footer a {
+  color: #b4bcb8;
+}
+footer.site-footer a:hover {
+  color: #f2f4f0;
+}
+footer.site-footer::after {
+  padding-bottom: 18px;
+}
+@media (max-width: 820px) {
+  footer.site-footer {
+    padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}
