@@ -732,3 +732,20 @@ main .button.primary:hover {
     font-size: .72rem !important;
   }
 }
+
+/* Unit 52: desktop header stays with the page, like an Apple product bar.
+   Sticky (not fixed) so the document flow and mobile sheet stay intact.
+   Glass already defined above becomes useful once the bar no longer scrolls away. */
+@media (min-width: 821px) {
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  html {
+    scroll-padding-top: 84px;
+  }
+  .scroll-progress {
+    z-index: 120;
+  }
+}

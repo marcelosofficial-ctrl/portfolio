@@ -57,3 +57,5 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 | 51 | Language toggle and résumé toolbar focus | LIVE — main 6827fa7 | UNIT_51_FOCUS_RINGS_2026-12-25.md |
 
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
+
+| 52 | Sticky desktop header so glass stays on scroll | prepared | UNIT_52_STICKY_HEADER_2027-01-01.md |
