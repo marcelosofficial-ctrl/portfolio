@@ -319,3 +319,21 @@ html[lang="ja"] .resume-section h2 {
     padding-right: 16px !important;
   }
 }
+
+/* Unit 76: mobile case-study hero.
+   Title was tracked at about -0.055em with a tight line-height. */
+@media (max-width: 820px) {
+  main .case-hero h1,
+  main .case-title-block h1 {
+    letter-spacing: -0.03em !important;
+    line-height: 1.02 !important;
+    margin-bottom: 16px;
+  }
+  .case-status-panel {
+    padding: 16px 14px;
+    border-radius: 14px;
+  }
+  .case-status-row {
+    gap: 10px 14px;
+  }
+}
