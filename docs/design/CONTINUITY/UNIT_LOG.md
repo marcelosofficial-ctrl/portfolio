@@ -73,3 +73,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 58 | Last-layer stylesheet so footer air applies | pushed ce1a042 | UNIT_58_FOOTER_LAST_LAYER_2027-01-01.md |
 
 | 59 | Principles cadence and case-study headings | pushed a2fa230 | UNIT_59_PRINCIPLES_CASE_HEADS_2027-01-01.md |
+
+| 60 | About story brighter, résumé name air | pushed 481eb23 | UNIT_60_ABOUT_RESUME_CADENCE_2027-01-01.md |
