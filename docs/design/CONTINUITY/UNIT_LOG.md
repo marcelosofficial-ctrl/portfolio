@@ -83,3 +83,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 63 | Lighter card titles and brighter status copy | pushed bbcad31 | UNIT_63_CARD_TITLES_STATUS_2027-01-01.md |
 
 | 64 | Brighter carousel captions and small-project notes | pushed e7dbb8e | UNIT_64_CAROUSEL_CAPTIONS_2027-01-01.md |
+
+| 65 | Clearer status panels and roomier action buttons | pushed 8683e95 | UNIT_65_STATUS_ACTIONS_2027-01-01.md |
