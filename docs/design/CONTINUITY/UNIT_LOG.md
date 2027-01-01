@@ -75,3 +75,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 59 | Principles cadence and case-study headings | pushed a2fa230 | UNIT_59_PRINCIPLES_CASE_HEADS_2027-01-01.md |
 
 | 60 | About story brighter, résumé name air | pushed 481eb23 | UNIT_60_ABOUT_RESUME_CADENCE_2027-01-01.md |
+
+| 61 | Contact intro brighter, panel softer | pushed 70781e0 | UNIT_61_CONTACT_MATERIAL_2027-01-01.md |

@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** LinkedIn owner step parked (dates/titles). Unit 61 Contact material pushed (`70781e0`). Preservation remains 6c42fcf.
 **Latest:** Unit 60 About story and résumé cadence pushed (`481eb23`). Preservation remains 6c42fcf.
 **Latest:** Footer wordmark confirmed clear of the edge. Unit 59 principles and case headings pushed (`a2fa230`). Preservation remains 6c42fcf.
 **Latest:** Unit 57 tiers live (96px). Footer padding still lost to sleek.css. Unit 58 last-layer sheet pushed (`ce1a042`). Preservation remains 6c42fcf.
