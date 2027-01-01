@@ -69,3 +69,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 56 | Footer air and clearer current nav | pushed 4928d6b | UNIT_56_FOOTER_NAV_2027-01-01.md |
 
 | 57 | Real footer air and home tier cadence | pushed f29d609 | UNIT_57_FOOTER_TIER_CADENCE_2027-01-01.md |
+
+| 58 | Last-layer stylesheet so footer air applies | pushed ce1a042 | UNIT_58_FOOTER_LAST_LAYER_2027-01-01.md |

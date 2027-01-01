@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 57 tiers live (96px). Footer padding still lost to sleek.css. Unit 58 last-layer sheet pushed (`ce1a042`). Preservation remains 6c42fcf.
 **Latest:** Unit 56 current nav confirmed. Footer air missed `.site-footer`. Unit 57 real footer and tier cadence pushed (`f29d609`). Preservation remains 6c42fcf.
 **Latest:** Unit 55 frame shadows confirmed live. Unit 56 footer air and current nav pushed (`4928d6b`). Preservation remains 6c42fcf.
 **Latest:** Unit 55 frame shadows pushed (`fe675f3`). Unit 54 card lift confirmed in live CSS. Preservation remains 6c42fcf.
