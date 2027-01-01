@@ -99,3 +99,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 71 | Japanese résumé labels opened, dates brighter | pushed d3c8fab | UNIT_71_RESUME_CADENCE_2027-01-01.md |
 
 | 72 | Brighter footer line and language toggle | pushed cd402f0 | UNIT_72_FOOTER_TOGGLE_2027-01-01.md |
+
+| 73 | Brighter language toggle labels | pushed 6fd9fd9 | UNIT_73_LANG_TOGGLE_LABELS_2027-01-01.md |
