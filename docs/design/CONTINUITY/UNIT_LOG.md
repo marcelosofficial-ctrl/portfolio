@@ -89,3 +89,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 66 | More air between case-study sections | pushed d6820da | UNIT_66_CASE_SECTION_AIR_2027-01-01.md |
 
 | 67 | Japanese display tracking reset | pushed 4e7f11a | UNIT_67_JAPANESE_TRACKING_2027-01-01.md |
+
+| 68 | Force Japanese home headline tracking to zero | pushed a863a45 | UNIT_68_JAPANESE_TRACKING_FORCE_2027-01-01.md |
