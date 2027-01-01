@@ -28,7 +28,7 @@ main :is(.principle-grid, .achievement-grid, .about-story-grid) { border-radius:
   main .project:hover { border-color: rgba(214, 255, 87, .28); box-shadow: 0 30px 70px -38px rgba(0, 0, 0, .9); }
 }
 
-/* Five proof numbers sit on one line instead of leaving "3,500+" alone. */
+/* Five proof numbers sit on one line instead of leaving "4,000+" alone. */
 @media (min-width: 1000px) {
   main.is-home .identity-proof { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
 }
