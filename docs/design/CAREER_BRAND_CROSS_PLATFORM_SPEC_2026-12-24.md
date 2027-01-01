@@ -29,7 +29,7 @@ Use this as the shared source of truth:
 | Primary positioning | **I turn real-world friction into software that earns trust.** |
 | Primary career direction | **Software Engineering · QA / Automation · Technical Systems** |
 | Supporting explanation | I build practical software around real problems, then validate it with tests, diagnostics and evidence from real use. |
-| Geographic context | Based in Japan · remote / global collaboration |
+| Geographic context | Canadian citizen · remote / global collaboration |
 | Brand narrative | CURIOSITY → FRICTION → SYSTEM → EVIDENCE → SHIP |
 | Public contact | LinkedIn and the portfolio contact page; no historical personal email or mailto link |
 
@@ -173,7 +173,7 @@ Suggested pinned top three: Software Development, Software Testing, Test Automat
 
 ### Experience fact-check
 
-Current sources describe electrical trade experience (4,000+ hours), coffee operations at Alma, selected hospitality/customer-service roles, and English teaching at Smile International School. Exact job titles, employers, dates, employment types and some education/credential details are incomplete. Unit 7 provides per-role confirmation checklists and cautious draft descriptions. Do not add a software-employer job, Founder or Consultant role without owner confirmation.
+Current sources describe electrical trade experience (4,000+ hours, 3,500+ of them registered apprenticeship hours), coffee operations at Alma, selected hospitality/customer-service roles, and English teaching at Smile International School. Exact job titles, employers, dates, employment types and some education/credential details are incomplete. Unit 7 provides per-role confirmation checklists and cautious draft descriptions. Do not add a software-employer job, Founder or Consultant role without owner confirmation.
 
 ### Cover image
 
