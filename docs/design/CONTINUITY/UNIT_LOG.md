@@ -97,3 +97,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 70 | Japanese About and Contact headlines opened | pushed 9f41eb6 | UNIT_70_JA_ABOUT_CONTACT_2027-01-01.md |
 
 | 71 | Japanese résumé labels opened, dates brighter | pushed d3c8fab | UNIT_71_RESUME_CADENCE_2027-01-01.md |
+
+| 72 | Brighter footer line and language toggle | pushed cd402f0 | UNIT_72_FOOTER_TOGGLE_2027-01-01.md |

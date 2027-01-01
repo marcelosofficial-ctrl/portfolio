@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Footer wordmark already matched. Unit 72 footer line and toggle pushed (`cd402f0`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 71 résumé cadence pushed (`d3c8fab`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 70 Japanese About/Contact headlines pushed (`9f41eb6`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Japanese tracking confirmed. Unit 69 bento copy pushed (`ce74257`). LinkedIn still parked. Preservation remains 6c42fcf.
