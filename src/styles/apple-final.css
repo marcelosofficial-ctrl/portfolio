@@ -104,3 +104,30 @@ footer.site-footer::after {
     linear-gradient(180deg, rgba(255,255,255,.035), transparent 28%),
     rgba(14, 17, 19, .9);
 }
+
+/* Unit 62: case-study proof tables and chips.
+   Row body was #7e8886. Chips used a hard gray edge. */
+.rules-table {
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(14, 17, 19, .55);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.05),
+    0 18px 40px -24px rgba(0,0,0,.5);
+}
+.rule-row > p {
+  color: #c0c6c3;
+}
+.rule-row > b {
+  color: #d4dbd6;
+}
+.boundary-table span {
+  color: #c5cbc7;
+}
+.easyflix-chip-strip span,
+.easyflix-chips span {
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(255,255,255,.12);
+  color: #e6ebe7;
+}
