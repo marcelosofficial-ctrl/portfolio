@@ -79,3 +79,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 61 | Contact intro brighter, panel softer | pushed 70781e0 | UNIT_61_CONTACT_MATERIAL_2027-01-01.md |
 
 | 62 | Softer proof tables and chips | pushed 55bbc7d | UNIT_62_PROOF_TABLES_CHIPS_2027-01-01.md |
+
+| 63 | Lighter card titles and brighter status copy | pushed bbcad31 | UNIT_63_CARD_TITLES_STATUS_2027-01-01.md |
