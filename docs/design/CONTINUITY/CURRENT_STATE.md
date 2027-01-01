@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 66 case-section air pushed (`d6820da`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 65 status panels and action buttons pushed (`8683e95`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 64 carousel captions pushed (`e7dbb8e`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 63 card titles and status copy pushed (`bbcad31`). LinkedIn still parked. Preservation remains 6c42fcf.
