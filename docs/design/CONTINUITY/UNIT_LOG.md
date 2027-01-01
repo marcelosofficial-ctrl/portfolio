@@ -67,3 +67,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 55 | Soft material shadows on portrait and screenshot frames | pushed fe675f3 | UNIT_55_FRAME_SHADOWS_2027-01-01.md |
 
 | 56 | Footer air and clearer current nav | pushed 4928d6b | UNIT_56_FOOTER_NAV_2027-01-01.md |
+
+| 57 | Real footer air and home tier cadence | pushed f29d609 | UNIT_57_FOOTER_TIER_CADENCE_2027-01-01.md |
