@@ -59,3 +59,5 @@ One defined unit per exchange. Maximum 15 units. Stop and checkpoint at each uni
 The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or titles. The old website source remains on `preservation/production-2026-12-24`.
 
 | 52 | Sticky desktop header so glass stays on scroll | prepared | UNIT_52_STICKY_HEADER_2027-01-01.md |
+
+| 53 | Denser sticky header glass so content under the bar stays readable | pushed 51d8fd6 | UNIT_53_STICKY_HEADER_MATERIAL_2027-01-01.md |

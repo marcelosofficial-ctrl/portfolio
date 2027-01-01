@@ -1,7 +1,7 @@
 # Current state — career-brand project
 
 **Checkpoint date:** 2027-01-01
-**Latest:** Unit 52 sticky desktop header prepared (glass stays on scroll). Live main was e980f70. Preservation remains 6c42fcf.  
+**Latest:** Unit 52 sticky header confirmed live at 1440px. Unit 53 denser glass pushed (`51d8fd6`). Preservation remains 6c42fcf.  
 **Current status:** Live main is `b5ec235` plus a regenerated software-résumé PDF. The PDF is 2 pages and matches the HTML proof line. Preservation remains `6c42fcf`. Do not invent facts.
 
 ## Repositories and branches
