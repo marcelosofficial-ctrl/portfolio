@@ -143,3 +143,23 @@ main.is-home .project .status-note {
   color: #b7beb9;
   line-height: 1.62;
 }
+
+/* Unit 64: carousel captions and small-project notes.
+   Slide copy was #9aa29f. Small-card body was #919a97 at 11.5px. */
+.carousel-slide-copy p {
+  color: #c0c6c3;
+  line-height: 1.64;
+}
+main.is-home .carousel-small-header h2,
+main.is-home .carousel-small-card h3 {
+  font-weight: 600;
+  letter-spacing: -.03em;
+}
+main.is-home .carousel-small-header p,
+main.is-home .carousel-small-card p {
+  color: #b7beb9;
+  line-height: 1.55;
+}
+main.is-home .carousel-small-card p {
+  font-size: .78rem;
+}
