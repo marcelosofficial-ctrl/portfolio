@@ -63,3 +63,5 @@ The owner approved publishing on 2026-12-25. Do not invent LinkedIn dates or tit
 | 53 | Denser sticky header glass so content under the bar stays readable | pushed 51d8fd6 | UNIT_53_STICKY_HEADER_MATERIAL_2027-01-01.md |
 
 | 54 | Case hero air, larger home display, quieter card lift | pushed afc5441 | UNIT_54_HERO_CADENCE_CARD_HOVER_2027-01-01.md |
+
+| 55 | Soft material shadows on portrait and screenshot frames | pushed fe675f3 | UNIT_55_FRAME_SHADOWS_2027-01-01.md |
