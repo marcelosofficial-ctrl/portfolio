@@ -281,7 +281,7 @@ const japaneseResume = readRoute('ja/resume/index.html');
 requireContent('Japanese career profile', japaneseResume, [
   '<html lang="ja">',
   'Professional profile · 職務プロフィール',
-  '4,000時間以上',
+  '3,500時間以上',
   '266/266件の自動.NETテスト',
   'RevDev',
   '海外のタイムゾーンや勤務時間にも柔軟に対応'
@@ -294,7 +294,7 @@ requireContent('Japanese support profile', japaneseSupportResume, [
   'リモートテクニカルサポート · オペレーション · カスタマー対応',
   '問題の切り分け',
   'コーヒー部門マネージャー / カフェ運営',
-  '4,000時間以上'
+  '3,500時間以上'
 ]);
 
 const softwareResume = readRoute('resume/software/index.html');

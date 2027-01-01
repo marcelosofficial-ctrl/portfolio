@@ -31,7 +31,7 @@ Do not invent facts or credentials. Location at country level only.
 
 ## 4. Next action
 
-Owner applies the paste-ready LinkedIn kit (`docs/design/LINKEDIN_PASTE_READY_2026-12-25.md` + cover PNG). Remaining gaps are marked in the kit; do not invent dates or titles. Optional: visual QA on a real phone or screen reader. Further visuals only if a real gap remains and only restating existing facts or using already-public captures. Rollback is the preservation branch, not a force-push of main.
+LinkedIn wording is maintained outside this repository; the older drafts here were superseded and removed. Do not invent dates or titles. Optional: visual QA on a real phone or screen reader. Further visuals only if a real gap remains and only restating existing facts or using already-public captures. Rollback is the preservation branch, not a force-push of main.
 
 ## 5. Safety
 
@@ -42,4 +42,4 @@ Owner applies the paste-ready LinkedIn kit (`docs/design/LINKEDIN_PASTE_READY_20
 ## 6. Durable memory
 
 - Design brief, cross-platform spec, proof inventory, unit reports and continuity docs under `docs/design/`.
-- Latest visual polish is on live main (carousel, captures, diagrams). Paste-ready LinkedIn kit is `docs/design/LINKEDIN_PASTE_READY_2026-12-25.md`.
+- Latest visual polish is on live main (carousel, captures, diagrams).

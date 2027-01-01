@@ -24,8 +24,6 @@ Read:
 - `docs/design/CAREER_BRAND_CROSS_PLATFORM_SPEC_2026-12-24.md`
 - `docs/design/PROJECT_PROOF_INVENTORY_2026-12-24.md`
 - `docs/design/UNIT_3_WEBSITE_SOURCE_VISUAL_AUDIT_2026-12-24.md`
-- `docs/design/LINKEDIN_OPTIMIZATION_KIT_2026-12-24.md`
-- `docs/design/UNIT_7_LINKEDIN_PREPARATION_2026-12-24.md`
 - `docs/design/CONTINUITY/SKILL_USAGE_CHECKLIST.md`
 
 ## Next unit
@@ -58,7 +56,7 @@ Superseded. The design branch already contains the résumé PDF. Current file: 2
 
 - Do not edit portfolio `main` or preservation.
 - Do not merge/deploy the website or merge profile PR #2 without explicit owner approval.
-- Do not access/edit LinkedIn. Unit 7 materials are a draft for the owner.
+- Do not access/edit LinkedIn. LinkedIn wording is maintained outside this repository.
 - Do not invent employment dates, employer names, titles, education, certificates, language levels or software employment.
 - Keep location country-level only; no town/prefecture/neighborhood or personal email.
 - Prefer built-in tools. Claude's free-plan daily quota is small; reserve it for truly necessary work.
