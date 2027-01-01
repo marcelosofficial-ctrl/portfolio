@@ -265,3 +265,12 @@ html[lang="ja"] .resume-section h2 {
 .language-toggle > span.is-active {
   color: #f4f6f3;
 }
+
+/* Unit 73: language toggle labels.
+   Inactive span was #7d868a. The toggle color did not reach the spans. */
+.language-toggle span {
+  color: #c5cbc7;
+}
+.language-toggle span.is-active {
+  color: #f4f6f3;
+}
