@@ -253,3 +253,15 @@ html[lang="ja"] .resume-section h2 {
 .resume-section article span {
   color: #b4bbb7;
 }
+
+/* Unit 72: footer line and language toggle.
+   Footer sentence was #9ea3a6. Language toggle was #8b9498. */
+.site-footer p {
+  color: #b7beb9;
+}
+.language-toggle {
+  color: #c5cbc7;
+}
+.language-toggle > span.is-active {
+  color: #f4f6f3;
+}
