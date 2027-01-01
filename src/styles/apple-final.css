@@ -274,3 +274,30 @@ html[lang="ja"] .resume-section h2 {
 .language-toggle span.is-active {
   color: #f4f6f3;
 }
+
+/* Unit 74: mobile header and menu.
+   Phone menu links were small. Secondary links were quiet. */
+@media (max-width: 820px) {
+  .site-shell {
+    position: sticky !important;
+    top: 0;
+    z-index: 100;
+    background: rgba(11, 13, 14, .84);
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+  }
+  .site-header nav {
+    border-radius: 18px;
+    border-color: rgba(255,255,255,.12);
+    box-shadow: 0 24px 60px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.06);
+  }
+  .site-header nav a {
+    font-size: 16px !important;
+    color: #e8ebe8;
+    min-height: 52px;
+  }
+  .site-header nav a[href^="https://github.com"],
+  .site-header nav a[href^="https://www.linkedin.com"] {
+    color: #c5cbc7;
+  }
+}
