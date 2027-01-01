@@ -1,0 +1,39 @@
+---
+// Privacy, terms and help for the LingoMingle app. lingomingle-legal.json is a copy of src/features/legal/legal.json in the app's repository: change it there first.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import legal from '../../data/lingomingle-legal.json';
+import support from '../../data/lingomingle-support.json';
+
+type Section = { title: string; text: string[]; links?: string[][]; private?: boolean };
+type Page = { title: string; intro: string; sections: Section[] };
+const pages: Record<string, Page> = { privacy: legal.privacy, terms: legal.terms, support };
+const about: Record<string, string> = {
+  privacy: 'What the LingoMingle app does with your information: no account, no tracking, your progress stays on your phone, and what YouTube receives when you play a clip.',
+  terms: 'The rules for using the LingoMingle app: your own learning, YouTube clips, mistakes in lessons and what we can promise.',
+  support: 'Help with the LingoMingle app: voices, clips, moving your progress to a new phone, deleting your data and how to reach us.'
+};
+export const getStaticPaths = () => ['privacy', 'terms', 'support'].map((page) => ({ params: { page } }));
+const { page } = Astro.params as { page: string };
+const { title, intro, sections } = pages[page];
+const others = Object.entries(pages).filter(([key]) => key !== page);
+const site = 'https://marcelosofficial-ctrl.github.io/portfolio';
+---
+<BaseLayout title={`LingoMingle ${title} | Marcelo Ellwanger`} description={about[page]}>
+  <article class="lm-text wrap">
+    <p class="eyebrow">LingoMingle app</p>
+    <h1>{title}</h1>
+    {page !== 'support' && <p class="lm-text-date">From <time datetime={legal.date}>{legal.said}</time></p>}
+    <p class="lm-text-intro">{intro}</p>
+    {sections.filter((section) => !section.private).map((section) => (
+      <section>
+        <h2>{section.title}</h2>
+        {section.text.map((line) => <p>{line}</p>)}
+        {section.links && <p class="lm-text-links">{section.links.map(([name, url]) => url.startsWith(site) ? <a href={url.slice(site.length)}>{name}</a> : <a href={url} target="_blank" rel="noreferrer">{name} ↗</a>)}</p>}
+      </section>
+    ))}
+    <nav class="lm-text-links" aria-label="More about LingoMingle">
+      {others.map(([key, other]) => <a href={`/lingomingle/${key}/`}>{other.title}</a>)}
+      <a href="/projects/lingomingle/">About LingoMingle</a>
+    </nav>
+  </article>
+</BaseLayout>

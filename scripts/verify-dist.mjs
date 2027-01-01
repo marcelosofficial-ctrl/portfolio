@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -122,6 +123,7 @@ const routes = [
   'ja/resume/software/index.html',
   'projects/vektordeck/index.html', 'projects/reseller-ai/index.html',
   'projects/lingomingle/index.html', 'ja/projects/lingomingle/index.html',
+  'lingomingle/privacy/index.html', 'lingomingle/terms/index.html', 'lingomingle/support/index.html', // the app and the App Store link here
   'projects/crashscope/index.html', 'projects/easyflix/index.html',
   'projects/revdev/index.html', 'projects/reelshelf/index.html', 'projects/media-library/index.html',
   'projects/rainmeter-clock/index.html',
@@ -144,6 +146,12 @@ for (const route of routes) {
   else pass(`route ${route}`);
 }
 
+// Every installed copy of the LingoMingle app opens this page for its clips, so an accidental edit here breaks phones. Changed on purpose? Put the new hash in, and keep what older apps rely on.
+const clip = join(root, 'lingomingle/clip.html');
+const clipHash = existsSync(clip) && createHash('sha256').update(readFileSync(clip, 'utf8').replaceAll('\r\n', '\n')).digest('hex');
+if (clipHash !== 'f7b3f41c828c26b590d5ed173c1ad7c9b18f6b606e55adeecfc3a79fb5ef8a22') fail('lingomingle/clip.html is missing or changed: the app on phones needs it as it is');
+else pass('lingomingle/clip.html is the page the app expects');
+
 const sitemapFile = join(root, 'sitemap.xml');
 if (!existsSync(sitemapFile)) {
   fail('missing sitemap.xml');
@@ -159,6 +167,7 @@ if (!existsSync(sitemapFile)) {
     '/projects/reseller-ai/', '/ja/projects/reseller-ai/',
     '/projects/vektordeck/', '/ja/projects/vektordeck/',
     '/projects/lingomingle/', '/ja/projects/lingomingle/',
+    '/lingomingle/privacy/', '/lingomingle/terms/', '/lingomingle/support/',
     '/projects/rainmeter-clock/', '/ja/projects/rainmeter-clock/',
     '/projects/exactartifact/', '/ja/projects/exactartifact/',
     '/projects/gaptrace/', '/ja/projects/gaptrace/',

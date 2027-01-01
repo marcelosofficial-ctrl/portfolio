@@ -29,7 +29,7 @@ const projects: Record<string, Project> = {
     href: '',
     problem: '好きなものを通して、少しずつ日本語と韓国語を学べるアプリを作っています。',
     architecture: 'Expo、React Native、TypeScript。復習履歴は端末内のSQLiteに追記型のイベントとして保存し、クイズの予定は履歴から再構成します。辞書データはPythonのパイプラインで単語パックに変換します。アカウント、同期、解析はありません。',
-    evidence: '単語12,696語(日本語6,859語、韓国語5,837語)、会話54本、自動テスト836件成功(ローカル実行)。iPhoneのExpo Goで起動しますが、実機での本格的な確認はこれからです。',
+    evidence: '単語12,696語(日本語6,859語、韓国語5,837語)、会話54本、自動テスト922件成功(ローカル実行)。iPhoneのExpo Goで起動しますが、実機での本格的な確認はこれからです。',
     lessons: 'AIコーディングアシスタントを使いながら、製品と技術の方針を自分で決め、自動テストで確認しています。最初に学ぶ単語は、映画やドラマの字幕での出現回数をもとに選んだ、各言語264語です。二つのマスコットはコードで描いて動かしており、148種類の動きが途切れずにつながります。言語を切り替えると、片方がくるりと回ってもう片方に変わります。今後は実機とスクリーンリーダーでの確認、ネイティブスピーカーによる文章の確認、ストア公開です。'
   },
   crashscope: {
@@ -173,7 +173,7 @@ const slug = Astro.params.slug as string;
 const project = projects[slug];
 const englishPath = `/projects/${slug}/`;
 const scanParts: Record<string, [string, string, string]> = {
-  lingomingle: ['課題', '構造', 'テスト 836'],
+  lingomingle: ['課題', '構造', 'テスト 922'],
   crashscope: ['課題', '構造', 'テスト 266/266'],
   easyflix: ['課題', '手順', 'テスト 219'],
   vektordeck: ['課題', '構造', 'CI 63'],
@@ -290,6 +290,7 @@ const scan = scanParts[slug] ?? ['設計', '測定', '公開'];
         <p class="eyebrow">Webプレビュー(実機ではありません)</p>
         <div class="lm-gallery"><figure class="lm-shot"><img src={baseURL + 'lingomingle/learn.webp'} alt="学習画面。コース、毎日の単語、ライブラリ、復習" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">学習</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/everyday.webp'} alt="韓国語の単語カード。聞く、動画を見る、書くのボタンつき" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">毎日の単語</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/draw.webp'} alt="「あ」を一画ずつ書いて見せる練習画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">書き方</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/chat.webp'} alt="みかんをすすめられ、三つの返事から選ぶ韓国語の会話" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">会話</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/story-japanese.webp'} alt="ふりがなつきの日本語の短い物語" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">物語</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/library.webp'} alt="12語ずつに分けた韓国語の単語ライブラリ" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">ライブラリ</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/progress.webp'} alt="二つのマスコットがいる記録画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">記録</figcaption></figure><figure class="lm-shot"><img src={baseURL + 'lingomingle/room.webp'} alt="マスコットの部屋。レベルに合格すると見た目と小物が増える" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono">ごほうび</figcaption></figure></div>
         <p class="lm-credit">辞書データ:<a href="https://krdict.korean.go.kr" target="_blank" rel="noreferrer">한국어기초사전</a> © 国立国語院、<a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" target="_blank" rel="noreferrer">CC BY-SA 2.0 KR</a>。抽出・整形して使用。日本語の単語:<a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" rel="noreferrer">JMdict</a> © EDRDG、CC BY-SA 4.0。レベル:Jonathan Waller、CC BY。かなと漢字の筆順:<a href="https://kanjivg.tagaini.net" target="_blank" rel="noreferrer">KanjiVG</a> © Ulrich Apel、CC BY-SA 3.0。</p>
+        <p class="lm-credit">アプリのページ(英語):<a href="/lingomingle/privacy/">プライバシー</a>・<a href="/lingomingle/terms/">利用規約</a>・<a href="/lingomingle/support/">ヘルプ</a></p>
       </div>
     ) : slug === 'crashscope' ? (
       <figure class="product-shot product-shot-wide">

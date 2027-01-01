@@ -1,0 +1,12 @@
+{
+  "title": "Help",
+  "intro": "LingoMingle is in development and not released yet. These are the answers to the questions we expect most.",
+  "sections": [
+    { "title": "I do not hear the Japanese or Korean voice", "text": ["“Hear it” uses the voices of your phone, so the phone needs a voice for that language. If it has none, the app says so and tells you where to add one. Also turn up the volume."] },
+    { "title": "A clip does not play", "text": ["Real clips come from YouTube and need an internet connection. The people who made a video can remove it or switch it off at any time, so try the next one. Every lesson works without clips."] },
+    { "title": "I have a new phone", "text": ["On the old phone, open You and press “Copy my progress”, then paste the text into a note you can open on both phones. On the new phone, open You, press “Bring progress back” and paste it there. It replaces what is on the new phone."] },
+    { "title": "I want to delete my data", "text": ["Everything is on your own phone. Delete the app and it is gone. There is no account to close."] },
+    { "title": "Something in a lesson is wrong", "text": ["Please tell us the sentence and what is wrong with it. The lessons are not yet checked by native speakers, so this helps a lot."] },
+    { "title": "Write to us", "text": ["Use the contact page. Please do not send passwords or private details."], "links": [["Contact page", "https://marcelosofficial-ctrl.github.io/portfolio/contact/"]] }
+  ]
+}

@@ -557,7 +557,7 @@
   .active-project-grid,
   .focused-project-grid {
     display:grid !important;
-    grid-template-columns:1fr !important;
+    grid-template-columns:minmax(0,1fr) !important;
     gap:14px !important;
   }
   .project,

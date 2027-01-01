@@ -116,3 +116,14 @@ main.is-home .lm-slide-stage.lm-slide-stage { aspect-ratio: 16 / 9; width: 100%;
 @media (min-width: 1101px) {
   main.is-home .project-carousel-slide .lm-slide-stage.lm-slide-stage { flex: 1 1 0; aspect-ratio: auto; min-height: 0; }
 }
+
+/* Privacy, terms and help: plain reading pages. */
+.lm-text { max-width: 720px; margin-inline: auto; padding-block: clamp(48px, 9vw, 104px); }
+.lm-text h1 { margin: 10px 0 14px; font-size: clamp(2.4rem, 7vw, 4rem); line-height: 1.04; letter-spacing: -.03em; }
+.lm-text h2 { margin: 44px 0 10px; font-size: clamp(1.2rem, 3vw, 1.45rem); line-height: 1.25; letter-spacing: -.01em; }
+.lm-text p { max-width: 66ch; margin: 0 0 12px; line-height: 1.7; }
+.lm-text .lm-text-date { font-size: .92rem; opacity: .75; }
+.lm-text .lm-text-intro { font-size: 1.12rem; }
+.lm-text .lm-text-links { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.lm-text .lm-text-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+.lm-text nav { margin-top: 48px; border-top: 1px solid rgba(255, 255, 255, .14); padding-top: 14px; }

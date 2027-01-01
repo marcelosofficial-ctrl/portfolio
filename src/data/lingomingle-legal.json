@@ -1,0 +1,32 @@
+{
+  "date": "2027-01-01",
+  "said": "January 1, 2027",
+  "privacy": {
+    "title": "Privacy",
+    "intro": "LingoMingle is made by Marcelo Ellwanger. This page says what happens to your information. The short version: the app has no account and sends us nothing about you. Only the videos talk to other companies.",
+    "sections": [
+      { "title": "What stays on your phone", "text": ["Your lessons, answers, reviews, drawings, petals and settings are saved on your phone, so you can go on where you stopped. We cannot see any of it.", "If your phone makes backups, for example to iCloud, this data can be part of them, like the data of your other apps.", "To erase everything, delete the app."] },
+      { "title": "Your own copy", "text": ["“Copy my progress” puts your progress on the clipboard as text. It goes only where you paste it."] },
+      { "title": "Videos from YouTube", "text": ["Real clips are YouTube videos in YouTube's own player. LingoMingle uses YouTube API Services for this. Nothing from YouTube loads before you agree to this page.", "When clips or their pictures load, YouTube and Google receive technical information such as your internet address, the kind of device you have and which video is shown. They may save or read cookies and similar data on your phone, and they may show advertising in a video. What they do with it is explained in the Google Privacy Policy.", "The player sits on a small page of our website, which is hosted by GitHub. GitHub receives your internet address when that page loads.", "We do not receive, save or share any of this ourselves. The app only remembers, on your phone, which clips you have seen.", "You can do every lesson, review and writing exercise without opening a clip."], "links": [["Google Privacy Policy", "https://www.google.com/policies/privacy"], ["YouTube Terms of Service", "https://www.youtube.com/t/terms"], ["GitHub Privacy Statement", "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"]] },
+      { "title": "Other voices, by YouGlish", "private": true, "text": ["“Other voices” uses YouGlish, which finds YouTube videos in which people say a word. YouGlish receives the word and your internet address. Nothing is sent before you press the button."], "links": [["YouGlish", "https://youglish.com"]] },
+      { "title": "Voices and microphone", "text": ["“Hear it” uses the voices of your phone. LingoMingle never uses the microphone, the camera, your contacts or your location."] },
+      { "title": "No tracking", "text": ["There is no advertising by us, no tracking, no statistics about you and no crash reports sent to us. We do not sell anything about you, because we have nothing."] },
+      { "title": "Children", "text": ["LingoMingle is not made for children under 13."] },
+      { "title": "Your rights", "text": ["You may ask us what we know about you and have it corrected or deleted. As everything is on your own phone, the honest answer is: nothing. For data that YouTube, Google or GitHub received, ask them through the links above."] },
+      { "title": "Changes", "text": ["If the app ever starts to use information in a new way, this page changes first, and the app asks you to agree again."] },
+      { "title": "Questions", "text": ["Write to Marcelo Ellwanger through the contact page."], "links": [["Contact page", "https://marcelosofficial-ctrl.github.io/portfolio/contact/"]] }
+    ]
+  },
+  "terms": {
+    "title": "Terms",
+    "intro": "A few simple rules for using LingoMingle.",
+    "sections": [
+      { "title": "For your own learning", "text": ["You may use LingoMingle to learn. Please do not copy its lessons, drawings or sounds into another product. Word lists and other material that belongs to other people keeps its own licence, listed under “Credits and licences”."] },
+      { "title": "Videos", "text": ["Real clips use YouTube API Services. By playing them you agree to be bound by the YouTube Terms of Service. The videos belong to the people who made them, and a video can disappear at any time."], "links": [["YouTube Terms of Service", "https://www.youtube.com/t/terms"]] },
+      { "title": "Mistakes", "text": ["The lessons were written with care, but they are not yet checked by native speakers and can contain mistakes. Do not rely on them where a mistake could hurt somebody, for example at a doctor or in a contract."] },
+      { "title": "No promises we cannot keep", "text": ["We do our best, but we cannot promise that the app always works or that your progress can never be lost. Please keep a copy. Nothing here takes away rights that the law gives you."] },
+      { "title": "If you got the app from Apple", "text": ["Apple's standard licence for apps applies too."], "links": [["Apple's standard licence", "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"]] },
+      { "title": "Questions", "text": ["Write to Marcelo Ellwanger through the contact page."], "links": [["Contact page", "https://marcelosofficial-ctrl.github.io/portfolio/contact/"]] }
+    ]
+  }
+}
