@@ -163,3 +163,23 @@ main.is-home .carousel-small-card p {
 main.is-home .carousel-small-card p {
   font-size: .78rem;
 }
+
+/* Unit 65: case-study status panels and action buttons.
+   Panel labels were #8b9498. Action gap was 8px. */
+.case-status-panel {
+  border-color: rgba(255,255,255,.1);
+}
+.case-status-head,
+.case-status-row > span {
+  color: #b7beb9;
+}
+.case-status-row strong {
+  color: #e8ece8;
+  letter-spacing: -.02em;
+}
+.case-actions {
+  gap: 10px;
+}
+.case-actions .button {
+  min-height: 44px;
+}
