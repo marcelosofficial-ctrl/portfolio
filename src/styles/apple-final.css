@@ -301,3 +301,21 @@ html[lang="ja"] .resume-section h2 {
     color: #c5cbc7;
   }
 }
+
+/* Unit 75: mobile home hero.
+   Name was tracked at -0.052em with a 0.94 line-height. Actions felt tight. */
+@media (max-width: 820px) {
+  main .identity-name {
+    letter-spacing: -0.03em !important;
+    line-height: 1.02 !important;
+    margin-bottom: 16px !important;
+  }
+  .identity-main .hero-actions {
+    margin-top: 28px;
+    gap: 12px;
+  }
+  .identity-main .hero-actions .button {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
