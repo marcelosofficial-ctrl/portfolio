@@ -215,3 +215,11 @@ html[lang="ja"] main .identity-name,
 html[lang="ja"] main h1 {
   line-height: 1.12;
 }
+
+/* Unit 68: force Japanese display tracking.
+   Unit 67 was in the sheet, but the home name still computed at -0.055em. */
+html[lang="ja"] main .identity-name,
+html[lang="ja"] main.is-home .identity-name {
+  letter-spacing: 0 !important;
+  line-height: 1.12 !important;
+}
