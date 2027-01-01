@@ -81,3 +81,26 @@ footer.site-footer::after {
     line-height: 1.68;
   }
 }
+
+/* Unit 61: Contact intro and panel material.
+   Intro was #9ea3a6. Panel shadow was hard. */
+.contact-hero .case-copy {
+  color: #c5cbc7;
+  line-height: 1.66;
+  max-width: 38rem;
+}
+.contact-paths p,
+.contact-hero + .case-section p:not(.eyebrow) {
+  color: #b4bbb7;
+  line-height: 1.68;
+}
+.contact-panel {
+  border-color: rgba(255,255,255,.1);
+  border-radius: 20px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.07),
+    0 24px 56px -24px rgba(0,0,0,.62);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.035), transparent 28%),
+    rgba(14, 17, 19, .9);
+}
