@@ -1,5 +1,6 @@
 # Current state — career-brand project
 
+**Latest:** Unit 64 carousel captions pushed (`e7dbb8e`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 63 card titles and status copy pushed (`bbcad31`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** Unit 62 proof tables and chips pushed (`55bbc7d`). LinkedIn still parked. Preservation remains 6c42fcf.
 **Latest:** LinkedIn owner step parked (dates/titles). Unit 61 Contact material pushed (`70781e0`). Preservation remains 6c42fcf.
