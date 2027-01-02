@@ -63,7 +63,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <div class="project-carousel-controls"><div class="carousel-controls-inner">
     <button class="carousel-rotation-toggle" type="button" data-carousel-toggle aria-label="自動切り替えを停止">停止</button>
     <button class="carousel-arrow" type="button" data-carousel-prev aria-label="前の注目プロジェクト">←</button>
-    <div class="carousel-dots" role="group" aria-label="注目プロジェクトのスライド"><button class="carousel-dot is-active" type="button" aria-pressed="true" aria-label="LingoMingleを表示" data-carousel-dot="0"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="EasyFlixを表示" data-carousel-dot="1"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="CrashScopeを表示" data-carousel-dot="2"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="RevDevを表示" data-carousel-dot="3"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="Retro Game Vision & Resale Systemを表示" data-carousel-dot="4"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="小さな完成品を表示" data-carousel-dot="5"></button></div>
+    <div class="carousel-dots" role="group" aria-label="注目プロジェクトのスライド"><button class="carousel-dot is-active" type="button" aria-pressed="true" aria-label="Mingle Lingoを表示" data-carousel-dot="0"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="EasyFlixを表示" data-carousel-dot="1"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="CrashScopeを表示" data-carousel-dot="2"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="RevDevを表示" data-carousel-dot="3"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="Retro Game Vision & Resale Systemを表示" data-carousel-dot="4"></button><button class="carousel-dot" type="button" aria-pressed="false" aria-label="小さな完成品を表示" data-carousel-dot="5"></button></div>
     <button class="carousel-arrow" type="button" data-carousel-next aria-label="次の注目プロジェクト">→</button>
   </div><span class="carousel-timer mono" aria-hidden="true"><i data-carousel-progress></i></span></div>
 </section>
@@ -89,7 +89,7 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <div class="section-head"><p class="eyebrow">主なプロジェクト</p><div><h2>実際の課題から生まれたプロジェクト。</h2><p class="section-intro">リリース済み、現在開発中、そして小さな完成品を明確に分けています。まず現在の主要3システム、その後にフィールド検証済みのシステムを紹介します。</p></div></div>
 
   <div class="project-tier project-tier-primary">
-    <div class="project-tier-head"><div><p class="eyebrow">主力プロダクト</p><h3>まず開いてほしい3つのシステム。</h3></div><p>CrashScopeとEasyFlixは公開済みのWindows製品で、リリースと検証の根拠があります。LingoMingleは現在開発中の語学学習アプリです。</p></div>
+    <div class="project-tier-head"><div><p class="eyebrow">主力プロダクト</p><h3>まず開いてほしい3つのシステム。</h3></div><p>CrashScopeとEasyFlixは公開済みのWindows製品で、リリースと検証の根拠があります。Mingle Lingoは現在開発中の語学学習アプリです。</p></div>
     <div class="active-project-grid">
       <a class="project compact-project priority-project crashscope-project" href="/ja/projects/crashscope/">
         <div class="project-top"><span class="eyebrow">01 · Windows診断</span><span class="project-state active is-mixed is-split"><span>1.3 開発中</span> <i>·</i> <span>1.2.0 公開</span></span></div><h3 data-fx="blur">CrashScope</h3>
@@ -111,13 +111,13 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
       <a class="project compact-project priority-project lingomingle-project" href="/ja/projects/lingomingle/">
           <div class="project-top"><span class="eyebrow">03 · 語学学習アプリ</span><span class="project-state is-lingo">開発中</span></div>
-          <h3 data-fx="wave">LingoMingle</h3>
+          <h3 data-fx="wave">Mingle Lingo</h3>
           <p>ローカルファーストの日本語・韓国語学習アプリ。文字を手で書き、日常の会話を練習し、短い物語を読み、新しい単語は間隔反復で覚えます。</p>
           <span class="status-note">開発中で、まだ公開していません。画面はスマートフォン実機ではなくWebプレビューです。</span>
           <figure class="lm-stage"><span class="lm-glyph lm-g1" aria-hidden="true">한</span><span class="lm-glyph lm-g2" aria-hidden="true">あ</span><span class="lm-glyph lm-g3" aria-hidden="true">글</span><img class="lm-phone lm-p1" src={baseURL + 'lingomingle/home-korean.webp'} alt="キンパのマスコットがいる韓国語のホーム画面" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p2" src={baseURL + 'lingomingle/home-japanese.webp'} alt="すしのマスコットがいる日本語のホーム画面" width="585" height="1266" loading="lazy" decoding="async" /><img class="lm-phone lm-p3" src={baseURL + 'lingomingle/mingle.webp'} alt="韓国語の会話を選ぶ画面" width="585" height="1266" loading="lazy" decoding="async" /><figcaption class="mono"><span>WEBプレビュー</span><b>LINGOMINGLE</b></figcaption></figure>
           <div class="active-build-visual"><div><span>単語</span><b>12,696 · 日本語 + 韓国語</b></div><div><span>自動テスト</span><b>927 PASS · ローカル実行</b></div><div><span>構成</span><b>Expo · React Native</b></div><div><span>データ</span><b>端末内 · アカウント不要</b></div></div>
           <small class="lm-credit">Korean Basic Dictionary © National Institute of Korean Language · CC BY-SA 2.0 KR</small>
-          <span class="text-link">LingoMingleを見る ↗</span>
+          <span class="text-link">Mingle Lingoを見る ↗</span>
         </a>
     </div>
   </div>

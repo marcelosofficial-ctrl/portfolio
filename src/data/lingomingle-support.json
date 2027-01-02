@@ -1,6 +1,6 @@
 {
   "title": "Help",
-  "intro": "LingoMingle is in development and not released yet. These are the answers to the questions we expect most.",
+  "intro": "Mingle Lingo is in development and not released yet. These are the answers to the questions we expect most.",
   "sections": [
     { "title": "I do not hear the Japanese or Korean voice", "text": ["“Hear it” uses the voices of your phone, so the phone needs a voice for that language. If it has none, the app says so and tells you where to add one. Also turn up the volume."] },
     { "title": "A clip does not play", "text": ["Real clips come from YouTube and need an internet connection. The people who made a video can remove it or switch it off at any time, so try the next one. Every lesson works without clips."] },

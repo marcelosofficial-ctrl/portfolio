@@ -8,9 +8,9 @@ type Section = { title: string; text: string[]; links?: string[][]; private?: bo
 type Page = { title: string; intro: string; sections: Section[] };
 const pages: Record<string, Page> = { privacy: legal.privacy, terms: legal.terms, support };
 const about: Record<string, string> = {
-  privacy: 'What the LingoMingle app does with your information: no account, no tracking, your progress stays on your phone, and what YouTube receives when you play a clip.',
-  terms: 'The rules for using the LingoMingle app: your own learning, YouTube clips, mistakes in lessons and what we can promise.',
-  support: 'Help with the LingoMingle app: voices, clips, moving your progress to a new phone, deleting your data and how to reach us.'
+  privacy: 'What the Mingle Lingo app does with your information: no account, no tracking, your progress stays on your phone, and what YouTube receives when you play a clip.',
+  terms: 'The rules for using the Mingle Lingo app: your own learning, YouTube clips, mistakes in lessons and what we can promise.',
+  support: 'Help with the Mingle Lingo app: voices, clips, moving your progress to a new phone, deleting your data and how to reach us.'
 };
 export const getStaticPaths = () => ['privacy', 'terms', 'support'].map((page) => ({ params: { page } }));
 const { page } = Astro.params as { page: string };
@@ -18,9 +18,9 @@ const { title, intro, sections } = pages[page];
 const others = Object.entries(pages).filter(([key]) => key !== page);
 const site = 'https://marcelosofficial-ctrl.github.io/portfolio';
 ---
-<BaseLayout title={`LingoMingle ${title} | Marcelo Ellwanger`} description={about[page]}>
+<BaseLayout title={`Mingle Lingo ${title} | Marcelo Ellwanger`} description={about[page]}>
   <article class="lm-text wrap">
-    <p class="eyebrow">LingoMingle app</p>
+    <p class="eyebrow">Mingle Lingo app</p>
     <h1>{title}</h1>
     {page !== 'support' && <p class="lm-text-date">From <time datetime={legal.date}>{legal.said}</time></p>}
     <p class="lm-text-intro">{intro}</p>
@@ -31,9 +31,9 @@ const site = 'https://marcelosofficial-ctrl.github.io/portfolio';
         {section.links && <p class="lm-text-links">{section.links.map(([name, url]) => url.startsWith(site) ? <a href={url.slice(site.length)}>{name}</a> : <a href={url} target="_blank" rel="noreferrer">{name} ↗</a>)}</p>}
       </section>
     ))}
-    <nav class="lm-text-links" aria-label="More about LingoMingle">
+    <nav class="lm-text-links" aria-label="More about Mingle Lingo">
       {others.map(([key, other]) => <a href={`/lingomingle/${key}/`}>{other.title}</a>)}
-      <a href="/projects/lingomingle/">About LingoMingle</a>
+      <a href="/projects/lingomingle/">About Mingle Lingo</a>
     </nav>
   </article>
 </BaseLayout>
