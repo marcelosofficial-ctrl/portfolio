@@ -4,20 +4,20 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 // Set when the app is public: a button appears. Then update the "In development" wording here, on the home card and in ja/projects/[slug].astro.
 const releaseURL = '';
 ---
-<BaseLayout title="LingoMingle | Marcelo Ellwanger" description="LingoMingle is a Japanese and Korean learning app in development: handwriting, everyday conversations, short stories and spaced review, all on your device.">
+<BaseLayout title="Mingle Lingo | Marcelo Ellwanger" description="Mingle Lingo is a Japanese and Korean learning app in development: handwriting, everyday conversations, short stories and spaced review, all on your device.">
   <section class="case-hero case-hero-featured wrap lm-hero">
     <div class="case-title-block">
-      <p class="eyebrow">Language learning app · In development · Japanese + Korean</p>
-      <h1>LingoMingle</h1>
-      <p class="case-copy">Learn through what you love. A local-first Japanese and Korean learning app: write letters by hand, practise everyday conversations, read short stories and keep new words with spaced review. It is not released yet.</p>
+      <p class="eyebrow">Language learning app · Getting ready for the App Store · Japanese + Korean</p>
+      <h1>Mingle Lingo</h1>
+      <p class="case-copy">Japanese and Korean, taught by a sushi and a kimbap. Learn the words people really say, write letters with your finger, practise short conversations, read stories and keep new words with spaced review. No account, and your progress stays on your phone. I'm getting it ready for the App Store; it is not released yet. Earlier name: LingoMingle.</p>
       <div class="case-actions">
-        {releaseURL && <a class="button primary" href={releaseURL} target="_blank" rel="noreferrer">Get LingoMingle ↗</a>}
+        {releaseURL && <a class="button primary" href={releaseURL} target="_blank" rel="noreferrer">Get Mingle Lingo ↗</a>}
         <a class="button" href="#screens">See the screens</a>
         <a class="button" href="/#work">All projects ↑</a>
       </div>
       <p class="mono case-scan" aria-label="Page path"><a href="#screens">Screens</a> · <a href="#architecture">Build</a> · <a href="#evidence">Proof</a></p>
     </div>
-    <div class="case-status-panel mono" aria-label="LingoMingle project status">
+    <div class="case-status-panel mono" aria-label="Mingle Lingo project status">
       <div class="case-status-head"><span>PRODUCT / STATUS</span><b>IN DEVELOPMENT</b></div>
       <div class="case-status-row"><span>Version</span><strong>0.1.0</strong></div>
       <div class="case-status-row"><span>Public release</span><strong>NOT YET</strong></div>
@@ -29,14 +29,14 @@ const releaseURL = '';
   </section>
 
   <section class="case-section wrap" id="evidence">
-    <div class="bento-proof" aria-label="LingoMingle at a glance">
+    <div class="bento-proof" aria-label="Mingle Lingo at a glance">
       <article class="bento-card bento-focal">
         <span class="mono">TODAY</span>
         <h3 aria-level="2">Write, talk, read, review</h3>
         <p>All of this is in the code, covered by tests and shown here from a web preview. The app opens on an iPhone in Expo Go. A full test on phones is still ahead.</p>
       </article>
       <article class="bento-card"><span class="mono">WORDS</span><strong>12,696</strong><small>6,859 Japanese, 5,837 Korean</small></article>
-      <article class="bento-card"><span class="mono">TESTS</span><strong>836</strong><small>passed · local run</small></article>
+      <article class="bento-card"><span class="mono">TESTS</span><strong>927</strong><small>passed · local run</small></article>
       <article class="bento-card"><span class="mono">CONVERSATIONS</span><strong>54</strong><small>27 in each language</small></article>
     </div>
   </section>

@@ -20,16 +20,16 @@ const baseURL = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
 const projects: Record<string, Project> = {
   lingomingle: {
-    title: 'LingoMingle',
-    eyebrow: '語学学習アプリ · 開発中',
-    description: 'ローカルファーストの日本語・韓国語学習アプリ。文字を手で書き、日常の会話を練習し、短い物語を読み、新しい単語は間隔反復で覚えます。まだ公開していません。',
+    title: 'Mingle Lingo',
+    eyebrow: '語学学習アプリ · App Store公開に向けて準備中',
+    description: 'お寿司とキンパが教える日本語と韓国語。実際に使われる言葉を覚え、指で文字を書き、短い会話を練習し、物語を読み、新しい単語は間隔反復で復習します。アカウントは不要で、学習の記録はスマホの中だけに残ります。App Storeでの公開に向けて準備中で、まだ公開していません。旧名:LingoMingle。',
     status: '開発中 · 0.1.0',
     stack: 'Expo · React Native',
     access: '未公開',
     href: '',
     problem: '好きなものを通して、少しずつ日本語と韓国語を学べるアプリを作っています。',
     architecture: 'Expo、React Native、TypeScript。復習履歴は端末内のSQLiteに追記型のイベントとして保存し、クイズの予定は履歴から再構成します。辞書データはPythonのパイプラインで単語パックに変換します。アカウント、同期、解析はありません。',
-    evidence: '単語12,696語(日本語6,859語、韓国語5,837語)、会話54本、自動テスト836件成功(ローカル実行)。iPhoneのExpo Goで起動しますが、実機での本格的な確認はこれからです。',
+    evidence: '単語12,696語(日本語6,859語、韓国語5,837語)、会話54本、自動テスト927件成功(ローカル実行)。iPhoneのExpo Goで起動しますが、実機での本格的な確認はこれからです。',
     lessons: 'AIコーディングアシスタントを使いながら、製品と技術の方針を自分で決め、自動テストで確認しています。最初に学ぶ単語は、映画やドラマの字幕での出現回数をもとに選んだ、各言語264語です。二つのマスコットはコードで描いて動かしており、148種類の動きが途切れずにつながります。言語を切り替えると、片方がくるりと回ってもう片方に変わります。今後は実機とスクリーンリーダーでの確認、ネイティブスピーカーによる文章の確認、ストア公開です。'
   },
   crashscope: {
@@ -173,7 +173,7 @@ const slug = Astro.params.slug as string;
 const project = projects[slug];
 const englishPath = `/projects/${slug}/`;
 const scanParts: Record<string, [string, string, string]> = {
-  lingomingle: ['課題', '構造', 'テスト 836'],
+  lingomingle: ['課題', '構造', 'テスト 927'],
   crashscope: ['課題', '構造', 'テスト 266/266'],
   easyflix: ['課題', '手順', 'テスト 219'],
   vektordeck: ['課題', '構造', 'CI 63'],
